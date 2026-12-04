@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_06",
+      "exercises": [
+        {"t":"choice","c":"destination","dir":"t2n","big":true,"d":["luggage","souvenir"]},
+        {"t":"choice","c":"passport","dir":"n2t","d":["tourist","journey"]},
+        {"t":"match","cs":["journey","destination","passport","luggage"]},
+        {"t":"match","cs":["itinerary","souvenir","tourist","abroad"]},
+        {"t":"build","c":"we_booked_accommodation_close","dir":"n2t","d":["passport","souvenir"]},
+        {"t":"build","c":"she_lost_her_luggage","dir":"audio","d":["tourist","abroad"]},
+        {"t":"fill","c":"the_tour_guide_explained"},
+        {"t":"listenpick","c":"travelling_abroad_broadens_your_view"},
+        {"t":"speak","c":"if_i_had_more_time"},
+        {"t":"choice","c":"visitors_are_advised_to_respect","dir":"t2n","d":["the_flight_was_delayed_because","mass_tourism_has_damaged_many"]},
+        {"t":"typeword","c":"our_itinerary_includes_a_visit"},
+        {"t":"build","c":"travelling_alone_teaches_you_to","dir":"t2n","d":["journey","luggage"]},
+        {"t":"fill","c":"they_have_been_exploring_the"},
+        {"t":"choice","c":"tourist","dir":"n2t","d":["passport","itinerary"]},
+        {"t":"speak","c":"having_visited_egypt_before_she"}
+      ]
+    },
+    {
+      "id": "b2_07",
+      "exercises": [
+        {"t":"choice","c":"grateful","dir":"t2n","big":true,"d":["jealous","anxious"]},
+        {"t":"choice","c":"thrilled","dir":"n2t","d":["embarrassed","frustrated"]},
+        {"t":"match","cs":["anxious","grateful","jealous","thrilled"]},
+        {"t":"match","cs":["embarrassed","relieved","frustrated","confident"]},
+        {"t":"build","c":"i_felt_relieved_when_the","dir":"n2t","d":["jealous","anxious"]},
+        {"t":"build","c":"she_was_thrilled_to_hear","dir":"audio","d":["embarrassed","frustrated"]},
+        {"t":"fill","c":"he_could_not_hide_his"},
+        {"t":"listenpick","c":"i_am_deeply_grateful_for"},
+        {"t":"speak","c":"it_is_natural_to_feel"},
+        {"t":"choice","c":"sharing_your_feelings_with_others","dir":"t2n","d":["he_apologised_for_losing_his","being_patient_is_difficult_when"]},
+        {"t":"typeword","c":"she_was_embarrassed_because_everyone"},
+        {"t":"build","c":"jealous_people_often_compare_themselves","dir":"t2n","d":["anxious","confident"]},
+        {"t":"fill","c":"talking_to_a_friend_made"},
+        {"t":"choice","c":"confident","dir":"n2t","d":["jealous","relieved"]},
+        {"t":"speak","c":"although_she_was_nervous_she"}
+      ]
+    },
+    {
+      "id": "b2_08",
+      "exercises": [
+        {"t":"choice","c":"loyalty","dir":"t2n","big":true,"d":["gossip","argument"]},
+        {"t":"choice","c":"trust","dir":"n2t","d":["conflict","apology"]},
+        {"t":"match","cs":["friendship","argument","trust","conflict"]},
+        {"t":"match","cs":["misunderstanding","apology","loyalty","gossip"]},
+        {"t":"build","c":"true_friendship_is_built_on","dir":"n2t","d":["gossip","argument"]},
+        {"t":"build","c":"they_have_known_each_other","dir":"audio","d":["conflict","apology"]},
+        {"t":"fill","c":"she_apologised_to_him_for"},
+        {"t":"listenpick","c":"good_relationships_require_effort_from"},
+        {"t":"speak","c":"we_get_along_well_despite"},
+        {"t":"choice","c":"listening_carefully_is_the_key","dir":"t2n","d":["he_has_never_forgiven_her","gossip_can_easily_destroy_a"]},
+        {"t":"typeword","c":"they_resolved_the_conflict_through"},
+        {"t":"build","c":"she_is_always_there_when","dir":"t2n","d":["argument","loyalty"]},
+        {"t":"fill","c":"people_who_communicate_openly_avoid"},
+        {"t":"choice","c":"apology","dir":"n2t","d":["friendship","gossip"]},
+        {"t":"speak","c":"i_wish_i_had_listened"}
+      ]
+    },
+    {
+      "id": "b2_09",
+      "exercises": [
+        {"t":"choice","c":"compromise","dir":"t2n","big":true,"d":["priority","risk"]},
+        {"t":"choice","c":"consequence","dir":"n2t","d":["option","advantage"]},
+        {"t":"match","cs":["decision","option","advantage","consequence"]},
+        {"t":"match","cs":["priority","compromise","alternative","risk"]},
+        {"t":"build","c":"we_weighed_the_pros_and","dir":"n2t","d":["risk","priority"]},
+        {"t":"build","c":"she_took_a_risk_and","dir":"audio","d":["option","compromise"]},
+        {"t":"fill","c":"think_carefully_about_the_consequences"},
+        {"t":"listenpick","c":"every_solution_has_its_own"},
+        {"t":"speak","c":"if_we_had_planned_better"},
+        {"t":"choice","c":"it_is_wise_to_consider","dir":"t2n","d":["they_finally_reached_a_compromise","i_need_more_time_to"]},
+        {"t":"typeword","c":"the_committee_will_announce_its"},
+        {"t":"build","c":"staying_calm_helps_you_find","dir":"t2n","d":["decision","option"]},
+        {"t":"fill","c":"she_was_torn_between_two"},
+        {"t":"choice","c":"risk","dir":"n2t","d":["decision","advantage"]},
+        {"t":"speak","c":"prevention_is_better_than_trying"}
+      ]
+    },
+    {
+      "id": "b2_10",
+      "exercises": [
+        {"t":"choice","c":"evidence","dir":"t2n","big":true,"d":["bias","source"]},
+        {"t":"choice","c":"assumption","dir":"n2t","d":["claim","reliable"]},
+        {"t":"match","cs":["evidence","assumption","conclusion","bias"]},
+        {"t":"match","cs":["claim","reliable","perspective","source"]},
+        {"t":"build","c":"we_should_question_the_sources","dir":"n2t","d":["bias","evidence"]},
+        {"t":"build","c":"her_conclusion_was_based_on","dir":"audio","d":["perspective","assumption"]},
+        {"t":"fill","c":"do_not_accept_information_without"},
+        {"t":"listenpick","c":"statistics_can_be_misleading_if"},
+        {"t":"speak","c":"looking_at_both_sides_gives"},
+        {"t":"choice","c":"a_logical_argument_must_follow","dir":"t2n","d":["personal_bias_often_affects_how","the_results_suggest_that_the"]},
+        {"t":"typeword","c":"researchers_compared_the_data_before"},
+        {"t":"build","c":"different_perspectives_help_us_understand","dir":"t2n","d":["bias","assumption"]},
+        {"t":"fill","c":"never_make_assumptions_about_people"},
+        {"t":"choice","c":"perspective","dir":"n2t","d":["conclusion","bias"]},
+        {"t":"speak","c":"from_these_facts_we_can"}
+      ]
+    }
+  ]
+}
