@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_16",
+      "exercises": [
+        {"t":"choice","c":"achieve","dir":"t2n","big":true,"d":["avoid","suggest"]},
+        {"t":"choice","c":"reduce","dir":"n2t","d":["provide","require"]},
+        {"t":"match","cs":["achieve","avoid","suggest","require"]},
+        {"t":"match","cs":["maintain","ensure","involve","reduce"]},
+        {"t":"build","c":"she_worked_hard_to","dir":"n2t","d":["avoid","suggest"]},
+        {"t":"build","c":"the_new_rules_require","dir":"audio","d":["reduce","obtain"]},
+        {"t":"fill","c":"we_must_ensure_that"},
+        {"t":"listenpick","c":"he_tried_to_avoid"},
+        {"t":"speak","c":"it_is_hard_to_maintain"},
+        {"t":"choice","c":"the_doctor_suggested_reducing","dir":"t2n","d":["this_job_involves_travelling","the_company_provides_training"]},
+        {"t":"typeword","c":"applicants_must_obtain_a"},
+        {"t":"build","c":"regular_exercise_helps_reduce","dir":"t2n","d":["achieve","require"]},
+        {"t":"fill","c":"the_school_aims_to"},
+        {"t":"choice","c":"provide","dir":"n2t","d":["obtain","maintain"]},
+        {"t":"speak","c":"success_often_involves_failing"}
+      ]
+    },
+    {
+      "id": "b2_17",
+      "exercises": [
+        {"t":"choice","c":"establish","dir":"t2n","big":true,"d":["postpone","estimate"]},
+        {"t":"choice","c":"encourage","dir":"n2t","d":["assume","determine"]},
+        {"t":"match","cs":["demonstrate","estimate","establish","convince"]},
+        {"t":"match","cs":["encourage","postpone","assume","determine"]},
+        {"t":"build","c":"this_organization_was_established","dir":"n2t","d":["postpone","assume"]},
+        {"t":"build","c":"she_finally_convinced_her","dir":"audio","d":["estimate","recommend"]},
+        {"t":"fill","c":"experts_estimate_that_prices"},
+        {"t":"listenpick","c":"the_results_clearly_demonstrate"},
+        {"t":"speak","c":"teachers_should_encourage_students"},
+        {"t":"choice","c":"we_had_to_postpone","dir":"t2n","d":["i_assume_that_everyone","small_daily_efforts_contribute"]},
+        {"t":"typeword","c":"i_highly_recommend_booking"},
+        {"t":"build","c":"several_factors_determine_how","dir":"t2n","d":["encourage","establish"]},
+        {"t":"fill","c":"her_speech_encouraged_many"},
+        {"t":"choice","c":"recommend","dir":"n2t","d":["convince","contribute"]},
+        {"t":"speak","c":"we_cannot_assume_that"}
+      ]
+    },
+    {
+      "id": "b2_18",
+      "exercises": [
+        {"t":"choice","c":"nostalgic","dir":"t2n","big":true,"d":["furious","proud"]},
+        {"t":"choice","c":"satisfied","dir":"n2t","d":["lonely","furious"]},
+        {"t":"match","cs":["lonely","curious","disappointed","proud"]},
+        {"t":"match","cs":["ashamed","hopeful","furious","overwhelmed"]},
+        {"t":"build","c":"she_felt_lonely_after","dir":"n2t","d":["proud","furious"]},
+        {"t":"build","c":"he_was_disappointed_that","dir":"audio","d":["curious","hopeful"]},
+        {"t":"fill","c":"her_parents_were_extremely"},
+        {"t":"listenpick","c":"the_children_were_curious"},
+        {"t":"speak","c":"i_felt_ashamed_of"},
+        {"t":"choice","c":"old_photographs_always_make","dir":"t2n","d":["he_was_furious_when","she_remained_hopeful_despite"]},
+        {"t":"typeword","c":"too_many_deadlines_left"},
+        {"t":"build","c":"he_is_satisfied_with","dir":"t2n","d":["lonely","ashamed"]},
+        {"t":"fill","c":"nobody_should_feel_ashamed"},
+        {"t":"choice","c":"curious","dir":"n2t","d":["hopeful","ashamed"]},
+        {"t":"speak","c":"she_is_hopeful_that"}
+      ]
+    },
+    {
+      "id": "b2_19",
+      "exercises": [
+        {"t":"choice","c":"puzzled","dir":"t2n","big":true,"d":["cheerful","bored"]},
+        {"t":"choice","c":"bored","dir":"n2t","d":["annoyed","delighted"]},
+        {"t":"match","cs":["cheerful","miserable","annoyed","suspicious"]},
+        {"t":"match","cs":["startled","determined","reluctant","delighted"]},
+        {"t":"build","c":"he_felt_miserable_after","dir":"n2t","d":["cheerful","puzzled"]},
+        {"t":"build","c":"the_loud_noise_startled","dir":"audio","d":["bored","delighted"]},
+        {"t":"fill","c":"she_was_annoyed_by"},
+        {"t":"listenpick","c":"i_became_suspicious_when"},
+        {"t":"speak","c":"despite_the_failures_she"},
+        {"t":"choice","c":"everyone_was_delighted_with","dir":"t2n","d":["he_seemed_reluctant_to","the_cheerful_waiter_greeted"]},
+        {"t":"typeword","c":"i_was_so_bored"},
+        {"t":"build","c":"she_looked_puzzled_by","dir":"t2n","d":["miserable","annoyed"]},
+        {"t":"fill","c":"many_people_feel_reluctant"},
+        {"t":"choice","c":"determined","dir":"n2t","d":["reluctant","miserable"]},
+        {"t":"speak","c":"a_determined_student_can"}
+      ]
+    },
+    {
+      "id": "b2_20",
+      "exercises": [
+        {"t":"choice","c":"mentor","dir":"t2n","big":true,"d":["relative","compliment"]},
+        {"t":"choice","c":"supportive","dir":"n2t","d":["mutual","criticism"]},
+        {"t":"match","cs":["acquaintance","mentor","relative","compliment"]},
+        {"t":"match","cs":["criticism","invitation","cooperate","interact"]},
+        {"t":"build","c":"my_mentor_gave_me","dir":"n2t","d":["invitation","mutual"]},
+        {"t":"build","c":"they_accepted_the_invitation","dir":"audio","d":["criticism","supportive"]},
+        {"t":"fill","c":"he_received_a_lot"},
+        {"t":"listenpick","c":"neighbors_must_cooperate_to"},
+        {"t":"speak","c":"a_sincere_compliment_can"},
+        {"t":"choice","c":"we_interact_with_many","dir":"t2n","d":["mutual_respect_is_essential","her_supportive_family_helped"]},
+        {"t":"typeword","c":"he_is_just_an"},
+        {"t":"build","c":"my_relatives_usually_gather","dir":"t2n","d":["compliment","interact"]},
+        {"t":"fill","c":"honest_communication_strengthens_the"},
+        {"t":"choice","c":"mutual","dir":"n2t","d":["relative","interact"]},
+        {"t":"speak","c":"mutual_trust_develops_slowly"}
+      ]
+    }
+  ]
+}
