@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_31",
+      "exercises": [
+        {"t":"choice","c":"winner","dir":"t2n","big":true,"d":["tenant","stranger"]},
+        {"t":"choice","c":"landlord","dir":"n2t","d":["witness","volunteer"]},
+        {"t":"match","cs":["surgeon","novelist","stranger","witness"]},
+        {"t":"match","cs":["customer","landlord","inspector","volunteer"]},
+        {"t":"build","c":"the_surgeon_who_operated_on","dir":"n2t","d":["stranger","tenant"]},
+        {"t":"build","c":"the_novelist_whose_book_won","dir":"audio","d":["witness","customer"]},
+        {"t":"fill","c":"the_customer_who_complained"},
+        {"t":"listenpick","c":"the_house_which_we_rented"},
+        {"t":"speak","c":"the_man_whom_you_met"},
+        {"t":"choice","c":"this_is_the_village_where","dir":"t2n","d":["the_reason_why_she_left","anyone_who_breaks_the_rules"]},
+        {"t":"typeword","c":"the_inspector_that_visited_our"},
+        {"t":"build","c":"the_volunteers_who_helped_us","dir":"t2n","d":["winner","tenant"]},
+        {"t":"fill","c":"she_lost_the_keys_which"},
+        {"t":"choice","c":"novelist","dir":"n2t","d":["inspector","tenant"]},
+        {"t":"speak","c":"the_witness_who_saw_everything"}
+      ]
+    },
+    {
+      "id": "b2_32",
+      "exercises": [
+        {"t":"choice","c":"obstacle","dir":"t2n","big":true,"d":["warning","fortune"]},
+        {"t":"choice","c":"chance","dir":"n2t","d":["condition","regret"]},
+        {"t":"match","cs":["regret","chance","mistake","scenario"]},
+        {"t":"match","cs":["condition","warning","lottery","luck"]},
+        {"t":"build","c":"if_i_won_the_lottery","dir":"n2t","d":["warning","obstacle"]},
+        {"t":"build","c":"if_she_had_left_earlier","dir":"audio","d":["regret","mistake"]},
+        {"t":"fill","c":"unless_you_hurry_we"},
+        {"t":"listenpick","c":"if_it_rains_tomorrow_the"},
+        {"t":"speak","c":"i_would_help_you_if"},
+        {"t":"choice","c":"if_i_were_you_i","dir":"t2n","d":["had_i_known_i_would","provided_you_pay_we_will"]},
+        {"t":"typeword","c":"if_he_had_studied_he"},
+        {"t":"build","c":"she_would_be_happier_if","dir":"t2n","d":["scenario","condition"]},
+        {"t":"fill","c":"as_long_as_you_stay"},
+        {"t":"choice","c":"mistake","dir":"n2t","d":["scenario","luck"]},
+        {"t":"speak","c":"what_would_you_do_if"}
+      ]
+    },
+    {
+      "id": "b2_33",
+      "exercises": [
+        {"t":"choice","c":"threaten","dir":"t2n","big":true,"d":["practise","afford"]},
+        {"t":"choice","c":"practise","dir":"n2t","d":["afford","deny"]},
+        {"t":"match","cs":["manage","hesitate","afford","pretend"]},
+        {"t":"match","cs":["admit","deny","enjoy","consider"]},
+        {"t":"build","c":"she_managed_to_finish_before","dir":"n2t","d":["admit","deny"]},
+        {"t":"build","c":"he_admitted_breaking_the_window","dir":"audio","d":["pretend","hesitate"]},
+        {"t":"fill","c":"i_enjoy_reading_novels_before"},
+        {"t":"listenpick","c":"they_cannot_afford_to_buy"},
+        {"t":"speak","c":"he_denied_taking_the_money"},
+        {"t":"choice","c":"stop_worrying_about_things_you","dir":"t2n","d":["i_decided_to_leave","she_promised_to_call_me"]},
+        {"t":"typeword","c":"we_considered_moving_to_another"},
+        {"t":"build","c":"he_pretended_not_to_notice","dir":"t2n","d":["practise","threaten"]},
+        {"t":"fill","c":"do_not_hesitate_to_ask"},
+        {"t":"choice","c":"manage","dir":"n2t","d":["enjoy","admit"]},
+        {"t":"speak","c":"waiting_for_results_is_often"}
+      ]
+    },
+    {
+      "id": "b2_34",
+      "exercises": [
+        {"t":"choice","c":"candle","dir":"t2n","big":true,"d":["bridge","wallet"]},
+        {"t":"choice","c":"bridge","dir":"n2t","d":["shelf","diary"]},
+        {"t":"match","cs":["wallet","ticket","umbrella","envelope"]},
+        {"t":"match","cs":["diary","receipt","shelf","ambulance"]},
+        {"t":"build","c":"when_i_arrived_the_train","dir":"n2t","d":["ticket","diary"]},
+        {"t":"build","c":"she_realized_she_had_left","dir":"audio","d":["bridge","candle"]},
+        {"t":"fill","c":"he_had_never_seen_such"},
+        {"t":"listenpick","c":"by_the_time_we_arrived"},
+        {"t":"speak","c":"they_had_lost_the_receipt"},
+        {"t":"choice","c":"i_found_the_diary_she","dir":"t2n","d":["he_told_me_he_had","after_we_had_eaten_we"]},
+        {"t":"typeword","c":"the_ambulance_had_already_arrived"},
+        {"t":"build","c":"he_wished_he_had_never","dir":"t2n","d":["shelf","candle"]},
+        {"t":"fill","c":"she_had_put_the_wallet"},
+        {"t":"choice","c":"receipt","dir":"n2t","d":["umbrella","envelope"]},
+        {"t":"speak","c":"nobody_knew_why_he_had"}
+      ]
+    },
+    {
+      "id": "b2_35",
+      "exercises": [
+        {"t":"choice","c":"lately","dir":"t2n","big":true,"d":["twice","since"]},
+        {"t":"choice","c":"ever","dir":"n2t","d":["once","progress"]},
+        {"t":"match","cs":["progress","recently","already","never"]},
+        {"t":"match","cs":["since","just","once","twice"]},
+        {"t":"build","c":"i_have_never_tried_such","dir":"n2t","d":["twice","since"]},
+        {"t":"build","c":"she_has_lived_here_since","dir":"audio","d":["lately","once"]},
+        {"t":"fill","c":"they_have_already_booked_a"},
+        {"t":"listenpick","c":"have_you_ever_visited_a"},
+        {"t":"speak","c":"we_have_made_great_progress"},
+        {"t":"choice","c":"he_has_just_finished_his","dir":"t2n","d":["i_have_known_her_for","the_shop_has_opened_a"]},
+        {"t":"typeword","c":"prices_have_risen_sharply_over"},
+        {"t":"build","c":"she_has_been_to_spain","dir":"t2n","d":["lately","progress"]},
+        {"t":"fill","c":"i_have_lost_my_keys"},
+        {"t":"choice","c":"just","dir":"n2t","d":["never","twice"]},
+        {"t":"speak","c":"technology_has_changed_our_lives"}
+      ]
+    }
+  ]
+}
