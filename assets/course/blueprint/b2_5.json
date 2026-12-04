@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_21",
+      "exercises": [
+        {"t":"choice","c":"debate","dir":"t2n","big":true,"d":["topic","statement"]},
+        {"t":"choice","c":"opinion","dir":"n2t","d":["oppose","reasonable"]},
+        {"t":"match","cs":["opinion","debate","topic","statement"]},
+        {"t":"match","cs":["viewpoint","argue","oppose","controversial"]},
+        {"t":"build","c":"in_my_opinion_this_plan","dir":"n2t","d":["debate","statement"]},
+        {"t":"build","c":"i_strongly_believe_schools_should","dir":"audio","d":["oppose","topic"]},
+        {"t":"fill","c":"many_people_oppose_the_proposed"},
+        {"t":"listenpick","c":"this_topic_is_highly_controversial"},
+        {"t":"speak","c":"i_see_your_point_but"},
+        {"t":"choice","c":"there_is_a_lively_debate","dir":"t2n","d":["her_viewpoint_is_quite_different","evidence_should_support_every_statement"]},
+        {"t":"typeword","c":"nobody_can_argue_with"},
+        {"t":"build","c":"that_seems_a_reasonable_solution","dir":"t2n","d":["opinion","argue"]},
+        {"t":"fill","c":"everyone_is_entitled_to_their"},
+        {"t":"choice","c":"support","dir":"n2t","d":["argue","reasonable"]},
+        {"t":"speak","c":"i_would_argue_that_education"}
+      ]
+    },
+    {
+      "id": "b2_22",
+      "exercises": [
+        {"t":"choice","c":"objection","dir":"t2n","big":true,"d":["exception","partly"]},
+        {"t":"choice","c":"agreement","dir":"n2t","d":["reject","mistaken"]},
+        {"t":"match","cs":["agreement","objection","concern","exception"]},
+        {"t":"match","cs":["valid","absolutely","partly","mistaken"]},
+        {"t":"build","c":"i_completely_agree_with_your","dir":"n2t","d":["objection","accept"]},
+        {"t":"build","c":"that_is_a_valid_point","dir":"audio","d":["reject","partly"]},
+        {"t":"fill","c":"i_only_partly_agree_with"},
+        {"t":"listenpick","c":"i_am_afraid_i_must"},
+        {"t":"speak","c":"you_are_absolutely_right_about"},
+        {"t":"choice","c":"not_everyone_will_accept_this","dir":"t2n","d":["she_raised_an_objection_to","we_reached_an_agreement_after"]},
+        {"t":"typeword","c":"there_is_one_exception_to"},
+        {"t":"build","c":"i_think_you_are_mistaken","dir":"t2n","d":["agreement","valid"]},
+        {"t":"fill","c":"he_rejected_our_offer_without"},
+        {"t":"choice","c":"reject","dir":"n2t","d":["valid","concern"]},
+        {"t":"speak","c":"i_share_your_concern_about"}
+      ]
+    },
+    {
+      "id": "b2_23",
+      "exercises": [
+        {"t":"choice","c":"majority","dir":"t2n","big":true,"d":["impression","critic"]},
+        {"t":"choice","c":"stance","dir":"n2t","d":["balanced","opposing"]},
+        {"t":"match","cs":["stance","majority","minority","belief"]},
+        {"t":"match","cs":["supporter","critic","balanced","impression"]},
+        {"t":"build","c":"the_majority_of_voters_supported","dir":"n2t","d":["stance","critic"]},
+        {"t":"build","c":"on_the_other_hand_costs","dir":"audio","d":["belief","minority"]},
+        {"t":"fill","c":"a_balanced_report_presents_both"},
+        {"t":"listenpick","c":"some_critics_hold_a_completely"},
+        {"t":"speak","c":"however_we_should_consider_the"},
+        {"t":"choice","c":"she_is_a_loyal_supporter","dir":"t2n","d":["only_a_small_minority_disagreed","my_first_impression_of_him"]},
+        {"t":"typeword","c":"try_to_stay_objective_when"},
+        {"t":"build","c":"both_views_have_strengths_and","dir":"t2n","d":["belief","majority"]},
+        {"t":"fill","c":"her_stance_on_immigration_has"},
+        {"t":"choice","c":"objective","dir":"n2t","d":["opposing","belief"]},
+        {"t":"speak","c":"while_some_agree_others_strongly"}
+      ]
+    },
+    {
+      "id": "b2_24",
+      "exercises": [
+        {"t":"choice","c":"proof","dir":"t2n","big":true,"d":["explanation","instance"]},
+        {"t":"choice","c":"reason","dir":"n2t","d":["illustrate","namely"]},
+        {"t":"match","cs":["example","reason","proof","explanation"]},
+        {"t":"match","cs":["illustrate","justify","therefore","particularly"]},
+        {"t":"build","c":"for_example_many_cities_now","dir":"n2t","d":["instance","justify"]},
+        {"t":"build","c":"this_chart_illustrates_the_rise","dir":"audio","d":["proof","namely"]},
+        {"t":"fill","c":"he_could_not_justify_spending"},
+        {"t":"listenpick","c":"prices_rose_therefore_many_shops"},
+        {"t":"speak","c":"let_me_give_you_a"},
+        {"t":"choice","c":"that_is_the_main_reason","dir":"t2n","d":["she_gave_a_convincing_explanation","we_need_proof_before_making"]},
+        {"t":"typeword","c":"many_countries_for_instance_egypt"},
+        {"t":"build","c":"i_admire_her_particularly_her","dir":"t2n","d":["example","proof"]},
+        {"t":"fill","c":"each_example_helps_illustrate_the"},
+        {"t":"choice","c":"justify","dir":"n2t","d":["therefore","namely"]},
+        {"t":"speak","c":"you_should_always_explain_why"}
+      ]
+    },
+    {
+      "id": "b2_25",
+      "exercises": [
+        {"t":"choice","c":"nevertheless","dir":"t2n","big":true,"d":["firstly","instead"]},
+        {"t":"choice","c":"whereas","dir":"n2t","d":["moreover","finally"]},
+        {"t":"match","cs":["moreover","nevertheless","whereas","consequently"]},
+        {"t":"match","cs":["otherwise","meanwhile","instead","firstly"]},
+        {"t":"build","c":"the_room_was_small_and","dir":"n2t","d":["finally","despite"]},
+        {"t":"build","c":"he_was_tired_nevertheless_he","dir":"audio","d":["whereas","instead"]},
+        {"t":"fill","c":"some_prefer_cities_whereas_others"},
+        {"t":"listenpick","c":"consequently_many_students_failed_the"},
+        {"t":"speak","c":"meanwhile_the_committee_continued_its"},
+        {"t":"choice","c":"leave_now_otherwise_you_will","dir":"t2n","d":["firstly_we_must_identify_the","she_chose_tea_instead_of"]},
+        {"t":"typeword","c":"despite_the_rain_we_enjoyed"},
+        {"t":"build","c":"finally_they_reached_an_agreement","dir":"t2n","d":["moreover","whereas"]},
+        {"t":"fill","c":"he_took_a_taxi_instead"},
+        {"t":"choice","c":"despite","dir":"n2t","d":["finally","otherwise"]},
+        {"t":"speak","c":"in_conclusion_the_benefits_outweigh"}
+      ]
+    }
+  ]
+}
