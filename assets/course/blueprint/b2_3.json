@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_11",
+      "exercises": [
+        {"t":"choice","c":"theory","dir":"t2n","big":true,"d":["outcome","issue"]},
+        {"t":"choice","c":"aspect","dir":"n2t","d":["outcome","method"]},
+        {"t":"match","cs":["approach","concept","theory","factor"]},
+        {"t":"match","cs":["aspect","method","analyze","significant"]},
+        {"t":"build","c":"this_theory_has_been_widely","dir":"n2t","d":["factor","aspect"]},
+        {"t":"build","c":"the_study_examined_several_factors","dir":"audio","d":["concept","outcome"]},
+        {"t":"fill","c":"we_need_a_more_systematic"},
+        {"t":"listenpick","c":"the_difference_between_the_two"},
+        {"t":"speak","c":"it_is_important_to_define"},
+        {"t":"choice","c":"critics_argue_that_the_method","dir":"t2n","d":["she_will_analyze_the_data","several_aspects_of_the_issue"]},
+        {"t":"typeword","c":"the_final_outcome_depended_on"},
+        {"t":"build","c":"this_concept_is_difficult_to","dir":"t2n","d":["approach","issue"]},
+        {"t":"fill","c":"the_professor_presented_a_new"},
+        {"t":"choice","c":"analyze","dir":"n2t","d":["concept","outcome"]},
+        {"t":"speak","c":"academic_writing_requires_clear_structure"}
+      ]
+    },
+    {
+      "id": "b2_12",
+      "exercises": [
+        {"t":"choice","c":"workplace","dir":"t2n","big":true,"d":["profit","agenda"]},
+        {"t":"choice","c":"client","dir":"n2t","d":["department","teamwork"]},
+        {"t":"match","cs":["client","contract","budget","profit"]},
+        {"t":"match","cs":["department","agenda","resign","supervisor"]},
+        {"t":"build","c":"we_must_finalize_the_contract","dir":"n2t","d":["department","agenda"]},
+        {"t":"build","c":"the_company_reported_a_significant","dir":"audio","d":["client","resign"]},
+        {"t":"fill","c":"our_supervisor_reviews_every_report"},
+        {"t":"listenpick","c":"the_client_requested_a_detailed"},
+        {"t":"speak","c":"effective_teamwork_improves_productivity_in"},
+        {"t":"choice","c":"she_decided_to_resign_after","dir":"t2n","d":["staff_are_expected_to_attend","if_the_budget_were_larger"]},
+        {"t":"typeword","c":"the_new_manager_introduced_a"},
+        {"t":"build","c":"good_teamwork_depends_on_clear","dir":"t2n","d":["budget","profit"]},
+        {"t":"fill","c":"they_signed_a_contract_with"},
+        {"t":"choice","c":"budget","dir":"n2t","d":["workplace","resign"]},
+        {"t":"speak","c":"our_department_has_exceeded_every"}
+      ]
+    },
+    {
+      "id": "b2_13",
+      "exercises": [
+        {"t":"choice","c":"innovation","dir":"t2n","big":true,"d":["battery","robot"]},
+        {"t":"choice","c":"device","dir":"n2t","d":["advanced","automation"]},
+        {"t":"match","cs":["device","software","battery","robot"]},
+        {"t":"match","cs":["invention","breakthrough","upgrade","advanced"]},
+        {"t":"build","c":"smartphones_have_changed_the_way","dir":"n2t","d":["invention","upgrade"]},
+        {"t":"build","c":"the_battery_lasts_longer_than","dir":"audio","d":["robot","software"]},
+        {"t":"fill","c":"engineers_are_developing_robots_that"},
+        {"t":"listenpick","c":"this_software_was_designed_to"},
+        {"t":"speak","c":"artificial_intelligence_is_transforming_many"},
+        {"t":"choice","c":"the_invention_of_the_printing","dir":"t2n","d":["new_technology_should_make_life","many_jobs_may_disappear_as"]},
+        {"t":"typeword","c":"researchers_have_announced_a_breakthrough"},
+        {"t":"build","c":"you_should_upgrade_your_device","dir":"t2n","d":["robot","battery"]},
+        {"t":"fill","c":"automation_has_reduced_the_cost"},
+        {"t":"choice","c":"breakthrough","dir":"n2t","d":["battery","advanced"]},
+        {"t":"speak","c":"she_is_testing_an_advanced"}
+      ]
+    },
+    {
+      "id": "b2_14",
+      "exercises": [
+        {"t":"choice","c":"discovery","dir":"t2n","big":true,"d":["vaccine","satellite"]},
+        {"t":"choice","c":"scientist","dir":"n2t","d":["climate","gene"]},
+        {"t":"match","cs":["experiment","laboratory","scientist","hypothesis"]},
+        {"t":"match","cs":["vaccine","satellite","species","climate"]},
+        {"t":"build","c":"scientists_have_discovered_a_new","dir":"n2t","d":["vaccine","satellite"]},
+        {"t":"build","c":"the_experiment_was_repeated_to","dir":"audio","d":["gene","climate"]},
+        {"t":"fill","c":"satellites_provide_valuable_information_about"},
+        {"t":"listenpick","c":"the_vaccine_was_tested_on"},
+        {"t":"speak","c":"scientists_use_evidence_to_test"},
+        {"t":"choice","c":"climate_change_is_affecting_wildlife","dir":"t2n","d":["genes_determine_many_of_our","the_laboratory_is_equipped_with"]},
+        {"t":"typeword","c":"her_discovery_could_lead_to"},
+        {"t":"build","c":"scientists_must_test_their_ideas","dir":"t2n","d":["vaccine","satellite"]},
+        {"t":"fill","c":"the_hypothesis_was_rejected_after"},
+        {"t":"choice","c":"laboratory","dir":"n2t","d":["species","hypothesis"]},
+        {"t":"speak","c":"modern_medicine_has_increased_life"}
+      ]
+    },
+    {
+      "id": "b2_15",
+      "exercises": [
+        {"t":"choice","c":"password","dir":"t2n","big":true,"d":["browser","privacy"]},
+        {"t":"choice","c":"download","dir":"n2t","d":["website","notification"]},
+        {"t":"match","cs":["website","password","download","browser"]},
+        {"t":"match","cs":["attachment","notification","network","privacy"]},
+        {"t":"build","c":"you_should_never_share_your","dir":"n2t","d":["browser","network"]},
+        {"t":"build","c":"the_website_was_temporarily_unavailable","dir":"audio","d":["download","platform"]},
+        {"t":"fill","c":"please_check_the_attachment_before"},
+        {"t":"listenpick","c":"i_turned_off_notifications_to"},
+        {"t":"speak","c":"online_privacy_has_become_a"},
+        {"t":"choice","c":"social_media_platforms_collect_huge","dir":"t2n","d":["my_account_was_blocked_after","a_stable_network_connection_is"]},
+        {"t":"typeword","c":"she_downloaded_the_document_and"},
+        {"t":"build","c":"always_update_your_browser_to","dir":"t2n","d":["password","platform"]},
+        {"t":"fill","c":"fake_news_spreads_quickly_through"},
+        {"t":"choice","c":"privacy","dir":"n2t","d":["account","attachment"]},
+        {"t":"speak","c":"digital_communication_has_made_distance"}
+      ]
+    }
+  ]
+}
