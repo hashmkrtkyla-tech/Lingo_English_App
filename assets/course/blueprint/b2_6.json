@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_26",
+      "exercises": [
+        {"t":"choice","c":"accent","dir":"t2n","big":true,"d":["slang","gesture"]},
+        {"t":"choice","c":"whisper","dir":"n2t","d":["mention","interrupt"]},
+        {"t":"match","cs":["fluent","accent","pronounce","slang"]},
+        {"t":"match","cs":["mumble","whisper","gesture","interrupt"]},
+        {"t":"build","c":"she_speaks_fluently_despite","dir":"n2t","d":["slang","gesture"]},
+        {"t":"build","c":"please_do_not_interrupt","dir":"audio","d":["mumble","accent"]},
+        {"t":"fill","c":"he_tried_to_pronounce"},
+        {"t":"listenpick","c":"could_you_rephrase_that"},
+        {"t":"speak","c":"native_speakers_often_use"},
+        {"t":"choice","c":"stop_mumbling_and_speak_clearly","dir":"t2n","d":["she_whispered_so_nobody_would","gestures_often_support_what_we"]},
+        {"t":"typeword","c":"he_did_not_mention"},
+        {"t":"build","c":"good_conversations_need_patience","dir":"t2n","d":["slang","whisper"]},
+        {"t":"fill","c":"fluent_speakers_rarely_hesitate"},
+        {"t":"choice","c":"rephrase","dir":"n2t","d":["mumble","pronounce"]},
+        {"t":"speak","c":"eye_contact_makes_a"}
+      ]
+    },
+    {
+      "id": "b2_27",
+      "exercises": [
+        {"t":"choice","c":"plagiarism","dir":"t2n","big":true,"d":["paragraph","heading"]},
+        {"t":"choice","c":"concise","dir":"n2t","d":["vague","draft"]},
+        {"t":"match","cs":["draft","paragraph","outline","heading"]},
+        {"t":"match","cs":["revise","proofread","quote","plagiarism"]},
+        {"t":"build","c":"always_write_an_outline","dir":"n2t","d":["quote","heading"]},
+        {"t":"build","c":"a_good_paragraph_focuses_on","dir":"audio","d":["vague","revise"]},
+        {"t":"fill","c":"please_proofread_your_essay"},
+        {"t":"listenpick","c":"her_writing_is_clear"},
+        {"t":"speak","c":"avoid_vague_statements_and"},
+        {"t":"choice","c":"you_must_quote_your_sources","dir":"t2n","d":["plagiarism_can_seriously_damage","the_heading_summarizes_the_next"]},
+        {"t":"typeword","c":"we_revised_the_report"},
+        {"t":"build","c":"clear_writing_helps_readers_understand","dir":"t2n","d":["draft","outline"]},
+        {"t":"fill","c":"the_author_used_simple_language"},
+        {"t":"choice","c":"quote","dir":"n2t","d":["heading","proofread"]},
+        {"t":"speak","c":"good_writers_revise_their_work"}
+      ]
+    },
+    {
+      "id": "b2_28",
+      "exercises": [
+        {"t":"choice","c":"give_up","dir":"t2n","big":true,"d":["carry_on","turn_down"]},
+        {"t":"choice","c":"break_down","dir":"n2t","d":["run_out","set_up"]},
+        {"t":"match","cs":["give_up","figure_out","carry_on","turn_down"]},
+        {"t":"match","cs":["break_down","come_across","set_up","run_out"]},
+        {"t":"build","c":"she_refused_to_give_up","dir":"n2t","d":["phrase","meaning"]},
+        {"t":"build","c":"we_ran_out_of_time","dir":"audio","d":["phrase","meaning"]},
+        {"t":"fill","c":"i_came_across_an_interesting"},
+        {"t":"listenpick","c":"can_you_figure_out"},
+        {"t":"speak","c":"the_old_car_broke_down"},
+        {"t":"choice","c":"he_turned_down_the_job_offer","dir":"t2n","d":["they_set_up_a_small_business","please_carry_on_with_your_work"]},
+        {"t":"typeword","c":"we_are_looking_forward"},
+        {"t":"build","c":"native_speakers_use_these_expressions","dir":"t2n","d":["phrase","meaning"]},
+        {"t":"fill","c":"they_put_off_the_wedding"},
+        {"t":"choice","c":"figure_out","dir":"n2t","d":["come_across","carry_on"]},
+        {"t":"speak","c":"learning_these_verbs_helps_you"}
+      ]
+    },
+    {
+      "id": "b2_29",
+      "exercises": [
+        {"t":"choice","c":"metaphor","dir":"t2n","big":true,"d":["origin","saying"]},
+        {"t":"choice","c":"sarcasm","dir":"n2t","d":["proverb","origin"]},
+        {"t":"match","cs":["idiom","proverb","literal","figurative"]},
+        {"t":"match","cs":["metaphor","sarcasm","wisdom","humor"]},
+        {"t":"build","c":"the_exam_was_a_piece","dir":"n2t","d":["proverb","origin"]},
+        {"t":"build","c":"do_not_spill_the_beans","dir":"audio","d":["literal","sarcasm"]},
+        {"t":"fill","c":"he_was_under_the_weather"},
+        {"t":"listenpick","c":"let_us_break_the_ice"},
+        {"t":"speak","c":"she_hit_the_nail_on"},
+        {"t":"choice","c":"it_costs_an_arm_and","dir":"t2n","d":["the_ball_is_in_your","we_meet_once_in_a"]},
+        {"t":"typeword","c":"do_not_judge_a_book"},
+        {"t":"build","c":"actions_speak_louder_than_words","dir":"t2n","d":["origin","humor"]},
+        {"t":"fill","c":"a_proverb_often_contains_wisdom"},
+        {"t":"choice","c":"origin","dir":"n2t","d":["saying","humor"]},
+        {"t":"speak","c":"idioms_rarely_make_sense_when"}
+      ]
+    },
+    {
+      "id": "b2_30",
+      "exercises": [
+        {"t":"choice","c":"audience","dir":"t2n","big":true,"d":["tone","greeting"]},
+        {"t":"choice","c":"appropriate","dir":"n2t","d":["blunt","formal"]},
+        {"t":"match","cs":["formal","informal","polite","blunt"]},
+        {"t":"match","cs":["tone","greeting","courtesy","abbreviation"]},
+        {"t":"build","c":"use_a_formal_tone_when","dir":"n2t","d":["blunt","courtesy"]},
+        {"t":"build","c":"dear_sir_or_madam_is","dir":"audio","d":["blunt","abbreviation"]},
+        {"t":"fill","c":"abbreviations_are_acceptable_in_casual"},
+        {"t":"listenpick","c":"he_sounded_blunt_and_slightly"},
+        {"t":"speak","c":"choose_your_words_carefully_when"},
+        {"t":"choice","c":"thank_you_for_your_prompt_reply","dir":"t2n","d":["hey_how_is_it_going","i_look_forward_to_hearing"]},
+        {"t":"typeword","c":"please_accept_my_sincere_apologies"},
+        {"t":"build","c":"friends_often_use_a_casual","dir":"t2n","d":["courtesy","greeting"]},
+        {"t":"fill","c":"your_audience_decides_how_formal"},
+        {"t":"choice","c":"formal","dir":"n2t","d":["blunt","audience"]},
+        {"t":"speak","c":"a_friendly_greeting_makes_a"}
+      ]
+    }
+  ]
+}
