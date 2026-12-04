@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_01",
+      "exercises": [
+        {"t":"choice","c":"commute","dir":"t2n","big":true,"d":["hobby","diet"]},
+        {"t":"choice","c":"habit","dir":"n2t","d":["schedule","energy"]},
+        {"t":"match","cs":["routine","habit","schedule","diet"]},
+        {"t":"match","cs":["lifestyle","balance","stress","energy"]},
+        {"t":"build","c":"my_commute_used_to","dir":"n2t","d":["habit","diet"]},
+        {"t":"build","c":"a_healthy_lifestyle_depends","dir":"audio","d":["stress","hobby"]},
+        {"t":"fill","c":"we_try_to_stick"},
+        {"t":"listenpick","c":"too_much_stress_can"},
+        {"t":"speak","c":"i_have_gradually_changed"},
+        {"t":"choice","c":"most_people_find_it","dir":"t2n","d":["she_is_used_to","having_a_hobby_helps"]},
+        {"t":"typeword","c":"i_rarely_skip_breakfast"},
+        {"t":"build","c":"balancing_work_and_family","dir":"t2n","d":["diet","hobby"]},
+        {"t":"fill","c":"he_has_cut_down"},
+        {"t":"choice","c":"balance","dir":"n2t","d":["hobby","commute"]},
+        {"t":"speak","c":"if_i_had_slept"}
+      ]
+    },
+    {
+      "id": "b2_02",
+      "exercises": [
+        {"t":"choice","c":"promotion","dir":"t2n","big":true,"d":["salary","task"]},
+        {"t":"choice","c":"colleague","dir":"n2t","d":["manager","deadline"]},
+        {"t":"match","cs":["career","salary","manager","employee"]},
+        {"t":"match","cs":["deadline","colleague","experience","task"]},
+        {"t":"build","c":"the_project_was_completed","dir":"n2t","d":["colleague","salary"]},
+        {"t":"build","c":"she_was_offered_a","dir":"audio","d":["manager","career"]},
+        {"t":"fill","c":"they_are_negotiating_a"},
+        {"t":"listenpick","c":"our_manager_expects_us"},
+        {"t":"speak","c":"if_i_had_known"},
+        {"t":"choice","c":"she_hopes_to_build","dir":"t2n","d":["good_communication_is_essential","we_should_delegate_tasks"]},
+        {"t":"typeword","c":"my_colleague_offered_to"},
+        {"t":"build","c":"i_am_responsible_for","dir":"t2n","d":["salary","career"]},
+        {"t":"fill","c":"employees_are_required_to"},
+        {"t":"choice","c":"responsibility","dir":"n2t","d":["career","experience"]},
+        {"t":"speak","c":"he_has_been_working"}
+      ]
+    },
+    {
+      "id": "b2_03",
+      "exercises": [
+        {"t":"choice","c":"scholarship","dir":"t2n","big":true,"d":["lecture","exam"]},
+        {"t":"choice","c":"skill","dir":"n2t","d":["subject","research"]},
+        {"t":"match","cs":["skill","course","degree","lecture"]},
+        {"t":"match","cs":["subject","exam","research","improve"]},
+        {"t":"build","c":"she_has_just_finished","dir":"n2t","d":["course","lecture"]},
+        {"t":"build","c":"the_teacher_asked_us","dir":"audio","d":["skill","exam"]},
+        {"t":"fill","c":"he_is_currently_doing"},
+        {"t":"listenpick","c":"the_lecture_was_so"},
+        {"t":"speak","c":"she_studied_hard_so"},
+        {"t":"choice","c":"online_courses_allow_people","dir":"t2n","d":["knowledge_is_gained_through","many_graduates_struggle_to"]},
+        {"t":"typeword","c":"learning_a_new_skill"},
+        {"t":"build","c":"i_wish_i_had","dir":"t2n","d":["scholarship","research"]},
+        {"t":"fill","c":"students_are_encouraged_to"},
+        {"t":"choice","c":"knowledge","dir":"n2t","d":["course","degree"]},
+        {"t":"speak","c":"practice_is_the_best"}
+      ]
+    },
+    {
+      "id": "b2_04",
+      "exercises": [
+        {"t":"choice","c":"heritage","dir":"t2n","big":true,"d":["festival","neighbor"]},
+        {"t":"choice","c":"generation","dir":"n2t","d":["culture","value"]},
+        {"t":"match","cs":["custom","culture","society","value"]},
+        {"t":"match","cs":["tradition","festival","neighbor","respect"]},
+        {"t":"build","c":"our_neighbors_invited_us","dir":"n2t","d":["value","culture"]},
+        {"t":"build","c":"she_was_brought_up","dir":"audio","d":["festival","custom"]},
+        {"t":"fill","c":"the_festival_attracts_visitors"},
+        {"t":"listenpick","c":"greeting_elders_politely_is"},
+        {"t":"speak","c":"social_customs_vary_widely"},
+        {"t":"choice","c":"traditions_are_passed_down","dir":"t2n","d":["young_people_are_often","respecting_differences_makes_a"]},
+        {"t":"typeword","c":"in_many_cultures_guests"},
+        {"t":"build","c":"if_people_respected_each","dir":"t2n","d":["festival","neighbor"]},
+        {"t":"fill","c":"he_felt_like_an"},
+        {"t":"choice","c":"respect","dir":"n2t","d":["society","tradition"]},
+        {"t":"speak","c":"it_is_considered_rude"}
+      ]
+    },
+    {
+      "id": "b2_05",
+      "exercises": [
+        {"t":"choice","c":"unemployment","dir":"t2n","big":true,"d":["pollution","crime"]},
+        {"t":"choice","c":"poverty","dir":"n2t","d":["government","solution"]},
+        {"t":"match","cs":["poverty","inequality","pollution","government"]},
+        {"t":"match","cs":["discrimination","solution","challenge","crime"]},
+        {"t":"build","c":"poverty_cannot_be_solved","dir":"n2t","d":["crime","government"]},
+        {"t":"build","c":"discrimination_at_work_should","dir":"audio","d":["solution","pollution"]},
+        {"t":"fill","c":"unemployment_has_risen_sharply"},
+        {"t":"listenpick","c":"the_city_has_been"},
+        {"t":"speak","c":"raising_awareness_is_the"},
+        {"t":"choice","c":"experts_warn_that_climate","dir":"t2n","d":["people_are_becoming_more","many_families_struggle_to"]},
+        {"t":"typeword","c":"volunteers_have_been_working"},
+        {"t":"build","c":"governments_should_do_more","dir":"t2n","d":["crime","awareness"]},
+        {"t":"fill","c":"if_nothing_is_done"},
+        {"t":"choice","c":"awareness","dir":"n2t","d":["crime","inequality"]},
+        {"t":"speak","c":"it_is_up_to"}
+      ]
+    }
+  ]
+}
