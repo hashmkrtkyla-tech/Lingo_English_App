@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_41",
+      "exercises": [
+        {"t":"choice","c":"obligation","dir":"t2n","big":true,"d":["permission","ability"]},
+        {"t":"choice","c":"permission","dir":"n2t","d":["advice","possibility"]},
+        {"t":"match","cs":["obligation","permission","advice","possibility"]},
+        {"t":"match","cs":["ability","necessary","forbidden","allowed"]},
+        {"t":"build","c":"you_must_wear_a_helmet","dir":"n2t","d":["advice","ability"]},
+        {"t":"build","c":"she_might_have_missed_the","dir":"audio","d":["forbidden","allowed"]},
+        {"t":"fill","c":"you_should_have_told_me"},
+        {"t":"listenpick","c":"he_cannot_be_serious_about"},
+        {"t":"speak","c":"you_do_not_have_to"},
+        {"t":"choice","c":"you_had_better_see_a","dir":"t2n","d":["visitors_are_not_allowed_to","she_could_swim_before_she"]},
+        {"t":"typeword","c":"it_must_have_been_difficult"},
+        {"t":"build","c":"she_may_arrive_later_than","dir":"t2n","d":["necessary","permission"]},
+        {"t":"fill","c":"you_ought_to_apologise_for"},
+        {"t":"choice","c":"allowed","dir":"n2t","d":["forbidden","advice"]},
+        {"t":"speak","c":"they_could_have_won_if"}
+      ]
+    },
+    {
+      "id": "b2_42",
+      "exercises": [
+        {"t":"choice","c":"construct","dir":"t2n","big":true,"d":["publish","damage"]},
+        {"t":"choice","c":"publish","dir":"n2t","d":["cancel","discover"]},
+        {"t":"match","cs":["construct","damage","cancel","discover"]},
+        {"t":"match","cs":["invent","publish","repair","deliver"]},
+        {"t":"build","c":"the_bridge_was_built_in","dir":"n2t","d":["invent","deliver"]},
+        {"t":"build","c":"the_flight_has_been_cancelled","dir":"audio","d":["repair","damage"]},
+        {"t":"fill","c":"the_package_will_be_delivered"},
+        {"t":"listenpick","c":"the_novel_was_published_in"},
+        {"t":"speak","c":"the_streets_were_damaged_by"},
+        {"t":"choice","c":"the_telephone_was_invented_by","dir":"t2n","d":["the_old_church_is_being","english_is_spoken_in_many"]},
+        {"t":"typeword","c":"the_roads_are_being_repaired"},
+        {"t":"build","c":"a_new_planet_was_discovered","dir":"t2n","d":["construct","publish"]},
+        {"t":"fill","c":"the_documents_should_be_signed"},
+        {"t":"choice","c":"deliver","dir":"n2t","d":["invent","repair"]},
+        {"t":"speak","c":"the_results_will_be_announced"}
+      ]
+    },
+    {
+      "id": "b2_43",
+      "exercises": [
+        {"t":"choice","c":"announce","dir":"t2n","big":true,"d":["reply","warn"]},
+        {"t":"choice","c":"warn","dir":"n2t","d":["claim","admit"]},
+        {"t":"match","cs":["announce","reply","warn","claim"]},
+        {"t":"match","cs":["complain","explain","inform","insist"]},
+        {"t":"build","c":"she_said_that_she_was","dir":"n2t","d":["claim","reply"]},
+        {"t":"build","c":"he_told_me_he_would","dir":"audio","d":["warn","insist"]},
+        {"t":"fill","c":"they_asked_me_where_i"},
+        {"t":"listenpick","c":"the_manager_announced_that_the"},
+        {"t":"speak","c":"she_explained_that_she_had"},
+        {"t":"choice","c":"he_warned_us_not_to","dir":"t2n","d":["she_asked_if_i_could","they_complained_that_the_food"]},
+        {"t":"typeword","c":"he_insisted_that_he_was"},
+        {"t":"build","c":"the_guide_informed_us_that","dir":"t2n","d":["announce","explain"]},
+        {"t":"fill","c":"she_replied_that_she_did"},
+        {"t":"choice","c":"insist","dir":"n2t","d":["complain","inform"]},
+        {"t":"speak","c":"he_claimed_that_he_had"}
+      ]
+    },
+    {
+      "id": "b2_44",
+      "exercises": [
+        {"t":"choice","c":"transitive","dir":"t2n","big":true,"d":["object","pattern"]},
+        {"t":"choice","c":"object","dir":"n2t","d":["subject","pattern"]},
+        {"t":"match","cs":["subject","object","pattern","structure"]},
+        {"t":"match","cs":["transitive","intransitive","rise","raise"]},
+        {"t":"build","c":"she_raised_her_hand_and","dir":"n2t","d":["subject","structure"]},
+        {"t":"build","c":"the_sun_rises_in_the","dir":"audio","d":["object","pattern"]},
+        {"t":"fill","c":"he_lay_down_on_the"},
+        {"t":"listenpick","c":"please_lay_the_book_on"},
+        {"t":"speak","c":"prices_have_risen_again_this"},
+        {"t":"choice","c":"she_gave_her_sister_a","dir":"t2n","d":["the_baby_slept_peacefully_all","the_teacher_made_us_laugh"]},
+        {"t":"typeword","c":"he_let_me_borrow_his"},
+        {"t":"build","c":"the_accident_happened_at_night","dir":"t2n","d":["object","subject"]},
+        {"t":"fill","c":"she_made_him_wait_outside"},
+        {"t":"choice","c":"intransitive","dir":"n2t","d":["transitive","subject"]},
+        {"t":"speak","c":"they_arrived_at_the_airport"}
+      ]
+    },
+    {
+      "id": "b2_45",
+      "exercises": [
+        {"t":"choice","c":"considerably","dir":"t2n","big":true,"d":["slightly","identical"]},
+        {"t":"choice","c":"slightly","dir":"n2t","d":["equally","superior"]},
+        {"t":"match","cs":["considerably","slightly","equally","identical"]},
+        {"t":"match","cs":["superior","inferior","far","twice"]},
+        {"t":"build","c":"this_exam_was_much_harder","dir":"n2t","d":["slightly","identical"]},
+        {"t":"build","c":"the_more_you_practise_the","dir":"audio","d":["inferior","equally"]},
+        {"t":"fill","c":"she_is_the_most_talented"},
+        {"t":"listenpick","c":"my_phone_is_slightly_cheaper"},
+        {"t":"speak","c":"the_two_designs_are_almost"},
+        {"t":"choice","c":"living_here_is_far_more","dir":"t2n","d":["he_works_twice_as_hard","this_is_by_far_the"]},
+        {"t":"typeword","c":"the_quality_is_considerably_better"},
+        {"t":"build","c":"the_older_i_get_the","dir":"t2n","d":["superior","far"]},
+        {"t":"fill","c":"she_runs_as_fast_as"},
+        {"t":"choice","c":"identical","dir":"n2t","d":["slightly","inferior"]},
+        {"t":"speak","c":"it_is_not_nearly_as"}
+      ]
+    }
+  ]
+        }
