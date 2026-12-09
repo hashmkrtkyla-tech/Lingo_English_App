@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_46",
+      "exercises": [
+        {"t":"choice","c":"negative","dir":"t2n","big":true,"d":["tense","clause"]},
+        {"t":"choice","c":"question","dir":"n2t","d":["noun","plural"]},
+        {"t":"match","cs":["tense","verb","noun","adjective"]},
+        {"t":"match","cs":["adverb","clause","plural","singular"]},
+        {"t":"build","c":"she_usually_works_at_home","dir":"n2t","d":["negative","question"]},
+        {"t":"build","c":"when_i_called_they_were","dir":"audio","d":["verb","plural"]},
+        {"t":"fill","c":"i_have_lived_in_this"},
+        {"t":"listenpick","c":"by_the_time_he_arrived"},
+        {"t":"speak","c":"if_it_rains_we_stay"},
+        {"t":"choice","c":"she_asked_me_whether_i","dir":"t2n","d":["the_letter_was_written_by","i_would_travel_more_if"]},
+        {"t":"typeword","c":"the_new_bridge_will_be"},
+        {"t":"build","c":"he_said_he_was_tired","dir":"t2n","d":["adverb","singular"]},
+        {"t":"fill","c":"you_should_have_called_before"},
+        {"t":"choice","c":"singular","dir":"n2t","d":["verb","adverb"]},
+        {"t":"speak","c":"the_more_i_study_the"}
+      ]
+    },
+    {
+      "id": "b2_47",
+      "exercises": [
+        {"t":"choice","c":"neither","dir":"t2n","big":true,"d":["until","whether"]},
+        {"t":"choice","c":"either","dir":"n2t","d":["whatever","although"]},
+        {"t":"match","cs":["although","whether","whenever","wherever"]},
+        {"t":"match","cs":["whoever","whatever","unless","until"]},
+        {"t":"build","c":"the_book_that_i_borrowed","dir":"n2t","d":["although","either"]},
+        {"t":"build","c":"he_asked_whether_we_had","dir":"audio","d":["unless","whoever"]},
+        {"t":"fill","c":"you_must_not_leave_until"},
+        {"t":"listenpick","c":"although_it_was_late_they"},
+        {"t":"speak","c":"this_road_is_being_repaired"},
+        {"t":"choice","c":"i_am_used_to_getting","dir":"t2n","d":["she_would_rather_stay_at","he_is_too_young_to_drive"]},
+        {"t":"typeword","c":"neither_of_my_brothers_likes"},
+        {"t":"build","c":"whatever_you_decide_i_will","dir":"t2n","d":["unless","whenever"]},
+        {"t":"fill","c":"we_would_have_won_if"},
+        {"t":"choice","c":"whenever","dir":"n2t","d":["until","whoever"]},
+        {"t":"speak","c":"she_told_me_she_had_never"}
+      ]
+    },
+    {
+      "id": "b2_48",
+      "exercises": [
+        {"t":"choice","c":"annual","dir":"t2n","big":true,"d":["dawn","season"]},
+        {"t":"choice","c":"weekly","dir":"n2t","d":["decade","midnight"]},
+        {"t":"match","cs":["calendar","decade","century","season"]},
+        {"t":"match","cs":["midnight","dawn","duration","punctual"]},
+        {"t":"build","c":"the_course_has_a_duration","dir":"n2t","d":["dawn","century"]},
+        {"t":"build","c":"she_is_always_punctual_for","dir":"audio","d":["decade","calendar"]},
+        {"t":"fill","c":"we_often_wake_up_at"},
+        {"t":"listenpick","c":"the_shop_stays_open_until"},
+        {"t":"speak","c":"i_check_my_calendar_before"},
+        {"t":"choice","c":"this_tradition_began_over_a","dir":"t2n","d":["we_have_a_team_meeting","time_passes_quickly_when_you"]},
+        {"t":"typeword","c":"winter_is_the_coldest_season"},
+        {"t":"build","c":"he_has_been_employed_here","dir":"t2n","d":["dawn","midnight"]},
+        {"t":"fill","c":"the_deadline_is_next_tuesday"},
+        {"t":"choice","c":"duration","dir":"n2t","d":["calendar","annual"]},
+        {"t":"speak","c":"good_time_management_saves_hours"}
+      ]
+    },
+    {
+      "id": "b2_49",
+      "exercises": [
+        {"t":"choice","c":"continent","dir":"t2n","big":true,"d":["japan","brazilian"]},
+        {"t":"choice","c":"nationality","dir":"n2t","d":["canada","egyptian"]},
+        {"t":"match","cs":["egypt","brazil","japan","canada"]},
+        {"t":"match","cs":["egyptian","brazilian","japanese","canadian"]},
+        {"t":"build","c":"brazil_is_the_largest_country","dir":"n2t","d":["egyptian","nationality"]},
+        {"t":"build","c":"millions_of_tourists_visit_egypt","dir":"audio","d":["canada","continent"]},
+        {"t":"fill","c":"she_holds_canadian_nationality_but"},
+        {"t":"listenpick","c":"japan_is_famous_for_its"},
+        {"t":"speak","c":"cairo_is_the_capital_and"},
+        {"t":"choice","c":"many_immigrants_move_to_canada","dir":"t2n","d":["asia_is_the_biggest_continent","the_border_between_the_two"]},
+        {"t":"typeword","c":"people_from_many_nationalities_live"},
+        {"t":"build","c":"our_new_colleague_is_a","dir":"t2n","d":["egypt","continent"]},
+        {"t":"fill","c":"egypt_has_one_of_the"},
+        {"t":"choice","c":"brazilian","dir":"n2t","d":["japanese","continent"]},
+        {"t":"speak","c":"which_country_would_you_like"}
+      ]
+    },
+    {
+      "id": "b2_50",
+      "exercises": [
+        {"t":"choice","c":"junction","dir":"t2n","big":true,"d":["fare","tram"]},
+        {"t":"choice","c":"delay","dir":"n2t","d":["ferry","passenger"]},
+        {"t":"match","cs":["ferry","tram","subway","terminal"]},
+        {"t":"match","cs":["timetable","fare","passenger","commuter"]},
+        {"t":"build","c":"the_subway_is_faster_than","dir":"n2t","d":["ferry","fare"]},
+        {"t":"build","c":"passengers_must_show_their_tickets","dir":"audio","d":["tram","junction"]},
+        {"t":"fill","c":"the_ferry_leaves_from_the"},
+        {"t":"listenpick","c":"check_the_timetable_before_you"},
+        {"t":"speak","c":"commuters_spend_hours_in_traffic"},
+        {"t":"choice","c":"bus_fares_have_increased_by","dir":"t2n","d":["we_missed_the_train_because","turn_left_at_the_next"]},
+        {"t":"typeword","c":"cycling_to_work_is_cheaper"},
+        {"t":"build","c":"the_tram_stops_outside_the","dir":"t2n","d":["fare","delay"]},
+        {"t":"fill","c":"flights_from_this_airport_are_often"},
+        {"t":"choice","c":"timetable","dir":"n2t","d":["terminal","commuter"]},
+        {"t":"speak","c":"public_transport_reduces_pollution_in"}
+      ]
+    }
+  ]
+}
