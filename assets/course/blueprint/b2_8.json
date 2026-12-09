@@ -1,0 +1,105 @@
+{
+  "level": "b2",
+  "lessons": [
+    {
+      "id": "b2_36",
+      "exercises": [
+        {"t":"choice","c":"yesterday","dir":"t2n","big":true,"d":["sold","invited"]},
+        {"t":"choice","c":"bought","dir":"n2t","d":["noticed","finished"]},
+        {"t":"match","cs":["bought","sold","wrote","forgot"]},
+        {"t":"match","cs":["arrived","noticed","invited","finished"]},
+        {"t":"build","c":"i_bought_this_jacket_two","dir":"n2t","d":["sold","noticed"]},
+        {"t":"build","c":"she_arrived_late_because_the","dir":"audio","d":["forgot","invited"]},
+        {"t":"fill","c":"he_forgot_his_umbrella_on"},
+        {"t":"listenpick","c":"we_finished_the_project_two"},
+        {"t":"speak","c":"nobody_noticed_the_mistake_until"},
+        {"t":"choice","c":"she_wrote_a_long_letter","dir":"t2n","d":["i_sold_my_old_bicycle","they_moved_to_a_bigger"]},
+        {"t":"typeword","c":"my_cousin_invited_us_to"},
+        {"t":"build","c":"did_you_see_the_film","dir":"t2n","d":["bought","arrived"]},
+        {"t":"fill","c":"i_did_not_recognize_him"},
+        {"t":"choice","c":"ago","dir":"n2t","d":["sold","wrote"]},
+        {"t":"speak","c":"where_did_you_buy_that"}
+      ]
+    },
+    {
+      "id": "b2_37",
+      "exercises": [
+        {"t":"choice","c":"depend","dir":"t2n","big":true,"d":["boil","usually"]},
+        {"t":"choice","c":"contain","dir":"n2t","d":["freeze","melt"]},
+        {"t":"match","cs":["always","usually","rarely","sometimes"]},
+        {"t":"match","cs":["freeze","melt","boil","belong"]},
+        {"t":"build","c":"water_boils_at_one_hundred","dir":"n2t","d":["freeze","sometimes"]},
+        {"t":"build","c":"she_usually_walks_to_work","dir":"audio","d":["rarely","belong"]},
+        {"t":"fill","c":"ice_melts_when_the_temperature"},
+        {"t":"listenpick","c":"this_box_contains_old_family"},
+        {"t":"speak","c":"my_brother_always_forgets_his"},
+        {"t":"choice","c":"the_price_depends_on_the","dir":"t2n","d":["does_she_work_on_weekends","these_books_belong_to_the"]},
+        {"t":"typeword","c":"the_museum_closes_early_on"},
+        {"t":"build","c":"he_rarely_eats_meat_these","dir":"t2n","d":["boil","contain"]},
+        {"t":"fill","c":"our_train_leaves_at_seven"},
+        {"t":"choice","c":"rarely","dir":"n2t","d":["melt","depend"]},
+        {"t":"speak","c":"sugar_dissolves_quickly_in_hot"}
+      ]
+    },
+    {
+      "id": "b2_38",
+      "exercises": [
+        {"t":"choice","c":"while","dir":"t2n","big":true,"d":["queue","storm"]},
+        {"t":"choice","c":"balcony","dir":"n2t","d":["thunder","crowd"]},
+        {"t":"match","cs":["storm","crowd","queue","balcony"]},
+        {"t":"match","cs":["thunder","lightning","pavement","suddenly"]},
+        {"t":"build","c":"i_was_waiting_in_the","dir":"n2t","d":["thunder","storm"]},
+        {"t":"build","c":"it_was_raining_heavily_while","dir":"audio","d":["crowd","balcony"]},
+        {"t":"fill","c":"the_crowd_was_cheering_when"},
+        {"t":"listenpick","c":"she_was_reading_on_the"},
+        {"t":"speak","c":"suddenly_the_lights_went_out"},
+        {"t":"choice","c":"they_were_arguing_during_the","dir":"t2n","d":["he_was_driving_too_fast","the_children_were_playing_on"]},
+        {"t":"typeword","c":"we_were_watching_the_storm"},
+        {"t":"build","c":"lightning_was_flashing_across_the","dir":"t2n","d":["pavement","balcony"]},
+        {"t":"fill","c":"what_were_you_doing_last"},
+        {"t":"choice","c":"during","dir":"n2t","d":["lightning","queue"]},
+        {"t":"speak","c":"he_fell_asleep_while_he"}
+      ]
+    },
+    {
+      "id": "b2_39",
+      "exercises": [
+        {"t":"choice","c":"appointment","dir":"t2n","big":true,"d":["traffic","rapidly"]},
+        {"t":"choice","c":"rent","dir":"n2t","d":["trend","nowadays"]},
+        {"t":"match","cs":["currently","nowadays","rapidly","gradually"]},
+        {"t":"match","cs":["trend","temporary","traffic","renovate"]},
+        {"t":"build","c":"the_city_is_changing_rapidly","dir":"n2t","d":["trend","traffic"]},
+        {"t":"build","c":"they_are_renovating_their_kitchen","dir":"audio","d":["rent","temporary"]},
+        {"t":"fill","c":"traffic_is_getting_worse_every"},
+        {"t":"listenpick","c":"prices_are_gradually_rising_in"},
+        {"t":"speak","c":"i_am_meeting_my_lawyer"},
+        {"t":"choice","c":"she_is_currently_looking_for_a","dir":"t2n","d":["we_are_staying_in_a","more_people_are_working_from"]},
+        {"t":"typeword","c":"he_is_renting_a_room"},
+        {"t":"build","c":"the_company_is_hiring_more","dir":"t2n","d":["trend","appointment"]},
+        {"t":"fill","c":"why_are_you_wearing_a"},
+        {"t":"choice","c":"temporary","dir":"n2t","d":["rent","rapidly"]},
+        {"t":"speak","c":"we_are_having_dinner_with"}
+      ]
+    },
+    {
+      "id": "b2_40",
+      "exercises": [
+        {"t":"choice","c":"likely","dir":"t2n","big":true,"d":["plan","upcoming"]},
+        {"t":"choice","c":"probably","dir":"n2t","d":["intend","forecast"]},
+        {"t":"match","cs":["predict","ambition","upcoming","eventually"]},
+        {"t":"match","cs":["forecast","intend","certain","plan"]},
+        {"t":"build","c":"i_am_going_to_start","dir":"n2t","d":["predict","forecast"]},
+        {"t":"build","c":"the_weather_forecast_says_it","dir":"audio","d":["ambition","upcoming"]},
+        {"t":"fill","c":"they_will_probably_arrive_before"},
+        {"t":"listenpick","c":"i_intend_to_study_abroad"},
+        {"t":"speak","c":"experts_predict_that_robots_will"},
+        {"t":"choice","c":"by_next_year_i_will","dir":"t2n","d":["the_train_is_about_to","our_upcoming_trip_will_cost"]},
+        {"t":"typeword","c":"she_will_eventually_find_a"},
+        {"t":"build","c":"this_time_next_week_we","dir":"t2n","d":["plan","intend"]},
+        {"t":"fill","c":"we_are_likely_to_finish"},
+        {"t":"choice","c":"forecast","dir":"n2t","d":["ambition","upcoming"]},
+        {"t":"speak","c":"her_ambition_is_to_become"}
+      ]
+    }
+  ]
+}
