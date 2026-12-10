@@ -1,0 +1,1250 @@
+{
+  "titles": {
+    "b1_01": "Mijn ervaringen",
+    "b1_02": "Heb je ooit...?",
+    "b1_03": "Gedurende en sinds",
+    "b1_04": "Net, al, nog",
+    "b1_05": "Mijn levensverhaal",
+    "b1_06": "Mijn prestaties",
+    "b1_07": "Ik was bezig met",
+    "b1_08": "Toen het gebeurde",
+    "b1_09": "Jeugdherinneringen",
+    "b1_10": "Belangrijke gebeurtenissen",
+    "b1_11": "Een verhaal vertellen",
+    "b1_12": "Voorspellingen",
+    "b1_13": "Vaste afspraken",
+    "b1_14": "Beloftes en aanbiedingen",
+    "b1_15": "Mijn carrièredoelen",
+    "b1_16": "Over tien jaar",
+    "b1_17": "Naar mijn mening",
+    "b1_18": "Het eens en oneens zijn",
+    "b1_19": "Voor- en nadelen",
+    "b1_20": "Geavanceerde vergelijkingen",
+    "b1_21": "Adviezen en suggesties",
+    "b1_22": "Beleefd ongelijk geven",
+    "b1_23": "Als dit gebeurt",
+    "b1_24": "Als ik jou was",
+    "b1_25": "Wat als...?"
+  },
+  "c": {
+    "i_have_visited_three": "Ik heb drie verschillende landen bezocht.",
+    "they_have_built_a": "Ze hebben een nieuw huis bij de zee gebouwd.",
+    "i_have_read_this": "Ik heb dit boek drie keer gelezen.",
+    "she_has_learned_to": "Ze heeft geleerd Italiaans te koken.",
+    "my_sister_has_broken": {
+      "t": "Mijn zus heeft haar telefoon weer gebroken.",
+      "g": [
+        6
+      ]
+    },
+    "our_team_has_won": {
+      "t": "Ons team heeft verschillende belangrijke prijzen gewonnen.",
+      "g": [
+        5
+      ]
+    },
+    "visited": "bezoeken",
+    "tried": "proberen",
+    "learned": "leren",
+    "met": "ontmoeten",
+    "we_have_met_many": "We hebben veel interessante mensen ontmoet.",
+    "he_has_tried_sushi": {
+      "t": "Hij heeft een paar keer sushi geprobeerd.",
+      "g": [
+        5
+      ]
+    },
+    "they_have_seen_that": "Ze hebben die film twee keer gezien.",
+    "i_have_written_a": {
+      "t": "Ik heb een paar korte verhalen geschreven.",
+      "g": [
+        6
+      ]
+    },
+    "my_brother_has_worked": "Mijn broer heeft bij drie bedrijven gewerkt.",
+    "we_have_eaten_at": "We hebben eerder in dat restaurant gegeten.",
+    "she_has_taken_many": "Ze heeft veel mooie foto's genomen.",
+    "i_have_lost_my": "Ik heb vanochtend mijn sleutels verloren.",
+    "seen": "zien",
+    "eaten": "eten",
+    "written": "schrijven",
+    "lost": "verliezen",
+    "you_have_grown_so": {
+      "t": "Je bent zo gegroeid, Sara!",
+      "g": [
+        3
+      ]
+    },
+    "have_you_ever_been": "Ben je ooit in Japan geweest?",
+    "my_parents_have_never": "Mijn ouders hebben nog nooit een familiediner gemist.",
+    "she_has_been_to": "Ze is twee keer in Spanje geweest.",
+    "yes_i_have_been": "Ja, ik ben er één keer geweest.",
+    "we_have_never_met": {
+      "t": "We hebben je ouders nog nooit ontmoet.",
+      "g": [
+        3
+      ]
+    },
+    "i_have_never_been": {
+      "t": "Ik ben nog nooit zo moe geweest.",
+      "g": [
+        5
+      ]
+    },
+    "ever": "ooit",
+    "never": "nooit",
+    "before": "eerder",
+    "once": "eens",
+    "no_i_have_never": "Nee, ik ben nog nooit in het buitenland geweest.",
+    "have_you_ever_eaten": {
+      "t": "Heb je ooit Indiaas eten gegeten?",
+      "g": [
+        3
+      ]
+    },
+    "she_has_never_flown": "Ze heeft nog nooit gevlogen.",
+    "have_they_ever_climbed": {
+      "t": "Hebben ze ooit een hoge berg beklommen?",
+      "g": [
+        5
+      ]
+    },
+    "i_have_never_seen": "Ik heb nog nooit sneeuw gezien.",
+    "has_he_ever_driven": "Heeft hij ooit een grote vrachtwagen bestuurd?",
+    "have_you_ever_spoken": "Heb je ooit met een beroemd persoon gesproken?",
+    "have_you_ever_lost": "Heb je ooit je paspoort verloren?",
+    "twice": "twee keer",
+    "flown": "vliegen",
+    "climbed": "beklimmen",
+    "driven": "rijden",
+    "yes_i_have_and": {
+      "t": "Ja, en het was verschrikkelijk.",
+      "g": [
+        4
+      ]
+    },
+    "i_have_lived_here": "Ik woon hier al vijf jaar.",
+    "how_long_have_you": "Hoe lang woon je al in Caïro?",
+    "i_have_been_awake": "Ik ben al wakker sinds vijf uur.",
+    "she_has_worked_here": "Ze werkt hier sinds januari.",
+    "we_have_waited_for": {
+      "t": "We hebben een uur lang op de bus gewacht.",
+      "g": [
+        8
+      ]
+    },
+    "our_teacher_has_been": {
+      "t": "Onze leraar is sinds maandag ziek.",
+      "g": [
+        5
+      ]
+    },
+    "for": "gedurende",
+    "since": "sinds",
+    "hours": "uren",
+    "weeks": "weken",
+    "we_have_known_each": "We kennen elkaar al heel lang.",
+    "he_has_studied_english": {
+      "t": "Hij studeert sinds vorig jaar Engels.",
+      "g": [
+        1
+      ]
+    },
+    "they_have_been_married": "Ze zijn al twintig jaar getrouwd.",
+    "i_have_had_this": {
+      "t": "Ik heb deze telefoon sinds 2022.",
+      "g": [
+        3
+      ]
+    },
+    "it_has_rained_for": "Het regent nu al drie dagen.",
+    "my_father_has_been": "Mijn vader is sinds 1995 arts.",
+    "they_have_played_football": "Ze voetballen samen sinds hun kindertijd.",
+    "she_has_lived_alone": "Ze woont alleen sinds haar zus is vertrokken.",
+    "years": "jaren",
+    "months": "maanden",
+    "monday": "maandag",
+    "childhood": "kindertijd",
+    "i_have_not_seen": {
+      "t": "Ik heb hem al maanden niet gezien.",
+      "g": [
+        6
+      ]
+    },
+    "i_have_just_finished": "Ik heb net mijn huiswerk afgemaakt.",
+    "have_you_packed_your": "Heb je je koffer al ingepakt?",
+    "he_has_just_gone": "Hij is net gaan lunchen.",
+    "she_has_already_left": {
+      "t": "Ze heeft het kantoor al verlaten.",
+      "g": [
+        3
+      ]
+    },
+    "has_the_film_started": {
+      "t": "Is de film al begonnen?",
+      "g": [
+        2
+      ]
+    },
+    "she_hasn't_answered_my": {
+      "t": "Ze heeft mijn bericht nog niet beantwoord.",
+      "g": [
+        6
+      ]
+    },
+    "just": "net",
+    "already": "al",
+    "yet": "nog",
+    "still": "nog steeds",
+    "have_you_called_your": "Heb je je moeder al gebeld?",
+    "we_have_not_eaten": {
+      "t": "We hebben het avondeten nog niet gegeten.",
+      "g": [
+        3
+      ]
+    },
+    "the_train_has_just": "De trein is net aangekomen op spoor twee.",
+    "he_has_already_booked": {
+      "t": "Hij heeft de hotelkamer al geboekt.",
+      "g": [
+        5
+      ]
+    },
+    "i_haven't_read_the": "Ik heb het nieuws vandaag nog niet gelezen.",
+    "they_have_just_started": "Ze zijn net een nieuw bedrijf begonnen.",
+    "we_have_already_seen": "We hebben al alle kamers gezien.",
+    "my_friends_have_already": "Mijn vrienden hebben de rekening al betaald.",
+    "finished": "beëindigen",
+    "arrived": "aankomen",
+    "left": "vertrekken",
+    "started": "beginnen",
+    "i_have_just_heard": {
+      "t": "Ik heb net geweldig nieuws gehoord.",
+      "g": [
+        3
+      ]
+    },
+    "i_was_born_in": "Ik ben geboren in een klein dorp.",
+    "when_did_you_start": "Wanneer ben je Engels gaan leren?",
+    "i_have_learned_a": "Ik heb veel over mezelf geleerd.",
+    "we_moved_to_the": "We zijn in 2010 naar de stad verhuisd.",
+    "i_have_traveled_to": {
+      "t": "Sindsdien heb ik naar veel landen gereisd.",
+      "g": [
+        5
+      ]
+    },
+    "they_bought_this_house": {
+      "t": "Ze hebben dit huis in 2015 gekocht.",
+      "g": [
+        6
+      ]
+    },
+    "born": "geboren",
+    "moved": "verhuizen",
+    "graduated": "afstuderen",
+    "married": "trouwen",
+    "i_have_lived_here_x": "Ik woon hier sinds dat jaar.",
+    "she_graduated_from_university": {
+      "t": "Ze is drie jaar geleden afgestudeerd.",
+      "g": [
+        5
+      ]
+    },
+    "she_has_worked_as": "Sindsdien werkt ze als verpleegster.",
+    "i_met_my_husband": {
+      "t": "Ik heb mijn man ontmoet toen ik twintig was.",
+      "g": [
+        3
+      ]
+    },
+    "we_have_been_married": "We zijn al acht jaar getrouwd.",
+    "last_summer_i_traveled": "Afgelopen zomer ben ik alleen naar Turkije gereisd.",
+    "they_have_repaired_the": "Ze hebben het dak al twee keer gerepareerd.",
+    "he_lost_his_job": "Hij heeft twee jaar geleden zijn baan verloren.",
+    "yesterday": "gisteren",
+    "recently": "onlangs",
+    "ago": "geleden",
+    "he_has_found_a": {
+      "t": "Hij heeft onlangs een betere baan gevonden.",
+      "g": [
+        6
+      ]
+    },
+    "i_have_passed_my": "Ik ben geslaagd voor mijn rijexamen.",
+    "my_students_have_improved": "Mijn leerlingen hebben hun Engels enorm verbeterd.",
+    "they_have_won_first": "Ze hebben de eerste prijs in de wedstrijd gewonnen.",
+    "she_has_finished_her": "Ze heeft haar universitaire studie afgerond.",
+    "i_have_learned_to": {
+      "t": "Ik heb leren gitaar spelen.",
+      "g": [
+        3
+      ]
+    },
+    "she_has_published_her": {
+      "t": "Ze heeft haar eerste roman gepubliceerd.",
+      "g": [
+        4
+      ]
+    },
+    "passed": "slagen",
+    "won": "winnen",
+    "achieved": "bereiken",
+    "completed": "voltooien",
+    "we_have_completed_the": "We hebben het project op tijd voltooid.",
+    "he_has_achieved_all": {
+      "t": "Hij heeft al zijn doelen bereikt.",
+      "g": [
+        5
+      ]
+    },
+    "i_am_proud_of": "Ik ben trots op wat ik heb gedaan.",
+    "my_team_has_finally": {
+      "t": "Mijn team heeft eindelijk de top bereikt.",
+      "g": [
+        3
+      ]
+    },
+    "she_has_run_three": "Ze heeft tot nu toe drie marathons gelopen.",
+    "they_have_raised_money": "Ze hebben geld ingezameld voor een ziekenhuis.",
+    "i_have_never_given": "Ik heb mijn dromen nooit opgegeven.",
+    "he_has_become_the": "Hij is de beste speler hier geworden.",
+    "proud": "trots",
+    "prize": "prijs",
+    "degree": "diploma",
+    "finally": "eindelijk",
+    "we_have_saved_enough": {
+      "t": "We hebben genoeg geld gespaard om te reizen.",
+      "g": [
+        2
+      ]
+    },
+    "i_was_sleeping_at": "Ik sliep gisternacht om middernacht.",
+    "who_was_he_talking": "Met wie praatte hij aan de telefoon?",
+    "i_was_thinking_about": "Ik dacht vanochtend aan je.",
+    "what_were_you_doing": "Wat deed je gisteren om acht uur?",
+    "were_you_studying_all": {
+      "t": "Studeerde je de hele nacht voor het examen?",
+      "g": [
+        7
+      ]
+    },
+    "she_was_wearing_a": {
+      "t": "Ze droeg een mooie rode jurk.",
+      "g": [
+        5
+      ]
+    },
+    "sleeping": "slapen",
+    "cooking": "koken",
+    "waiting": "wachten",
+    "watching": "kijken",
+    "she_was_cooking_dinner": {
+      "t": "Ze was het avondeten voor haar gasten aan het koken.",
+      "g": [
+        9
+      ]
+    },
+    "they_were_watching_a": {
+      "t": "Ze waren thuis een film aan het kijken.",
+      "g": [
+        7
+      ]
+    },
+    "it_was_raining_all": "Het regende gisteren de hele middag.",
+    "we_were_waiting_for": {
+      "t": "We stonden samen op de bus te wachten.",
+      "g": [
+        7
+      ]
+    },
+    "he_was_driving_too": "Hij reed te snel op de snelweg.",
+    "i_wasn't_listening_to": "Ik luisterde niet goed naar de leraar.",
+    "we_were_playing_cards": "We speelden kaart tot middernacht.",
+    "the_children_were_laughing": "De kinderen lachten in de tuin.",
+    "driving": "autorijden",
+    "studying": "studeren",
+    "laughing": "lachen",
+    "thinking": "denken",
+    "my_parents_were_traveling": {
+      "t": "Mijn ouders waren vorige maand door Italië aan het reizen.",
+      "g": [
+        9
+      ]
+    },
+    "i_was_sleeping_when": "Ik sliep toen je belde.",
+    "the_baby_woke_up": "De baby werd wakker terwijl ik aan het koken was.",
+    "what_were_you_doing_when": "Wat deed je toen ik belde?",
+    "she_was_cooking_while": "Ze kookte terwijl hij las.",
+    "they_were_laughing_when": {
+      "t": "Ze lachten toen de leraar binnenkwam.",
+      "g": [
+        4
+      ]
+    },
+    "when_he_heard_the": {
+      "t": "Toen hij het nieuws hoorde, huilde hij.",
+      "g": [
+        3
+      ]
+    },
+    "when": "toen",
+    "while": "terwijl",
+    "suddenly": "plotseling",
+    "then": "dan",
+    "when_i_arrived_they": "Toen ik aankwam, aten ze al.",
+    "the_phone_rang_while": {
+      "t": "De telefoon ging terwijl we aan het eten waren.",
+      "g": [
+        2
+      ]
+    },
+    "suddenly_the_lights_went": "Plotseling ging het licht uit.",
+    "after": "daarna",
+    "he_fell_while_he": {
+      "t": "Hij viel terwijl hij in een boom klom.",
+      "g": [
+        7
+      ]
+    },
+    "when_the_rain_stopped": "Toen de regen ophield, gingen we naar buiten.",
+    "i_met_my_best": "Ik heb mijn beste vriend ontmoet tijdens mijn studie in het buitenland.",
+    "we_were_walking_home": "We liepen naar huis toen het begon te regenen.",
+    "she_was_crossing_the": "Ze stak de straat over toen het gebeurde.",
+    "later": "later",
+    "during": "tijdens",
+    "until": "tot",
+    "while_i_was_waiting": {
+      "t": "Terwijl ik wachtte, las ik een tijdschrift.",
+      "g": [
+        6
+      ]
+    },
+    "i_used_to_play": "Vroeger speelde ik elke dag buiten.",
+    "he_used_to_wear": "Als kind droeg hij een bril.",
+    "i_miss_the_way": "Ik mis hoe we vroeger leefden.",
+    "we_used_to_visit": "We bezochten vroeger vaak onze grootouders.",
+    "i_used_to_hate": {
+      "t": "Vroeger haatte ik het om vroeg op te staan.",
+      "g": [
+        1
+      ]
+    },
+    "we_used_to_swim": {
+      "t": "Vroeger zwommen we in de rivier.",
+      "g": [
+        5
+      ]
+    },
+    "used": "vroeger",
+    "memories": "herinneringen",
+    "grandparents": "grootouders",
+    "toys": "speelgoed",
+    "she_used_to_be": "Vroeger was ze bang voor honden.",
+    "he_didn't_use_to": {
+      "t": "Vroeger hield hij niet van groenten.",
+      "g": [
+        5
+      ]
+    },
+    "did_you_use_to": "Liep je vroeger naar school?",
+    "we_used_to_live": {
+      "t": "Vroeger woonden we in een klein dorp.",
+      "g": [
+        6
+      ]
+    },
+    "my_father_used_to": "Mijn vader vertelde ons vroeger verhalen.",
+    "they_used_to_collect": "Ze verzamelden vroeger oude munten.",
+    "our_neighbors_used_to": "Onze buren gaven ons vroeger snoep.",
+    "there_used_to_be": "Vroeger was hier een park.",
+    "neighborhood": "buurt",
+    "school": "school",
+    "summer": "zomer",
+    "she_used_to_cry": {
+      "t": "Op haar eerste dag huilde ze.",
+      "g": [
+        4
+      ]
+    },
+    "my_sister_got_married": "Mijn zus is vorig jaar getrouwd.",
+    "my_first_day_at": "Mijn eerste werkdag was spannend.",
+    "we_took_many_photos": "We hebben veel foto's gemaakt op het feest.",
+    "the_wedding_was_held": "De bruiloft vond plaats bij de zee.",
+    "they_celebrated_their_anniversary": {
+      "t": "Ze vierden hun jubileum in een restaurant.",
+      "g": [
+        3
+      ]
+    },
+    "he_became_a_father": {
+      "t": "Hij is twee jaar geleden vader geworden.",
+      "g": [
+        5
+      ]
+    },
+    "wedding": "bruiloft",
+    "birthday": "verjaardag",
+    "graduation": "diploma-uitreiking",
+    "festival": "festival",
+    "we_celebrated_my_graduation": "We hebben mijn diploma-uitreiking met de familie gevierd.",
+    "it_was_the_most": {
+      "t": "Het was de meest gedenkwaardige dag ooit.",
+      "g": [
+        4
+      ]
+    },
+    "my_grandfather_died_when": "Mijn opa overleed toen ik tien was.",
+    "we_moved_to_a": {
+      "t": "In 2018 zijn we naar een nieuw land verhuisd.",
+      "g": [
+        7
+      ]
+    },
+    "she_won_an_important": "Ze won afgelopen lente een belangrijke prijs.",
+    "the_festival_takes_place": "Het festival vindt elke herfst plaats.",
+    "hundreds_of_people_attended": "Honderden mensen woonden het concert bij.",
+    "i_will_never_forget": "Ik zal die dag nooit vergeten.",
+    "anniversary": "jubileum",
+    "ceremony": "ceremonie",
+    "memorable": "gedenkwaardig",
+    "celebrated": "vieren",
+    "the_ceremony_started_at": {
+      "t": "De ceremonie begon om zes uur.",
+      "g": [
+        1
+      ]
+    },
+    "first_i_woke_up": "Eerst werd ik wakker en zette ik koffie.",
+    "let_me_tell_you": "Laat me je vertellen wat er gisteren gebeurde.",
+    "it_was_the_strangest": "Het was de vreemdste dag van mijn leven.",
+    "then_i_walked_to": "Daarna liep ik naar de bushalte.",
+    "the_king_was_surprised": {
+      "t": "De koning was verrast en een beetje bang.",
+      "g": [
+        3
+      ]
+    },
+    "in_the_end_everyone": {
+      "t": "Uiteindelijk was iedereen blij.",
+      "g": [
+        2
+      ]
+    },
+    "first": "eerst",
+    "next": "vervolgens",
+    "next_i_realized_i": "Vervolgens besefte ik dat ik mijn portemonnee was vergeten.",
+    "i_ran_back_home": {
+      "t": "Ik rende zo snel mogelijk terug naar huis.",
+      "g": [
+        1
+      ]
+    },
+    "finally_i_caught_the": "Eindelijk haalde ik de bus op het nippertje.",
+    "once_upon_a_time": {
+      "t": "Er was eens een koning.",
+      "g": [
+        4
+      ]
+    },
+    "he_lived_alone_in": "Hij woonde alleen in een enorm kasteel.",
+    "one_day_a_stranger": "Op een dag klopte een vreemdeling aan de deur.",
+    "that_story_always_makes": "Dat verhaal laat mijn kinderen altijd lachen.",
+    "after_a_long_talk": "Na een lang gesprek werden ze goede vrienden.",
+    "story": "verhaal",
+    "beginning": "begin",
+    "ending": "einde",
+    "they_traveled_together_to": {
+      "t": "Ze reisden samen naar veel verre landen.",
+      "g": [
+        5
+      ]
+    },
+    "i_think_it_will": {
+      "t": "Ik denk dat het morgen gaat regenen.",
+      "g": [
+        6
+      ]
+    },
+    "in_the_future_people": "In de toekomst zullen mensen langer leven.",
+    "she_is_going_to": "Ze krijgt in mei een baby.",
+    "look_at_those_clouds": "Kijk naar die wolken, het gaat regenen.",
+    "i'm_sure_you_will": {
+      "t": "Ik weet zeker dat je deze film geweldig zult vinden.",
+      "g": [
+        6
+      ]
+    },
+    "our_team_is_going": {
+      "t": "Ons team gaat vandaag winnen.",
+      "g": [
+        4
+      ]
+    },
+    "probably": "waarschijnlijk",
+    "maybe": "misschien",
+    "certainly": "zeker",
+    "soon": "binnenkort",
+    "she_will_probably_pass": "Ze zal het examen waarschijnlijk makkelijk halen.",
+    "i_think_technology_will": {
+      "t": "Ik denk dat technologie ons leven zal veranderen.",
+      "g": [
+        3
+      ]
+    },
+    "he_is_going_to": "Hij wordt binnenkort vader.",
+    "tomorrow": "morgen",
+    "we_won't_arrive_before": {
+      "t": "We zullen niet voor negen uur aankomen.",
+      "g": [
+        6
+      ]
+    },
+    "maybe_they_will_move": "Misschien verhuizen ze naar een andere stad.",
+    "be_careful_the_baby": "Pas op, de baby gaat vallen!",
+    "i_don't_think_he": "Ik denk niet dat hij komt.",
+    "prices_will_certainly_go": "De prijzen zullen volgend jaar zeker stijgen.",
+    "future": "toekomst",
+    "tonight": "vanavond",
+    "expect": "verwachten",
+    "do_you_think_it": {
+      "t": "Denk je dat het vanavond gaat sneeuwen?",
+      "g": [
+        6
+      ]
+    },
+    "i'm_meeting_my_manager": "Ik ontmoet morgen om tien uur mijn manager.",
+    "is_he_picking_you": "Haalt hij je om twaalf uur op?",
+    "i'm_not_doing_anything": "Ik doe morgenavond niets bijzonders.",
+    "we_are_flying_to": "We vliegen vrijdag naar Dubai.",
+    "are_you_working_on": {
+      "t": "Werk je zaterdag?",
+      "g": [
+        0
+      ]
+    },
+    "she's_starting_her_new": {
+      "t": "Ze begint maandag aan haar nieuwe baan.",
+      "g": [
+        1
+      ]
+    },
+    "appointment": "afspraak",
+    "meeting": "vergadering",
+    "flight": "vlucht",
+    "weekend": "weekend",
+    "she's_seeing_the_dentist": "Ze gaat vanmiddag naar de tandarts.",
+    "what_are_you_doing": {
+      "t": "Wat ga je dit weekend doen?",
+      "g": [
+        4
+      ]
+    },
+    "they_are_getting_married": "Ze gaan in juni trouwen.",
+    "i'm_having_dinner_with": {
+      "t": "Vanavond ga ik met vrienden eten.",
+      "g": [
+        5
+      ]
+    },
+    "he_isn't_coming_to": "Hij komt niet naar het feest.",
+    "we_are_moving_to": "We verhuizen naar een groter huis.",
+    "we're_visiting_the_museum": "We bezoeken het museum met onze leraar.",
+    "my_parents_are_arriving": "Mijn ouders komen maandagochtend aan.",
+    "tickets": "kaartjes",
+    "dentist": "tandarts",
+    "party": "feest",
+    "plans": "plannen",
+    "i've_booked_the_tickets": {
+      "t": "Ik heb de kaartjes voor volgende zondag geboekt.",
+      "g": [
+        3
+      ]
+    },
+    "i_promise_i_will": {
+      "t": "Ik beloof dat ik je vanavond bel.",
+      "g": [
+        1
+      ]
+    },
+    "you_can_trust_me": "Je kunt me vertrouwen, ik vergeet het niet.",
+    "i'll_give_you_my": "Ik geef je voor vrijdag mijn antwoord.",
+    "i'll_help_you_with": "Ik help je met je huiswerk.",
+    "i'll_pay_for_dinner": {
+      "t": "Deze keer betaal ik het avondeten.",
+      "g": [
+        2
+      ]
+    },
+    "let_me_repair_your": {
+      "t": "Laat me je fiets dit weekend repareren.",
+      "g": [
+        6
+      ]
+    },
+    "promise": "belofte",
+    "offer": "aanbod",
+    "help": "helpen",
+    "carry": "dragen",
+    "shall_i_open_the": "Zal ik het raam voor je openen?",
+    "don't_worry_i'll_carry": {
+      "t": "Maak je geen zorgen, ik draag je tassen wel.",
+      "g": [
+        5
+      ]
+    },
+    "i_will_never_tell": "Ik zal nooit iemand je geheim vertellen.",
+    "we'll_pick_you_up": {
+      "t": "We halen je op van het vliegveld.",
+      "g": [
+        6
+      ]
+    },
+    "i_promise_i_won't": "Ik beloof dat ik niet weer te laat kom.",
+    "would_you_like_some": "Wil je wat thee of koffie?",
+    "i'll_do_the_dishes": "Ik doe de afwas als jij kookt.",
+    "can_i_give_you": "Mag ik je een lift naar huis geven?",
+    "repair": "repareren",
+    "return": "teruggeven",
+    "secret": "geheim",
+    "trust": "vertrouwen",
+    "i'll_return_your_book": {
+      "t": "Ik geef je boek maandag terug.",
+      "g": [
+        5
+      ]
+    },
+    "my_main_goal_is": "Mijn belangrijkste doel is arts worden.",
+    "to_succeed_you_must": "Om te slagen mag je nooit stoppen met leren.",
+    "i'd_like_to_start": "Ik wil graag mijn eigen bedrijf beginnen.",
+    "i_want_to_build": "Ik wil een succesvolle carrière opbouwen.",
+    "i_hope_to_earn": {
+      "t": "Ik hoop een beter salaris te verdienen.",
+      "g": [
+        4
+      ]
+    },
+    "i_intend_to_learn": {
+      "t": "Ik ben van plan drie talen te leren.",
+      "g": [
+        5
+      ]
+    },
+    "career": "carrière",
+    "goal": "doel",
+    "promotion": "promotie",
+    "salary": "salaris",
+    "she_hopes_to_get": "Ze hoopt binnenkort een promotie te krijgen.",
+    "i'm_planning_to_study": {
+      "t": "Ik ben van plan volgend jaar bedrijfskunde te studeren.",
+      "g": [
+        6
+      ]
+    },
+    "he_dreams_of_opening": "Hij droomt ervan zijn eigen bedrijf te beginnen.",
+    "i_need_to_improve": {
+      "t": "Ik moet mijn computervaardigheden verbeteren.",
+      "g": [
+        3
+      ]
+    },
+    "she_would_like_to": "Ze zou ooit graag in het buitenland willen werken.",
+    "my_dream_job_is": "Mijn droombaan is piloot zijn.",
+    "she_is_working_hard": "Ze werkt hard om haar doelen te bereiken.",
+    "we_aim_to_finish": "We streven ernaar het project vroeg af te ronden.",
+    "experience": "ervaring",
+    "skills": "vaardigheden",
+    "company": "bedrijf",
+    "dream": "droom",
+    "he_is_looking_for": {
+      "t": "Hij zoekt meer werkervaring.",
+      "g": [
+        3
+      ]
+    },
+    "in_ten_years_i": "Over tien jaar ben ik dertig.",
+    "i_will_not_be": "Ik zal niet bang zijn voor falen.",
+    "in_a_decade_everything": "Over een decennium ziet alles er anders uit.",
+    "hopefully_i_will_own": "Hopelijk heb ik straks een kleine bakkerij.",
+    "i_hope_i_will": {
+      "t": "Ik hoop dat ik nog gezond ben.",
+      "g": [
+        5
+      ]
+    },
+    "robots_will_probably_do": {
+      "t": "Robots zullen waarschijnlijk het meeste huishoudwerk doen.",
+      "g": [
+        5
+      ]
+    },
+    "decade": "decennium",
+    "hopefully": "hopelijk",
+    "retire": "met pensioen gaan",
+    "wealthy": "rijk",
+    "by_then_i_will": "Tegen die tijd heb ik de universiteit afgerond.",
+    "my_children_will_be": {
+      "t": "Mijn kinderen zijn dan tieners.",
+      "g": [
+        4
+      ]
+    },
+    "i_imagine_i_will": "Ik stel me voor dat ik in het buitenland woon.",
+    "she_will_probably_be": {
+      "t": "Ze zal waarschijnlijk als ingenieur werken.",
+      "g": [
+        4
+      ]
+    },
+    "cities_will_be_cleaner": "Steden zullen schoner en veel rustiger zijn.",
+    "we_will_travel_by": "Ooit reizen we met vliegende auto's.",
+    "will_you_still_live": "Woon je dan nog steeds in deze stad?",
+    "my_parents_will_have": "Mijn ouders zijn tegen die tijd met pensioen.",
+    "healthy": "gezond",
+    "settled": "gevestigd",
+    "imagine": "zich voorstellen",
+    "someday": "ooit",
+    "i_will_have_saved": {
+      "t": "Ik heb dan genoeg geld om te reizen gespaard.",
+      "g": [
+        8
+      ]
+    },
+    "in_my_opinion_learning": "Naar mijn mening is talen leren belangrijk.",
+    "i_strongly_believe_honesty": "Ik ben ervan overtuigd dat eerlijkheid het langst duurt.",
+    "if_you_ask_me": "Als je het mij vraagt, is het een geweldig idee.",
+    "i_believe_children_should": "Ik vind dat kinderen elke dag moeten lezen.",
+    "it_seems_to_me": {
+      "t": "Het lijkt mij dat hij gelijk heeft.",
+      "g": [
+        1
+      ]
+    },
+    "i'm_not_sure_but": {
+      "t": "Ik weet het niet zeker, maar ik denk van wel.",
+      "g": [
+        4
+      ]
+    },
+    "opinion": "mening",
+    "believe": "geloven",
+    "honestly": "eerlijk gezegd",
+    "personally": "persoonlijk",
+    "personally_i_prefer_studying": "Persoonlijk studeer ik liever in de ochtend.",
+    "as_far_as_i'm": {
+      "t": "Wat mij betreft is het te duur.",
+      "g": [
+        6
+      ]
+    },
+    "i_think_the_film": "Ik vond de film een beetje saai.",
+    "to_be_honest_i": {
+      "t": "Eerlijk gezegd hou ik niet van pittig eten.",
+      "g": [
+        6
+      ]
+    },
+    "from_my_point_of": "Vanuit mijn standpunt is beweging essentieel.",
+    "i_feel_that_people": "Ik heb het gevoel dat mensen te veel tijd online doorbrengen.",
+    "in_my_view_public": "Volgens mij zou openbaar vervoer goedkoper moeten zijn.",
+    "i'm_convinced_that_this": "Ik ben ervan overtuigd dat dit plan zal werken.",
+    "important": "belangrijk",
+    "true": "waar",
+    "wrong": "fout",
+    "view": "standpunt",
+    "what_is_your_opinion": {
+      "t": "Wat is jouw mening over sociale media?",
+      "g": [
+        3
+      ]
+    },
+    "i_completely_agree_with": "Daar ben ik het helemaal mee eens.",
+    "i_couldn't_agree_more": "Ik ben het volledig eens met je idee.",
+    "sorry_but_i_see": "Sorry, maar ik zie het anders.",
+    "that's_exactly_what_i": "Dat is precies wat ik dacht.",
+    "neither_do_i_i": {
+      "t": "Ik ook niet. Ik voel hetzelfde.",
+      "g": [
+        5
+      ]
+    },
+    "we'll_have_to_agree": {
+      "t": "We moeten het maar oneens zijn.",
+      "g": [
+        4
+      ]
+    },
+    "agree": "het eens zijn",
+    "disagree": "het oneens zijn",
+    "exactly": "precies",
+    "absolutely": "absoluut",
+    "i'm_afraid_i_don't": "Helaas ben ik het daar niet mee eens.",
+    "you_have_a_good": {
+      "t": "Daar heb je een goed punt.",
+      "g": [
+        5
+      ]
+    },
+    "i_see_what_you": "Ik begrijp wat je bedoelt, maar ik ben het oneens.",
+    "i_partly_agree_but": {
+      "t": "Ik ben het gedeeltelijk eens, maar zo simpel is het niet.",
+      "g": [
+        3
+      ]
+    },
+    "absolutely_that's_a_brilliant": "Absoluut! Dat is een briljant idee.",
+    "i_don't_think_that's": "Ik denk niet dat dat helemaal waar is.",
+    "that_may_be_true": "Dat kan waar zijn, maar denk aan de kosten.",
+    "you're_right_i_hadn't": "Je hebt gelijk, daar had ik niet aan gedacht.",
+    "partly": "gedeeltelijk",
+    "point": "punt",
+    "argue": "discussiëren",
+    "convince": "overtuigen",
+    "i'd_say_the_opposite": {
+      "t": "Ik zou eigenlijk het tegenovergestelde zeggen.",
+      "g": [
+        4
+      ]
+    },
+    "one_advantage_is_that": "Een voordeel is dat het tijd bespaart.",
+    "studying_abroad_is_expensive": "Studeren in het buitenland is duur, maar het is het waard.",
+    "weighing_the_pros_and": "Het afwegen van de voor- en nadelen kost tijd.",
+    "a_big_disadvantage_is": "Een groot nadeel zijn de hoge kosten.",
+    "living_in_a_city": {
+      "t": "Wonen in een stad heeft verschillende voordelen.",
+      "g": [
+        6
+      ]
+    },
+    "the_biggest_benefit_is": {
+      "t": "Het grootste voordeel is nieuwe mensen ontmoeten.",
+      "g": [
+        6
+      ]
+    },
+    "advantage": "voordeel",
+    "disadvantage": "nadeel",
+    "benefit": "nut",
+    "drawback": "keerzijde",
+    "working_from_home_has": "Thuiswerken heeft veel voordelen.",
+    "on_the_other_hand": {
+      "t": "Aan de andere kant kan het eenzaam zijn.",
+      "g": [
+        6
+      ]
+    },
+    "cars_are_convenient_but": "Auto's zijn handig, maar vervuilen de lucht.",
+    "the_main_drawback_is": {
+      "t": "De belangrijkste keerzijde is de lange wachttijd.",
+      "g": [
+        6
+      ]
+    },
+    "online_shopping_is_quick": "Online winkelen is snel en makkelijk.",
+    "however_you_cannot_touch": "Je kunt de producten echter niet aanraken.",
+    "a_disadvantage_of_the": "Een nadeel van het plan is het lawaai.",
+    "there_is_always_a": "Er is altijd een risico op mislukking.",
+    "cost": "kosten",
+    "convenient": "handig",
+    "risk": "risico",
+    "quick": "snel",
+    "public_transport_is_cheaper": {
+      "t": "Openbaar vervoer is goedkoper dan een auto bezitten.",
+      "g": [
+        7
+      ]
+    },
+    "this_bag_is_as": "Deze tas is net zo zwaar als die.",
+    "my_phone_is_slightly": "Mijn telefoon is iets goedkoper dan de jouwe.",
+    "nobody_is_as_patient": "Niemand is zo geduldig als mijn moeder.",
+    "she_isn't_as_tall": "Ze is niet zo lang als haar broer.",
+    "it's_the_least_expensive": {
+      "t": "Het is het goedkoopste hotel van de stad.",
+      "g": [
+        3
+      ]
+    },
+    "the_harder_we_work": {
+      "t": "Hoe harder we werken, hoe eerder we klaar zijn.",
+      "g": [
+        5
+      ]
+    },
+    "equal": "gelijk",
+    "same": "zelfde",
+    "different": "anders",
+    "similar": "vergelijkbaar",
+    "the_more_i_practice": "Hoe meer ik oefen, hoe beter ik word.",
+    "the_earlier_you_leave": {
+      "t": "Hoe eerder je vertrekt, hoe sneller je aankomt.",
+      "g": [
+        5
+      ]
+    },
+    "the_more_you_read": "Hoe meer je leest, hoe meer je leert.",
+    "this_test_was_much": {
+      "t": "Deze toets was veel moeilijker dan de vorige.",
+      "g": [
+        4
+      ]
+    },
+    "cairo_is_not_nearly": "Caïro is lang niet zo koud als Moskou.",
+    "he_drives_more_carefully": "Hij rijdt voorzichtiger dan zijn vader.",
+    "life_here_is_twice": "Het leven hier is twee keer zo duur als vroeger.",
+    "this_is_by_far": "Dit is veruit het beste restaurant hier.",
+    "more": "meer",
+    "less": "minder",
+    "most": "het meest",
+    "least": "het minst",
+    "her_english_is_getting": {
+      "t": "Haar Engels wordt steeds beter.",
+      "g": [
+        4
+      ]
+    },
+    "you_should_drink_more": "Je zou elke dag meer water moeten drinken.",
+    "you'd_better_not_drive": "Je kunt beter niet rijden als je moe bent.",
+    "should_i_take_the": "Moet ik de trein of de bus nemen?",
+    "you'd_better_take_an": "Neem vandaag maar een paraplu mee.",
+    "you_ought_to_apologize": {
+      "t": "Je zou je bij haar moeten verontschuldigen.",
+      "g": [
+        6
+      ]
+    },
+    "my_advice_is_to": {
+      "t": "Mijn advies is vroeg te beginnen.",
+      "g": [
+        1
+      ]
+    },
+    "advice": "advies",
+    "suggest": "voorstellen",
+    "recommend": "aanbevelen",
+    "should": "zou moeten",
+    "i_suggest_we_leave": "Ik stel voor dat we vertrekken voor de drukte.",
+    "why_don't_you_talk": {
+      "t": "Waarom praat je niet met je leraar?",
+      "g": [
+        1
+      ]
+    },
+    "you_shouldn't_stay_up": "Je zou niet zo laat op moeten blijven.",
+    "you_had_better_see": {
+      "t": "Je kunt beter snel naar een dokter gaan.",
+      "g": [
+        6
+      ]
+    },
+    "how_about_trying_a": "Wat dacht je van een ander restaurant?",
+    "i_recommend_reading_this": "Ik raad aan dit boek eerst te lezen.",
+    "maybe_you_could_ask": "Misschien kun je je buren om hulp vragen.",
+    "let's_take_a_short": "Laten we nu even pauzeren.",
+    "rest": "rust",
+    "careful": "voorzichtig",
+    "wise": "wijs",
+    "sensible": "verstandig",
+    "you_shouldn't_spend_all": {
+      "t": "Je zou niet al je spaargeld moeten uitgeven.",
+      "g": [
+        5
+      ]
+    },
+    "i_see_your_point": "Ik begrijp je punt, maar ik ben het er niet mee eens.",
+    "please_don't_take_this": "Neem dit alsjeblieft niet verkeerd op.",
+    "we_may_simply_see": "Misschien zien we de dingen gewoon anders.",
+    "with_respect_i_think": "Met alle respect, ik denk dat je het mis hebt.",
+    "i_respect_your_opinion": {
+      "t": "Ik respecteer je mening, maar ik ben het oneens.",
+      "g": [
+        1
+      ]
+    },
+    "that's_a_fair_point": {
+      "t": "Dat is een terecht punt, maar overweeg dit.",
+      "g": [
+        6
+      ]
+    },
+    "respect": "respect",
+    "perhaps": "wellicht",
+    "understand": "begrijpen",
+    "however": "echter",
+    "i_understand_but_i": "Ik begrijp het, maar ik heb een andere kijk.",
+    "perhaps_we_could_look": {
+      "t": "Misschien kunnen we er anders naar kijken.",
+      "g": [
+        4
+      ]
+    },
+    "i'm_not_sure_i": "Ik weet niet zeker of ik het daarmee eens ben.",
+    "that's_interesting_but_i": {
+      "t": "Dat is interessant, maar ik zie het anders.",
+      "g": [
+        2
+      ]
+    },
+    "although_you're_right_there's": "Hoewel je gelijk hebt, is er een andere kant.",
+    "forgive_me_but_i": "Vergeef me, maar zo zie ik het niet.",
+    "i_hear_you_but": "Ik hoor je, maar ik ben niet overtuigd.",
+    "could_i_offer_a": "Mag ik hier een ander perspectief bieden?",
+    "although": "hoewel",
+    "politely": "beleefd",
+    "mistaken": "vergist",
+    "concern": "zorg",
+    "i'm_afraid_the_facts": {
+      "t": "Ik vrees dat de feiten anders zeggen.",
+      "g": [
+        4
+      ]
+    },
+    "if_it_rains_we": {
+      "t": "Als het regent, blijven we thuis.",
+      "g": [
+        2
+      ]
+    },
+    "if_you_don't_hurry": "Als je je niet haast, mis je de bus.",
+    "i'll_lend_you_money": "Ik leen je geld als je het belooft.",
+    "if_you_study_hard": "Als je hard studeert, slaag je.",
+    "what_will_you_do": {
+      "t": "Wat ga je doen als je faalt?",
+      "g": [
+        6
+      ]
+    },
+    "if_the_shop_is": {
+      "t": "Als de winkel gesloten is, bestellen we online.",
+      "g": [
+        3
+      ]
+    },
+    "if": "als",
+    "unless": "tenzij",
+    "otherwise": "anders",
+    "happen": "gebeuren",
+    "i'll_call_you_if": "Ik bel je als ik te laat ben.",
+    "if_he_comes_i": {
+      "t": "Als hij komt, zeg ik het hem.",
+      "g": [
+        2
+      ]
+    },
+    "we'll_miss_the_train": "We missen de trein tenzij we opschieten.",
+    "if_she_calls_i'll": {
+      "t": "Als ze belt, neem ik meteen op.",
+      "g": [
+        2
+      ]
+    },
+    "unless_you_leave_now": "Tenzij je nu vertrekt, kom je te laat.",
+    "if_we_win_we": "Als we winnen, vieren we het vanavond.",
+    "she'll_be_angry_if": "Ze wordt boos als je het kapotmaakt.",
+    "if_i_find_your": "Als ik je sleutels vind, zeg ik het je.",
+    "miss": "missen",
+    "wait": "afwachten",
+    "call": "bellen",
+    "hurry": "zich haasten",
+    "take_a_jacket_otherwise": {
+      "t": "Neem een jas mee, anders heb je het koud.",
+      "g": [
+        4
+      ]
+    },
+    "if_i_were_you": "Als ik jou was, zou ik me verontschuldigen.",
+    "if_i_were_famous": "Als ik beroemd was, zou ik nerveus zijn.",
+    "they_would_move_if": "Ze zouden verhuizen als de huur lager was.",
+    "if_i_had_more": "Als ik meer geld had, zou ik reizen.",
+    "if_i_were_rich": {
+      "t": "Als ik rijk was, zou ik iedereen helpen.",
+      "g": [
+        2
+      ]
+    },
+    "she'd_learn_faster_if": {
+      "t": "Ze zou sneller leren als ze meer oefende.",
+      "g": [
+        7
+      ]
+    },
+    "pretend": "doen alsof",
+    "could": "zou kunnen",
+    "instead": "in plaats daarvan",
+    "suppose": "veronderstellen",
+    "if_she_were_taller": "Als ze langer was, zou ze basketballen.",
+    "what_would_you_do": {
+      "t": "Wat zou je doen als je won?",
+      "g": [
+        6
+      ]
+    },
+    "if_i_lived_near": "Als ik bij de zee woonde, zwom ik elke dag.",
+    "if_he_were_braver": {
+      "t": "Als hij dapperder was, zou hij zich uitspreken.",
+      "g": [
+        2
+      ]
+    },
+    "i_wouldn't_buy_that": "Ik zou die auto niet kopen als ik jou was.",
+    "if_we_had_a": "Als we een tuin hadden, kweekten we tomaten.",
+    "if_it_were_up": "Als het aan mij lag, bleef ik.",
+    "would_you_go_if": "Zou je gaan als ze je uitnodigden?",
+    "unlikely": "onwaarschijnlijk",
+    "rich": "rijk",
+    "famous": "beroemd",
+    "brave": "dapper",
+    "if_i_knew_the": {
+      "t": "Als ik het antwoord wist, zou ik het je zeggen.",
+      "g": [
+        4
+      ]
+    },
+    "what_if_it_rains": "Wat als het regent op onze bruiloft?",
+    "what_if_there_is": "Wat als er vanavond een noodgeval is?",
+    "what_if_we_get": "Wat als we nog een kans krijgen?",
+    "what_if_we_miss": "Wat als we de laatste trein missen?",
+    "what_if_the_power": {
+      "t": "Wat als vanavond de stroom uitvalt?",
+      "g": [
+        4
+      ]
+    },
+    "what_if_she_says": {
+      "t": "Wat als ze ja zegt op mijn aanbod?",
+      "g": [
+        7
+      ]
+    },
+    "scenario": "scenario",
+    "consequence": "gevolg",
+    "prepared": "voorbereid",
+    "what_if_nobody_comes": "Wat als niemand naar het feest komt?",
+    "what_would_happen_if": {
+      "t": "Wat zou er gebeuren als ik nee zei?",
+      "g": [
+        3
+      ]
+    },
+    "suppose_you_lost_your": "Stel dat je morgen je baan verliest.",
+    "what_if_the_plan": {
+      "t": "Wat als het plan niet werkt?",
+      "g": [
+        3
+      ]
+    },
+    "what_if_he_finds": "Wat als hij de waarheid ontdekt?",
+    "what_if_we_had": "Wat als we een reserveplan hadden?",
+    "what_if_we_are": "Wat als we niet voorbereid zijn?",
+    "what_if_i_made": "Wat als ik een grote fout heb gemaakt?",
+    "worst": "slechtst",
+    "backup": "reserveplan",
+    "emergency": "noodgeval",
+    "chance": "kans",
+    "imagine_what_would_happen": {
+      "t": "Stel je voor wat er zou gebeuren als iedereen hielp.",
+      "g": [
+        9
+      ]
+    }
+  }
+  }
