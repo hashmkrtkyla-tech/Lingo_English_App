@@ -1,0 +1,1183 @@
+{
+  "titles": {
+    "b1_26": "Ik wou dat",
+    "b1_27": "Misschien, mag, zou kunnen",
+    "b1_28": "Mijn cv",
+    "b1_29": "Een sollicitatiegesprek",
+    "b1_30": "De werkplek",
+    "b1_31": "Formele e-mails",
+    "b1_32": "Presentaties",
+    "b1_33": "Studeren in het buitenland",
+    "b1_34": "Technologie in ons leven",
+    "b1_35": "Sociale media",
+    "b1_36": "Nieuws en media",
+    "b1_37": "Het milieu",
+    "b1_38": "Een gezonde levensstijl",
+    "b1_39": "Voeding",
+    "b1_40": "Wonen in een stad",
+    "b1_41": "Een reis plannen",
+    "b1_42": "Reisproblemen en klachten",
+    "b1_43": "Culturen en tradities",
+    "b1_44": "Kunst en film",
+    "b1_45": "Boeken en lezen",
+    "b1_46": "Feesten en vieringen",
+    "b1_47": "De passieve vorm",
+    "b1_48": "Indirecte rede",
+    "b1_49": "Verbindingswoorden",
+    "b1_50": "Grote herhaling B1"
+  },
+  "c": {
+    "i_wish_i_had": "Ik wou dat ik meer vrije tijd had.",
+    "if_only_we_had": "Had ik maar eerder vertrokken!",
+    "i_wish_the_weekend": "Ik wou dat het weekend langer was.",
+    "i_wish_i_could": "Ik wou dat ik vloeiend Frans kon spreken.",
+    "i_wish_you_would": {
+      "t": "Ik wou dat je naar me luisterde.",
+      "g": [
+        6
+      ]
+    },
+    "she_wishes_she_had": {
+      "t": "Ze wou dat ze een grotere keuken had.",
+      "g": [
+        6
+      ]
+    },
+    "wish": "wensen",
+    "regret": "spijt",
+    "hope": "hopen",
+    "unfortunately": "helaas",
+    "she_wishes_she_lived": "Ze wou dat ze bij het strand woonde.",
+    "i_wish_it_weren't": {
+      "t": "Ik wou dat het vandaag niet zo koud was.",
+      "g": [
+        7
+      ]
+    },
+    "he_wishes_he_had": "Hij wou dat hij harder had gestudeerd.",
+    "i_wish_i_hadn't": {
+      "t": "Ik wou dat ik die woorden niet had gezegd.",
+      "g": [
+        5
+      ]
+    },
+    "if_only_i_knew": "Wist ik maar het juiste antwoord!",
+    "we_wish_we_could": "We wensen dat we langer konden blijven.",
+    "i_wish_i_were": "Ik wou dat ik tien jaar jonger was.",
+    "they_wish_they_had": "Ze wensen dat ze de kaartjes hadden gekocht.",
+    "shame": "jammer",
+    "realize": "beseffen",
+    "change": "veranderen",
+    "past": "verleden",
+    "i_wish_my_brother": {
+      "t": "Ik wou dat mijn broer dichter bij ons woonde.",
+      "g": [
+        8
+      ]
+    },
+    "it_might_rain_later": "Het kan later vanmiddag gaan regenen.",
+    "your_phone_might_be": "Je telefoon ligt misschien in de auto.",
+    "they_might_have_missed": "Ze hebben misschien de laatste bus gemist.",
+    "she_may_be_late": "Ze komt misschien te laat voor de vergadering.",
+    "she_could_win_if": {
+      "t": "Ze kan winnen als ze oefent.",
+      "g": [
+        5
+      ]
+    },
+    "we_might_move_to": {
+      "t": "Misschien verhuizen we volgend jaar naar Canada.",
+      "g": [
+        6
+      ]
+    },
+    "possible": "mogelijk",
+    "likely": "vermoedelijk",
+    "certain": "stellig",
+    "uncertain": "onzeker",
+    "we_could_go_to": "We zouden vanavond naar de bioscoop kunnen gaan.",
+    "he_might_not_know": {
+      "t": "Hij weet misschien niets van het feest.",
+      "g": [
+        1
+      ]
+    },
+    "you_may_park_your": "Je mag je auto buiten parkeren.",
+    "they_could_be_stuck": {
+      "t": "Ze kunnen in het verkeer vastzitten.",
+      "g": [
+        5
+      ]
+    },
+    "i_might_change_my": "Misschien bedenk ik me morgen.",
+    "that_may_not_be": "Dat is misschien niet het beste idee.",
+    "the_shop_may_be": "De winkel is misschien op zondag gesloten.",
+    "it_could_be_dangerous": "Het kan gevaarlijk zijn om hier te zwemmen.",
+    "doubt": "twijfel",
+    "guess": "raden",
+    "suspect": "vermoeden",
+    "option": "optie",
+    "he_may_have_forgotten": {
+      "t": "Hij is onze afspraak misschien vergeten.",
+      "g": [
+        5
+      ]
+    },
+    "i_have_a_degree": "Ik heb een diploma in informatica.",
+    "i_managed_a_team": "Ik leidde een team van tien mensen.",
+    "i_enjoy_learning_new": "Ik leer graag nieuwe computerprogramma's.",
+    "i_graduated_from_cairo": "Ik ben in 2020 afgestudeerd aan de Universiteit van Caïro.",
+    "my_objective_is_to": {
+      "t": "Mijn doel is mij aan te sluiten bij een groeiend bedrijf.",
+      "g": [
+        1
+      ]
+    },
+    "please_find_my_cv": {
+      "t": "Mijn cv vindt u hieronder als bijlage.",
+      "g": [
+        6
+      ]
+    },
+    "education": "opleiding",
+    "qualification": "kwalificatie",
+    "reference": "referentie",
+    "employer": "werkgever",
+    "i_worked_as_a": "Ik werkte als verkoopmedewerker.",
+    "my_strengths_are_teamwork": {
+      "t": "Mijn sterke punten zijn teamwork en geduld.",
+      "g": [
+        6
+      ]
+    },
+    "i_speak_english_and": "Ik spreek vloeiend Engels en Spaans.",
+    "i'm_applying_for_the": {
+      "t": "Ik solliciteer naar de functie van manager.",
+      "g": [
+        1
+      ]
+    },
+    "references_are_available_upon": "Referenties zijn op verzoek beschikbaar.",
+    "i_volunteered_at_a": "Ik was vrijwilliger in een plaatselijk ziekenhuis.",
+    "i_have_five_years": "Ik heb vijf jaar kantoorervaring.",
+    "i_completed_a_training": "Ik heb een cursus marketing afgerond.",
+    "apply": "solliciteren",
+    "position": "functie",
+    "volunteer": "vrijwilliger zijn",
+    "strength": "sterke eigenschap",
+    "i'm_good_at_solving": {
+      "t": "Ik ben goed in het snel oplossen van problemen.",
+      "g": [
+        6
+      ]
+    },
+    "thank_you_for_inviting": "Bedankt dat u mij vandaag hebt uitgenodigd.",
+    "yes_what_are_the": "Ja, wat zijn de werktijden?",
+    "we_will_contact_you": "We nemen voor volgende vrijdag contact met u op.",
+    "tell_me_about_yourself": "Vertel me alstublieft iets over uzelf.",
+    "where_do_you_see": {
+      "t": "Waar ziet u zichzelf over vijf jaar?",
+      "g": [
+        5
+      ]
+    },
+    "i_can_start_at": {
+      "t": "Ik kan aan het begin van volgende maand beginnen.",
+      "g": [
+        4
+      ]
+    },
+    "interview": "sollicitatiegesprek",
+    "candidate": "kandidaat",
+    "hire": "aannemen",
+    "weakness": "zwakte",
+    "why_do_you_want": "Waarom wilt u deze baan?",
+    "i'm_interested_in_this": {
+      "t": "Ik ben geïnteresseerd in deze rol vanwege de groeimogelijkheden.",
+      "g": [
+        2
+      ]
+    },
+    "what_is_your_biggest": "Wat is uw grootste zwakte?",
+    "confident": "zelfverzekerd",
+    "i_sometimes_work_too": {
+      "t": "Ik werk soms te hard.",
+      "g": [
+        2
+      ]
+    },
+    "can_you_work_under": "Kunt u onder druk werken?",
+    "yes_i_stay_calm": "Ja, ik blijf kalm in moeilijke situaties.",
+    "do_you_have_any": "Hebt u vragen voor ons?",
+    "i'd_like_to_become": "Ik wil graag teamleider worden.",
+    "available": "beschikbaar",
+    "reply": "antwoorden",
+    "schedule": "rooster",
+    "when_would_you_be": {
+      "t": "Wanneer zou u kunnen beginnen?",
+      "g": [
+        4
+      ]
+    },
+    "my_colleagues_are_friendly": "Mijn collega's zijn vriendelijk en behulpzaam.",
+    "i_usually_have_lunch": "Ik lunch meestal aan mijn bureau.",
+    "good_teamwork_makes_every": "Goed teamwork maakt elk project makkelijker.",
+    "i_start_work_at": "Ik begin elke ochtend om negen uur met werken.",
+    "i'm_in_charge_of": {
+      "t": "Ik ben verantwoordelijk voor de klantenservice.",
+      "g": [
+        2
+      ]
+    },
+    "the_workload_has_increased": {
+      "t": "De werkdruk is deze maand toegenomen.",
+      "g": [
+        1
+      ]
+    },
+    "colleague": "collega",
+    "boss": "baas",
+    "deadline": "deadline",
+    "office": "kantoor",
+    "we_have_a_team": "We hebben op maandag een teamvergadering.",
+    "the_deadline_for_this": {
+      "t": "De deadline voor dit project is vrijdag.",
+      "g": [
+        1
+      ]
+    },
+    "my_boss_gave_me": "Mijn baas gaf me een nieuwe taak.",
+    "i_often_work_late": {
+      "t": "Ik werk vaak over om de rapporten af te maken.",
+      "g": [
+        6
+      ]
+    },
+    "our_office_has_a": "Ons kantoor heeft een kleine keuken.",
+    "please_send_me_the": "Stuur me het rapport alstublieft voor het middaguur.",
+    "she_was_promoted_to": "Ze is gepromoveerd tot senior manager.",
+    "we_share_one_printer": "We delen één printer met iedereen.",
+    "project": "project",
+    "task": "taak",
+    "teamwork": "teamwork",
+    "workload": "werkdruk",
+    "i_get_along_well": {
+      "t": "Ik kan goed opschieten met mijn team.",
+      "g": [
+        2
+      ]
+    },
+    "i_am_writing_to": "Ik schrijf u om te informeren naar de functie.",
+    "i_am_attaching_my": "Ik voeg mijn cv bij ter beoordeling.",
+    "should_you_need_anything": "Mocht u nog iets nodig hebben, neem dan contact met mij op.",
+    "please_find_the_attached": "In de bijlage vindt u het document.",
+    "please_let_me_know": {
+      "t": "Laat het me weten als er iets verandert.",
+      "g": [
+        7
+      ]
+    },
+    "i_am_available_for": {
+      "t": "Ik ben op dinsdag beschikbaar voor een telefoontje.",
+      "g": [
+        3
+      ]
+    },
+    "attachment": "bijlage",
+    "regards": "groeten",
+    "sincerely": "oprecht",
+    "inform": "informeren",
+    "i_would_be_grateful": "Ik zou uw antwoord op prijs stellen.",
+    "thank_you_for_your": {
+      "t": "Dank voor uw snelle reactie.",
+      "g": [
+        3
+      ]
+    },
+    "i_look_forward_to": "Ik zie uw reactie met belangstelling tegemoet.",
+    "i_am_sorry_for": {
+      "t": "Mijn excuses voor het late antwoord.",
+      "g": [
+        4
+      ]
+    },
+    "could_you_kindly_confirm": "Kunt u vriendelijk het tijdstip van de vergadering bevestigen?",
+    "i_would_like_to": "Ik wil graag wat informatie opvragen.",
+    "please_accept_my_sincere": "Mijn oprechte excuses voor het ongemak.",
+    "we_regret_to_inform": "Wij moeten u helaas informeren over de vertraging.",
+    "request": "verzoek",
+    "inquiry": "navraag",
+    "kindly": "vriendelijk",
+    "response": "reactie",
+    "best_regards_and_thank": {
+      "t": "Met vriendelijke groeten en dank voor uw tijd.",
+      "g": [
+        2
+      ]
+    },
+    "good_morning_everyone_and": "Goedemorgen allemaal, en welkom bij mijn presentatie.",
+    "i_will_now_hand": "Ik geef nu het woord aan mijn collega.",
+    "our_topic_today_is": "Ons onderwerp vandaag is gezond eten.",
+    "today_i'm_going_to": "Vandaag ga ik het over recycling hebben.",
+    "does_anyone_have_any": {
+      "t": "Heeft iemand tot nu toe vragen?",
+      "g": [
+        1
+      ]
+    },
+    "i'd_like_to_thank": {
+      "t": "Ik wil u bedanken voor het luisteren.",
+      "g": [
+        6
+      ]
+    },
+    "audience": "publiek",
+    "slide": "dia",
+    "topic": "onderwerp",
+    "summary": "samenvatting",
+    "my_presentation_has_three": "Mijn presentatie bestaat uit drie hoofdonderdelen.",
+    "first_let_me_give": {
+      "t": "Eerst geef ik u wat achtergrond.",
+      "g": [
+        5
+      ]
+    },
+    "as_you_can_see": "Zoals u op deze dia ziet, zijn de verkopen gestegen.",
+    "this_chart_shows_the": {
+      "t": "Deze grafiek toont de resultaten duidelijk.",
+      "g": [
+        1
+      ]
+    },
+    "let_me_move_on": "Ik ga nu verder met het volgende punt.",
+    "to_summarize_we_have": "Samenvattend hebben we drie opties.",
+    "please_feel_free_to": "Onderbreek me gerust op elk moment.",
+    "that_brings_me_to": "Dat brengt me bij mijn conclusie.",
+    "introduce": "presenteren",
+    "conclusion": "conclusie",
+    "chart": "grafiek",
+    "example": "voorbeeld",
+    "for_example_many_people": {
+      "t": "Veel mensen vergeten bijvoorbeeld hun wachtwoorden.",
+      "g": [
+        5
+      ]
+    },
+    "i_want_to_study": "Ik wil volgend jaar in het buitenland studeren.",
+    "studying_abroad_changed_my": "Studeren in het buitenland veranderde mijn manier van denken.",
+    "i_will_return_home": "Ik keer naar huis terug nadat ik ben afgestudeerd.",
+    "she_won_a_scholarship": "Ze won een beurs voor een Britse universiteit.",
+    "i'm_learning_about_a": {
+      "t": "Ik leer een heel andere cultuur kennen.",
+      "g": [
+        5
+      ]
+    },
+    "my_professor_speaks_very": {
+      "t": "Mijn professor praat soms erg snel.",
+      "g": [
+        1
+      ]
+    },
+    "scholarship": "beurs",
+    "campus": "campus",
+    "tuition": "collegegeld",
+    "dormitory": "studentenhuis",
+    "the_tuition_fees_are": "Het collegegeld is vrij hoog.",
+    "i_live_in_a": {
+      "t": "Ik woon in een studentenhuis.",
+      "g": [
+        4
+      ]
+    },
+    "at_first_i_felt": "In het begin had ik veel heimwee.",
+    "making_friends_helped_me": {
+      "t": "Vrienden maken hielp me snel te wennen.",
+      "g": [
+        6
+      ]
+    },
+    "i_have_to_improve": "Ik moet mijn academisch schrijven verbeteren.",
+    "the_campus_is_beautiful": "De campus is mooi en erg rustig.",
+    "i_share_an_apartment": "Ik deel een appartement met twee klasgenoten.",
+    "applying_for_a_student": "Een studentenvisum aanvragen duurt weken.",
+    "homesick": "heimwee hebbend",
+    "foreign": "buitenlands",
+    "culture": "cultuur",
+    "adapt": "zich aanpassen",
+    "i_miss_my_family": {
+      "t": "Ik mis mijn familie, maar ik ben blij.",
+      "g": [
+        1
+      ]
+    },
+    "technology_makes_our_daily": "Technologie maakt ons dagelijks leven veel makkelijker.",
+    "artificial_intelligence_is_changing": "Kunstmatige intelligentie verandert de wereld snel.",
+    "we_should_not_depend": "We moeten niet te veel van technologie afhankelijk zijn.",
+    "i_use_my_phone": "Ik gebruik mijn telefoon voor bijna alles.",
+    "children_spend_too_many": {
+      "t": "Kinderen brengen te veel uren door achter schermen.",
+      "g": [
+        7
+      ]
+    },
+    "i_forgot_my_password": {
+      "t": "Ik ben mijn wachtwoord helaas weer vergeten.",
+      "g": [
+        3
+      ]
+    },
+    "device": "apparaat",
+    "software": "software",
+    "battery": "batterij",
+    "download": "downloaden",
+    "my_battery_dies_very": "Mijn batterij is tegenwoordig erg snel leeg.",
+    "please_update_the_app": {
+      "t": "Werk de app alsjeblieft bij voordat je begint.",
+      "g": [
+        0
+      ]
+    },
+    "i_downloaded_a_new": "Ik heb een nieuwe app om talen te leren gedownload.",
+    "the_internet_is_down": {
+      "t": "Het internet ligt vandaag weer plat.",
+      "g": [
+        1
+      ]
+    },
+    "many_jobs_will_be": "Veel banen zullen door machines worden vervangen.",
+    "i_can't_live_without": "Ik kan niet leven zonder mijn laptop.",
+    "video_calls_help_me": "Videobellen helpt me mijn familie te zien.",
+    "online_banking_is_safe": "Online bankieren is veilig als je voorzichtig bent.",
+    "update": "update",
+    "screen": "scherm",
+    "digital": "digitaal",
+    "internet": "internet",
+    "smart_watches_can_track": {
+      "t": "Slimme horloges kunnen je hartslag meten.",
+      "g": [
+        5
+      ]
+    },
+    "i_post_photos_on": "Ik plaats wekelijks foto's op sociale media.",
+    "i_deleted_that_app": "Ik heb die app verwijderd om tijd te besparen.",
+    "always_think_before_you": "Denk altijd na voordat je iets online plaatst.",
+    "she_has_over_ten": "Ze heeft meer dan tienduizend volgers.",
+    "fake_news_spreads_very": {
+      "t": "Nepnieuws verspreidt zich erg snel op sociale media.",
+      "g": [
+        1
+      ]
+    },
+    "my_profile_picture_is": {
+      "t": "Mijn profielfoto is een familiefoto.",
+      "g": [
+        1
+      ]
+    },
+    "post": "post",
+    "follow": "volgen",
+    "share": "delen",
+    "comment": "opmerking",
+    "i_follow_many_travel": "Ik volg veel reisaccounts online.",
+    "don't_share_your_password": {
+      "t": "Deel je wachtwoord met niemand.",
+      "g": [
+        0
+      ]
+    },
+    "he_got_a_thousand": "Hij kreeg duizend likes op die post.",
+    "privacy_settings_protect_your": {
+      "t": "Privacyinstellingen beschermen je persoonlijke gegevens.",
+      "g": [
+        0
+      ]
+    },
+    "some_people_compare_themselves": "Sommige mensen vergelijken zichzelf online met anderen.",
+    "i_spend_an_hour": "Ik besteed een uur per dag aan scrollen.",
+    "teenagers_use_social_media": "Tieners gebruiken sociale media meer dan volwassenen.",
+    "she_wrote_a_kind": "Ze schreef een lieve opmerking onder mijn foto.",
+    "privacy": "privacy",
+    "profile": "profiel",
+    "account": "account",
+    "message": "bericht",
+    "social_media_helps_me": {
+      "t": "Sociale media helpen me contact te houden.",
+      "g": [
+        4
+      ]
+    },
+    "i_read_the_news": "Ik lees elke ochtend het nieuws.",
+    "i_always_check_two": "Ik controleer altijd twee bronnen voordat ik iets geloof.",
+    "breaking_news_interrupted_my": "Een nieuwsflits onderbrak mijn favoriete programma.",
+    "the_headline_caught_my": "De kop trok meteen mijn aandacht.",
+    "i_prefer_watching_the": {
+      "t": "Ik kijk het nieuws liever op televisie.",
+      "g": [
+        6
+      ]
+    },
+    "the_president_gave_a": {
+      "t": "De president hield gisteren een korte toespraak.",
+      "g": [
+        6
+      ]
+    },
+    "headline": "kop",
+    "journalist": "journalist",
+    "newspaper": "krant",
+    "broadcast": "uitzending",
+    "journalists_must_check_their": "Journalisten moeten hun bronnen zorgvuldig controleren.",
+    "this_channel_broadcasts_news": {
+      "t": "Deze zender zendt de hele dag nieuws uit.",
+      "g": [
+        2
+      ]
+    },
+    "my_grandfather_still_buys": "Mijn opa koopt nog steeds elke dag een krant.",
+    "source": "bron",
+    "not_everything_online_is": {
+      "t": "Niet alles online is betrouwbare informatie.",
+      "g": [
+        4
+      ]
+    },
+    "fake_news_can_cause": "Nepnieuws kan ernstige problemen veroorzaken.",
+    "the_interview_will_be": "Het interview wordt vanavond uitgezonden.",
+    "newspapers_are_losing_readers": "Kranten verliezen elk jaar lezers.",
+    "the_report_was_published": "Het rapport werd vanochtend gepubliceerd.",
+    "reliable": "betrouwbaar",
+    "fake": "nep",
+    "channel": "zender",
+    "many_people_get_news": {
+      "t": "Veel mensen halen hun nieuws van sociale media.",
+      "g": [
+        1
+      ]
+    },
+    "pollution_is_a_serious": "Vervuiling is een serieus probleem in grote steden.",
+    "i_bring_my_own": "Ik neem mijn eigen tas mee naar winkels.",
+    "everyone_must_do_something": "Iedereen moet iets doen voor onze planeet.",
+    "we_should_recycle_paper": "We moeten papier, glas en plastic recyclen.",
+    "we_must_protect_endangered": {
+      "t": "We moeten bedreigde dieren nu beschermen.",
+      "g": [
+        2
+      ]
+    },
+    "the_air_quality_has": {
+      "t": "De luchtkwaliteit is dit jaar verbeterd.",
+      "g": [
+        1
+      ]
+    },
+    "pollution": "vervuiling",
+    "recycle": "recyclen",
+    "climate": "klimaat",
+    "energy": "energie",
+    "climate_change_is_affecting": "Klimaatverandering treft de hele planeet.",
+    "i_try_to_save": {
+      "t": "Ik probeer thuis energie te besparen.",
+      "g": [
+        3
+      ]
+    },
+    "plastic_waste_is_harming": "Plastic afval schaadt de oceanen.",
+    "many_forests_are_disappearing": {
+      "t": "Veel bossen verdwijnen erg snel.",
+      "g": [
+        2
+      ]
+    },
+    "solar_energy_is_clean": "Zonne-energie is schoon en hernieuwbaar.",
+    "i_walk_to_work": "Ik loop naar mijn werk in plaats van te rijden.",
+    "planting_trees_can_reduce": "Bomen planten kan de opwarming van de aarde verminderen.",
+    "using_less_water_helps": "Minder water gebruiken helpt het milieu.",
+    "waste": "afval",
+    "forest": "bos",
+    "protect": "beschermen",
+    "planet": "planeet",
+    "plastic_bags_are_banned": {
+      "t": "Plastic tasjes zijn in onze stad verboden.",
+      "g": [
+        6
+      ]
+    },
+    "i_exercise_three_times": "Ik sport drie keer per week.",
+    "yoga_helps_me_relax": "Yoga helpt me ontspannen na een lange dag.",
+    "staying_active_makes_me": "Actief blijven laat me me veel jonger voelen.",
+    "getting_enough_sleep_is": "Genoeg slaap krijgen is erg belangrijk.",
+    "drinking_water_keeps_you": {
+      "t": "Water drinken houdt je de hele dag energiek.",
+      "g": [
+        7
+      ]
+    },
+    "keeping_a_balance_between": {
+      "t": "Een evenwicht houden tussen werk en rust is belangrijk.",
+      "g": [
+        1
+      ]
+    },
+    "exercise": "sporten",
+    "sleep": "slaap",
+    "stress": "stress",
+    "routine": "routine",
+    "i_try_to_avoid": "Ik probeer te veel stress te vermijden.",
+    "a_short_walk_clears": {
+      "t": "Een korte wandeling maakt mijn hoofd leeg.",
+      "g": [
+        5
+      ]
+    },
+    "she_goes_jogging_before": "Ze gaat elke dag voor het ontbijt joggen.",
+    "bad_habits_are_hard": {
+      "t": "Slechte gewoonten zijn moeilijk af te leren.",
+      "g": [
+        1
+      ]
+    },
+    "i_never_skip_my": "Ik sla mijn ochtendroutine nooit over.",
+    "swimming_is_great_for": "Zwemmen is geweldig voor je hele lichaam.",
+    "we_take_the_stairs": "We nemen de trap in plaats van de lift.",
+    "i_stopped_smoking_two": "Ik ben twee jaar geleden gestopt met roken.",
+    "habit": "gewoonte",
+    "lifestyle": "levensstijl",
+    "balance": "evenwicht",
+    "fit": "fit",
+    "my_doctor_says_i": {
+      "t": "Mijn dokter zegt dat ik meer beweging nodig heb.",
+      "g": [
+        1
+      ]
+    },
+    "a_balanced_diet_includes": "Een evenwichtig dieet bevat veel verschillende voedingsmiddelen.",
+    "i_eat_plenty_of": "Ik eet dagelijks veel vers fruit.",
+    "read_the_label_before": "Lees het etiket voordat je verpakt voedsel koopt.",
+    "fruit_and_vegetables_contain": "Fruit en groenten bevatten belangrijke vitaminen.",
+    "i'm_allergic_to_nuts": {
+      "t": "Ik ben allergisch voor noten, dus ik vermijd ze.",
+      "g": [
+        2
+      ]
+    },
+    "cooking_at_home_is": {
+      "t": "Thuis koken is goedkoper en gezonder.",
+      "g": [
+        5
+      ]
+    },
+    "protein": "eiwit",
+    "vitamins": "vitaminen",
+    "calories": "calorieën",
+    "fiber": "vezels",
+    "chicken_and_fish_are": "Kip en vis zijn goede bronnen van eiwit.",
+    "too_much_sugar_is": {
+      "t": "Te veel suiker is slecht voor je.",
+      "g": [
+        2
+      ]
+    },
+    "i_try_to_eat": "Ik probeer minder fastfood te eten.",
+    "breakfast_is_the_most": {
+      "t": "Ontbijt is de belangrijkste maaltijd van de dag.",
+      "g": [
+        3
+      ]
+    },
+    "whole_grains_give_you": "Volkoren producten geven je uren energie.",
+    "she_counts_calories_to": "Ze telt calorieën om af te vallen.",
+    "drink_at_least_two": "Drink minstens twee liter water.",
+    "fiber_helps_your_body": "Vezels helpen je lichaam voedsel te verteren.",
+    "sugar": "suiker",
+    "vegetable": "groente",
+    "balanced": "evenwichtig",
+    "meal": "maaltijd",
+    "don't_skip_meals_if": {
+      "t": "Sla geen maaltijden over als je energie wilt.",
+      "g": [
+        0
+      ]
+    },
+    "living_in_a_city_is": "Wonen in een stad is spannend maar duur.",
+    "my_neighbors_are_friendly": "Mijn buren zijn vriendelijk, al praten we zelden.",
+    "the_city_never_sleeps": "De stad slaapt nooit, en ik hou ervan.",
+    "traffic_is_terrible_during": "Het verkeer is verschrikkelijk tijdens de spits.",
+    "public_transport_here_is": {
+      "t": "Openbaar vervoer is hier goedkoop en betrouwbaar.",
+      "g": [
+        4
+      ]
+    },
+    "parking_is_almost_impossible": {
+      "t": "Parkeren is in dit gebied bijna onmogelijk.",
+      "g": [
+        6
+      ]
+    },
+    "traffic": "verkeer",
+    "crowded": "vol",
+    "noise": "lawaai",
+    "suburb": "buitenwijk",
+    "i_commute_to_work": "Ik ga met de metro naar mijn werk.",
+    "the_streets_are_crowded": {
+      "t": "De straten zijn in het weekend vol.",
+      "g": [
+        6
+      ]
+    },
+    "it's_hard_to_sleep": "Het is moeilijk slapen met al dat lawaai.",
+    "rent": "huur",
+    "rent_is_rising_faster": {
+      "t": "De huur stijgt sneller dan de salarissen.",
+      "g": [
+        6
+      ]
+    },
+    "i_prefer_living_in": "Ik woon liever in een rustige buitenwijk.",
+    "there_are_always_many": "Er zijn altijd veel dingen te doen.",
+    "city_parks_give_people": "Stadsparken geven mensen een plek om te ontspannen.",
+    "downtown_is_full_of": "Het stadscentrum zit vol winkels en cafés.",
+    "downtown": "stadscentrum",
+    "commute": "pendelen",
+    "lively": "levendig",
+    "i_miss_the_fresh": {
+      "t": "Ik mis de frisse lucht van het platteland.",
+      "g": [
+        7
+      ]
+    },
+    "we_are_planning_a": "We plannen een reis naar Italië.",
+    "which_season_is_the": "Welk seizoen is het beste om te bezoeken?",
+    "i'm_saving_money_for": "Ik spaar geld voor een zomervakantie.",
+    "first_we_need_to": "Eerst moeten we een bestemming kiezen.",
+    "is_breakfast_included_in": {
+      "t": "Is het ontbijt bij de kamerprijs inbegrepen?",
+      "g": [
+        6
+      ]
+    },
+    "travel_insurance_is_worth": {
+      "t": "Een reisverzekering is het extra geld waard.",
+      "g": [
+        1
+      ]
+    },
+    "itinerary": "reisschema",
+    "destination": "bestemming",
+    "accommodation": "accommodatie",
+    "luggage": "bagage",
+    "i_booked_a_hotel": "Ik heb een hotel vlak bij het strand geboekt.",
+    "how_long_will_the": {
+      "t": "Hoe lang duurt de reis?",
+      "g": [
+        1
+      ]
+    },
+    "we_should_compare_flight": "We moeten de vliegtuigprijzen online vergelijken.",
+    "i_need_to_exchange": {
+      "t": "Ik moet eerst wat valuta wisselen.",
+      "g": [
+        4
+      ]
+    },
+    "don't_forget_to_pack": "Vergeet niet je paspoort in te pakken.",
+    "our_itinerary_includes_three": "Ons reisschema omvat drie verschillende steden.",
+    "we'll_leave_early_to": "We vertrekken vroeg om de drukte te vermijden.",
+    "we_will_rent_a": "We huren een auto op het vliegveld.",
+    "booking": "boeking",
+    "tourist": "toerist",
+    "sightseeing": "bezienswaardigheden bekijken",
+    "currency": "valuta",
+    "i'd_like_to_visit": {
+      "t": "Ik wil graag de oude stad bezoeken.",
+      "g": [
+        6
+      ]
+    },
+    "our_flight_has_been": "Onze vlucht is weer vertraagd.",
+    "we_deserve_some_compensation": "We verdienen compensatie voor dit probleem.",
+    "sorry_but_we_missed": "Sorry, maar we hebben onze aansluitende vlucht gemist.",
+    "the_airline_lost_my": "De luchtvaartmaatschappij heeft gisteren mijn koffer kwijtgemaakt.",
+    "my_bag_arrived_damaged": {
+      "t": "Mijn tas kwam beschadigd en nat aan.",
+      "g": [
+        3
+      ]
+    },
+    "i'm_afraid_there's_been": {
+      "t": "Ik vrees dat er een vreselijke fout is gemaakt.",
+      "g": [
+        6
+      ]
+    },
+    "complaint": "klacht",
+    "refund": "terugbetaling",
+    "delayed": "vertraagd",
+    "cancelled": "geannuleerd",
+    "i_would_like_to_make": "Ik wil graag een klacht indienen.",
+    "the_room_was_dirty": {
+      "t": "De kamer was vies en erg luidruchtig.",
+      "g": [
+        3
+      ]
+    },
+    "excuse_me_the_air": "Pardon, de airconditioning werkt niet.",
+    "i'd_like_a_refund": {
+      "t": "Ik wil graag een terugbetaling voor dit kaartje.",
+      "g": [
+        4
+      ]
+    },
+    "our_train_was_cancelled": "Onze trein is zonder enige waarschuwing geannuleerd.",
+    "the_hotel_gave_us": "Het hotel gaf ons de verkeerde kamer.",
+    "the_service_at_that": "De service in dat restaurant was afschuwelijk.",
+    "we_waited_two_hours": "We hebben twee uur op de bus gewacht.",
+    "missing": "vermist",
+    "damaged": "beschadigd",
+    "compensation": "compensatie",
+    "service": "service",
+    "could_you_please_speak": {
+      "t": "Wilt u alstublieft met de manager spreken?",
+      "g": [
+        5
+      ]
+    },
+    "every_country_has_its": "Elk land heeft zijn eigen tradities.",
+    "sharing_food_is_a": "Eten delen is een teken van vriendschap.",
+    "i_love_learning_about": "Ik leer graag over andere levenswijzen.",
+    "in_japan_people_bow": "In Japan buigen mensen om elkaar te begroeten.",
+    "our_ancestors_passed_down": {
+      "t": "Onze voorouders hebben deze verhalen doorgegeven.",
+      "g": [
+        1
+      ]
+    },
+    "visitors_should_learn_the": {
+      "t": "Bezoekers moeten de lokale gebruiken leren.",
+      "g": [
+        4
+      ]
+    },
+    "tradition": "traditie",
+    "custom": "gebruik",
+    "heritage": "erfgoed",
+    "ancestors": "voorouders",
+    "it's_polite_to_remove": "Het is beleefd om daar je schoenen uit te doen.",
+    "my_grandmother_wears_a": {
+      "t": "Mijn oma draagt een traditionele jurk.",
+      "g": [
+        4
+      ]
+    },
+    "arabic_hospitality_is_famous": "Arabische gastvrijheid is wereldberoemd.",
+    "we_celebrate_this_holiday": {
+      "t": "We vieren deze feestdag elke winter.",
+      "g": [
+        1
+      ]
+    },
+    "different_cultures_have_different": "Verschillende culturen hebben verschillende tafelmanieren.",
+    "tipping_is_expected_in": "In sommige landen wordt fooi verwacht.",
+    "people_dress_up_for": "Mensen kleden zich hier mooi aan voor het festival.",
+    "music_is_a_big": "Muziek is een groot deel van ons erfgoed.",
+    "costume": "klederdracht",
+    "ritual": "ritueel",
+    "greet": "begroeten",
+    "generous": "gul",
+    "in_some_cultures_it's": {
+      "t": "In sommige culturen is het onbeleefd om te wijzen.",
+      "g": [
+        5
+      ]
+    },
+    "i_watched_an_amazing": "Ik heb gisteravond een geweldige film gezien.",
+    "music_can_express_feelings": "Muziek kan gevoelens zonder woorden uitdrukken.",
+    "overall_i_give_it": "Over het algemeen geef ik hem vier sterren.",
+    "the_plot_was_clever": "Het plot was slim en verrassend.",
+    "the_main_actor_deserves": {
+      "t": "De hoofdrolspeler verdient een prijs.",
+      "g": [
+        2
+      ]
+    },
+    "it_was_a_bit": {
+      "t": "Hij was wel een beetje te lang.",
+      "g": [
+        6
+      ]
+    },
+    "plot": "plot",
+    "actor": "acteur",
+    "scene": "scène",
+    "director": "regisseur",
+    "in_my_opinion_the": "Naar mijn mening was het acteerwerk uitstekend.",
+    "the_soundtrack_made_the": {
+      "t": "De soundtrack maakte de scène onvergetelijk.",
+      "g": [
+        1
+      ]
+    },
+    "i_didn't_enjoy_the": "Ik vond het einde niet zo leuk.",
+    "the_director_has_made": {
+      "t": "De regisseur heeft tien films gemaakt.",
+      "g": [
+        1
+      ]
+    },
+    "we_visited_a_modern": "We hebben een galerie voor moderne kunst bezocht.",
+    "this_painting_was_created": "Dit schilderij is in 1890 gemaakt.",
+    "she_plays_the_violin": "Ze speelt viool in een orkest.",
+    "i_would_recommend_this": "Ik zou deze film aan iedereen aanbevelen.",
+    "soundtrack": "soundtrack",
+    "painting": "schilderij",
+    "gallery": "galerie",
+    "review": "recensie",
+    "the_special_effects_looked": {
+      "t": "De special effects zagen er erg realistisch uit.",
+      "g": [
+        6
+      ]
+    },
+    "i_try_to_read": "Ik probeer te lezen voordat ik naar bed ga.",
+    "the_ending_of_the": "Het einde van het verhaal verraste me.",
+    "let's_meet_at_the": "Laten we zaterdag afspreken bij de boekhandel.",
+    "this_author_writes_wonderful": "Deze schrijver schrijft prachtige avonturenverhalen.",
+    "reading_improves_your_vocabulary": {
+      "t": "Lezen verbetert je woordenschat en je fantasie.",
+      "g": [
+        3
+      ]
+    },
+    "this_bestseller_has_been": {
+      "t": "Deze bestseller is in twintig talen vertaald.",
+      "g": [
+        6
+      ]
+    },
+    "author": "auteur",
+    "chapter": "hoofdstuk",
+    "character": "personage",
+    "library": "bibliotheek",
+    "the_first_chapter_was": "Het eerste hoofdstuk was een beetje traag.",
+    "my_favorite_character_is": {
+      "t": "Mijn favoriete personage is een dappere detective.",
+      "g": [
+        6
+      ]
+    },
+    "i_borrow_books_from": "Ik leen boeken uit de openbare bibliotheek.",
+    "fiction": "fictie",
+    "she_prefers_fiction_to": {
+      "t": "Ze verkiest fictie boven non-fictie.",
+      "g": [
+        1
+      ]
+    },
+    "biographies_teach_us_about": "Biografieën leren ons over echte levens.",
+    "i_couldn't_put_the": "Ik kon het boek niet wegleggen.",
+    "i_highlight_important_sentences": "Ik markeer belangrijke zinnen met een pen.",
+    "he_reads_an_ebook": "Hij leest een e-boek in de trein.",
+    "biography": "biografie",
+    "genre": "genre",
+    "bookstore": "boekhandel",
+    "which_genre_do_you": {
+      "t": "Welk genre vind je het leukst?",
+      "g": [
+        1
+      ]
+    },
+    "we_celebrate_eid_with": "We vieren Eid met onze hele familie.",
+    "we_visit_our_relatives": "We bezoeken onze familie tijdens de feestdagen.",
+    "it_was_the_happiest": "Het was het gelukkigste feest van mijn leven.",
+    "congratulations_on_your_new": "Gefeliciteerd met je nieuwe baan!",
+    "happy_birthday_i_hope": {
+      "t": "Gefeliciteerd! Ik hoop dat al je wensen uitkomen.",
+      "g": [
+        6
+      ]
+    },
+    "the_streets_were_full": {
+      "t": "De straten waren vol muziek en gelach.",
+      "g": [
+        6
+      ]
+    },
+    "gift": "cadeau",
+    "guests": "gasten",
+    "decorations": "versieringen",
+    "fireworks": "vuurwerk",
+    "i_received_an_invitation": "Ik heb een uitnodiging voor haar bruiloft gekregen.",
+    "the_children_love_opening": {
+      "t": "De kinderen vinden het heerlijk om hun cadeaus uit te pakken.",
+      "g": [
+        7
+      ]
+    },
+    "we_decorated_the_house": "We hebben het huis versierd met kleurrijke lichtjes.",
+    "everyone_gathers_for_a": {
+      "t": "Iedereen verzamelt zich voor een groot familiediner.",
+      "g": [
+        1
+      ]
+    },
+    "the_fireworks_started_at": "Het vuurwerk begon precies om middernacht.",
+    "my_mother_cooks_a": "Mijn moeder kookt elk jaar een speciaal feestmaal.",
+    "she_baked_a_huge": "Ze bakte een enorme taart voor het feest.",
+    "we_raised_our_glasses": "We hieven onze glazen voor een toost.",
+    "feast": "feestmaal",
+    "congratulations": "gefeliciteerd",
+    "invitation": "uitnodiging",
+    "toast": "toost",
+    "people_wear_new_clothes": {
+      "t": "Mensen dragen op deze feestdag nieuwe kleren.",
+      "g": [
+        6
+      ]
+    },
+    "the_room_is_cleaned": "De kamer wordt elke ochtend schoongemaakt.",
+    "smoking_is_not_allowed": "Roken is in dit gebouw niet toegestaan.",
+    "the_keys_were_found": "De sleutels zijn onder de bank gevonden.",
+    "this_bridge_was_built": "Deze brug is in 1932 gebouwd.",
+    "dinner_has_already_been": {
+      "t": "Het avondeten is al voor ons bereid.",
+      "g": [
+        6
+      ]
+    },
+    "were_you_invited_to": {
+      "t": "Ben je op het feest uitgenodigd?",
+      "g": [
+        5
+      ]
+    },
+    "invented": "vond uit",
+    "discovered": "ontdekte",
+    "produced": "produceerde",
+    "painted": "schilderde",
+    "english_is_spoken_all": "Engels wordt over de hele wereld gesproken.",
+    "the_telephone_was_invented": {
+      "t": "De telefoon is door Bell uitgevonden.",
+      "g": [
+        5
+      ]
+    },
+    "my_car_is_being": "Mijn auto wordt op dit moment gerepareerd.",
+    "the_letters_will_be": {
+      "t": "De brieven worden morgen bezorgd.",
+      "g": [
+        4
+      ]
+    },
+    "this_cheese_is_produced": "Deze kaas wordt in Zwitserland geproduceerd.",
+    "the_window_was_broken": "Het raam is door de storm gebroken.",
+    "the_company_was_founded": "Het bedrijf is in 1998 opgericht.",
+    "the_mona_lisa_was": "De Mona Lisa is door Leonardo geschilderd.",
+    "founded": "richtte op",
+    "delivered": "leverde",
+    "cleaned": "maakte schoon",
+    "repaired": "repareerde",
+    "many_new_houses_are": {
+      "t": "Hier worden veel nieuwe huizen gebouwd.",
+      "g": [
+        4
+      ]
+    },
+    "she_said_she_was": "Ze zei dat ze erg moe was.",
+    "she_said_she_had": "Ze zei dat ze nog nooit in het buitenland was geweest.",
+    "they_asked_us_whether": "Ze vroegen ons of we hulp nodig hadden.",
+    "he_told_me_he": "Hij vertelde me dat hij wegging.",
+    "they_told_me_they": {
+      "t": "Ze vertelden me dat ze de trein hadden gemist.",
+      "g": [
+        8
+      ]
+    },
+    "he_promised_that_he": {
+      "t": "Hij beloofde dat hij me zou bellen.",
+      "g": [
+        1
+      ]
+    },
+    "said": "zei",
+    "told": "vertelde",
+    "asked": "vroeg",
+    "explained": "legde uit",
+    "they_said_they_had": "Ze zeiden dat ze al hadden gegeten.",
+    "i_asked_her_where": {
+      "t": "Ik vroeg haar waar ze woonde.",
+      "g": [
+        5
+      ]
+    },
+    "the_teacher_said_we": "De leraar zei dat we een toets zouden krijgen.",
+    "she_asked_me_if": {
+      "t": "Ze vroeg me of ik van koffie hield.",
+      "g": [
+        7
+      ]
+    },
+    "he_said_he_couldn't": "Hij zei dat hij niet naar het feest kon komen.",
+    "my_boss_told_us": "Mijn baas zei dat we eerder moesten stoppen.",
+    "the_doctor_said_i": "De dokter zei dat ik meer moest rusten.",
+    "i_asked_him_what": "Ik vroeg hem hoe laat het was.",
+    "announced": "kondigde aan",
+    "admitted": "gaf toe",
+    "promised": "beloofde",
+    "warned": "waarschuwde",
+    "she_explained_that_the": {
+      "t": "Ze legde uit dat de winkel gesloten was.",
+      "g": [
+        1
+      ]
+    },
+    "i_stayed_home_because": "Ik bleef thuis omdat ik ziek was.",
+    "despite_being_young_she": "Ondanks haar jonge leeftijd is ze erg wijs.",
+    "i_was_hungry_so": "Ik had honger, dus maakte ik broodjes.",
+    "it_was_raining_however": "Het regende; toch gingen we naar buiten.",
+    "i_can't_come_because": {
+      "t": "Ik kan niet komen omdat ik werk heb.",
+      "g": [
+        6
+      ]
+    },
+    "although_it_was_late": {
+      "t": "Hoewel het laat was, bleven we praten.",
+      "g": [
+        6
+      ]
+    },
+    "because": "omdat",
+    "therefore": "daarom",
+    "despite": "ondanks",
+    "besides": "naast",
+    "although_he_was_tired": "Hoewel hij moe was, bleef hij doorwerken.",
+    "she_studied_hard_so": {
+      "t": "Ze studeerde hard, dus ze is geslaagd.",
+      "g": [
+        6
+      ]
+    },
+    "despite_the_rain_we": "Ondanks de regen hebben we van de reis genoten.",
+    "moreover": "bovendien",
+    "i_like_tea_whereas": {
+      "t": "Ik hou van thee, mijn broer daarentegen verkiest koffie.",
+      "g": [
+        6
+      ]
+    },
+    "the_hotel_was_cheap": "Het hotel was goedkoop; bovendien was het schoon.",
+    "he_missed_the_bus": "Hij miste de bus; daarom kwam hij te laat.",
+    "we_took_a_taxi": "We namen een taxi omdat het regende.",
+    "besides_being_cheap_the": "Naast goedkoop is de telefoon ook betrouwbaar.",
+    "whereas": "daarentegen",
+    "so": "dus",
+    "but": "maar",
+    "she_was_nervous_but": {
+      "t": "Ze was nerveus, maar ze sprak duidelijk.",
+      "g": [
+        6
+      ]
+    }
+  }
+    }
