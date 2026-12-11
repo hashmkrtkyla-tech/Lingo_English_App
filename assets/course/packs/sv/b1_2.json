@@ -1,0 +1,1183 @@
+{
+  "titles": {
+    "b1_26": "Jag önskar",
+    "b1_27": "Kanske, kan, skulle kunna",
+    "b1_28": "Mitt CV",
+    "b1_29": "En anställningsintervju",
+    "b1_30": "Arbetsplatsen",
+    "b1_31": "Formella e-postmeddelanden",
+    "b1_32": "Presentationer",
+    "b1_33": "Studera utomlands",
+    "b1_34": "Teknik i våra liv",
+    "b1_35": "Sociala medier",
+    "b1_36": "Nyheter och media",
+    "b1_37": "Miljön",
+    "b1_38": "En hälsosam livsstil",
+    "b1_39": "Kost",
+    "b1_40": "Att bo i en stad",
+    "b1_41": "Planera en resa",
+    "b1_42": "Reseproblem och klagomål",
+    "b1_43": "Kulturer och traditioner",
+    "b1_44": "Konst och film",
+    "b1_45": "Böcker och läsning",
+    "b1_46": "Firanden",
+    "b1_47": "Passiv form",
+    "b1_48": "Indirekt tal",
+    "b1_49": "Bindeord",
+    "b1_50": "Stor repetition B1"
+  },
+  "c": {
+    "i_wish_i_had": "Jag önskar att jag hade mer fritid.",
+    "if_only_we_had": "Om vi bara hade åkt tidigare!",
+    "i_wish_the_weekend": "Jag önskar att helgen var längre.",
+    "i_wish_i_could": "Jag önskar att jag kunde tala franska flytande.",
+    "i_wish_you_would": {
+      "t": "Jag önskar att du ville lyssna på mig.",
+      "g": [
+        5
+      ]
+    },
+    "she_wishes_she_had": {
+      "t": "Hon önskar att hon hade ett större kök.",
+      "g": [
+        7
+      ]
+    },
+    "wish": "önska",
+    "regret": "ånger",
+    "hope": "hoppas",
+    "unfortunately": "tyvärr",
+    "she_wishes_she_lived": "Hon önskar att hon bodde nära stranden.",
+    "i_wish_it_weren't": {
+      "t": "Jag önskar att det inte var så kallt idag.",
+      "g": [
+        7
+      ]
+    },
+    "he_wishes_he_had": "Han önskar att han hade pluggat hårdare.",
+    "i_wish_i_hadn't": {
+      "t": "Jag önskar att jag inte hade sagt de orden.",
+      "g": [
+        8
+      ]
+    },
+    "if_only_i_knew": "Om jag bara visste rätt svar!",
+    "we_wish_we_could": "Vi önskar att vi kunde stanna längre.",
+    "i_wish_i_were": "Jag önskar att jag vore tio år yngre.",
+    "they_wish_they_had": "De önskar att de hade köpt biljetterna.",
+    "shame": "synd",
+    "realize": "inse",
+    "change": "ändra",
+    "past": "det förflutna",
+    "i_wish_my_brother": {
+      "t": "Jag önskar att min bror bodde närmare oss.",
+      "g": [
+        6
+      ]
+    },
+    "it_might_rain_later": "Det kan regna senare i eftermiddag.",
+    "your_phone_might_be": "Din telefon kan vara i bilen.",
+    "they_might_have_missed": "De kan ha missat den sista bussen.",
+    "she_may_be_late": "Hon kan vara sen till mötet.",
+    "she_could_win_if": {
+      "t": "Hon skulle kunna vinna om hon tränar.",
+      "g": [
+        6
+      ]
+    },
+    "we_might_move_to": {
+      "t": "Vi kanske flyttar till Kanada nästa år.",
+      "g": [
+        4
+      ]
+    },
+    "possible": "möjlig",
+    "likely": "trolig",
+    "certain": "säker",
+    "uncertain": "osäker",
+    "we_could_go_to": "Vi skulle kunna gå på bio ikväll.",
+    "he_might_not_know": {
+      "t": "Han kanske inte vet om festen.",
+      "g": [
+        3
+      ]
+    },
+    "you_may_park_your": "Du får parkera din bil utanför.",
+    "they_could_be_stuck": {
+      "t": "De kan sitta fast i trafiken.",
+      "g": [
+        2
+      ]
+    },
+    "i_might_change_my": "Jag kanske ändrar mig imorgon.",
+    "that_may_not_be": "Det kanske inte är den bästa idén.",
+    "the_shop_may_be": "Butiken kan vara stängd på söndagar.",
+    "it_could_be_dangerous": "Det kan vara farligt att simma här.",
+    "doubt": "tvivel",
+    "guess": "gissa",
+    "suspect": "misstänka",
+    "option": "alternativ",
+    "he_may_have_forgotten": {
+      "t": "Han kan ha glömt vårt möte.",
+      "g": [
+        3
+      ]
+    },
+    "i_have_a_degree": "Jag har en examen i datavetenskap.",
+    "i_managed_a_team": "Jag ledde ett team på tio personer.",
+    "i_enjoy_learning_new": "Jag gillar att lära mig nya datorprogram.",
+    "i_graduated_from_cairo": "Jag tog examen från Kairos universitet 2020.",
+    "my_objective_is_to": {
+      "t": "Mitt mål är att gå med i ett växande företag.",
+      "g": [
+        1
+      ]
+    },
+    "please_find_my_cv": {
+      "t": "Mitt CV finns nedan som bilaga.",
+      "g": [
+        5
+      ]
+    },
+    "education": "utbildning",
+    "qualification": "kvalifikation",
+    "reference": "referens",
+    "employer": "arbetsgivare",
+    "i_worked_as_a": "Jag arbetade som försäljningsassistent.",
+    "my_strengths_are_teamwork": {
+      "t": "Mina styrkor är lagarbete och tålamod.",
+      "g": [
+        5
+      ]
+    },
+    "i_speak_english_and": "Jag talar engelska och spanska flytande.",
+    "i'm_applying_for_the": {
+      "t": "Jag ansöker om tjänsten som chef.",
+      "g": [
+        1
+      ]
+    },
+    "references_are_available_upon": "Referenser finns att få på begäran.",
+    "i_volunteered_at_a": "Jag var volontär på ett lokalt sjukhus.",
+    "i_have_five_years": "Jag har fem års kontorserfarenhet.",
+    "i_completed_a_training": "Jag genomförde en utbildning i marknadsföring.",
+    "apply": "ansöka",
+    "position": "tjänst",
+    "volunteer": "vara volontär",
+    "strength": "styrka",
+    "i'm_good_at_solving": {
+      "t": "Jag är bra på att lösa problem snabbt.",
+      "g": [
+        5
+      ]
+    },
+    "thank_you_for_inviting": "Tack för att ni bjöd in mig idag.",
+    "yes_what_are_the": "Ja, vilka är arbetstiderna?",
+    "we_will_contact_you": "Vi kontaktar er senast nästa fredag.",
+    "tell_me_about_yourself": "Berätta om dig själv, tack.",
+    "where_do_you_see": {
+      "t": "Var ser ni er själva om fem år?",
+      "g": [
+        6
+      ]
+    },
+    "i_can_start_at": {
+      "t": "Jag kan börja i början av nästa månad.",
+      "g": [
+        4
+      ]
+    },
+    "interview": "intervju",
+    "candidate": "kandidat",
+    "hire": "anställa",
+    "weakness": "svaghet",
+    "why_do_you_want": "Varför vill ni ha det här jobbet?",
+    "i'm_interested_in_this": {
+      "t": "Jag är intresserad av rollen på grund av tillväxten.",
+      "g": [
+        2
+      ]
+    },
+    "what_is_your_biggest": "Vad är er största svaghet?",
+    "confident": "självsäker",
+    "i_sometimes_work_too": {
+      "t": "Jag arbetar ibland för hårt.",
+      "g": [
+        2
+      ]
+    },
+    "can_you_work_under": "Kan ni arbeta under press?",
+    "yes_i_stay_calm": "Ja, jag håller mig lugn i svåra situationer.",
+    "do_you_have_any": "Har ni några frågor till oss?",
+    "i'd_like_to_become": "Jag skulle vilja bli lagledare.",
+    "available": "tillgänglig",
+    "reply": "svara",
+    "schedule": "schema",
+    "when_would_you_be": {
+      "t": "När skulle ni kunna börja?",
+      "g": [
+        4
+      ]
+    },
+    "my_colleagues_are_friendly": "Mina kollegor är vänliga och hjälpsamma.",
+    "i_usually_have_lunch": "Jag äter oftast lunch vid mitt skrivbord.",
+    "good_teamwork_makes_every": "Bra lagarbete gör varje projekt enklare.",
+    "i_start_work_at": "Jag börjar arbeta klockan nio varje morgon.",
+    "i'm_in_charge_of": {
+      "t": "Jag är ansvarig för kundservice.",
+      "g": [
+        2
+      ]
+    },
+    "the_workload_has_increased": {
+      "t": "Arbetsbelastningen har ökat den här månaden.",
+      "g": [
+        0
+      ]
+    },
+    "colleague": "kollega",
+    "boss": "chef",
+    "deadline": "deadline",
+    "office": "kontor",
+    "we_have_a_team": "Vi har teammöte på måndagar.",
+    "the_deadline_for_this": {
+      "t": "Deadline för det här projektet är fredag.",
+      "g": [
+        0
+      ]
+    },
+    "my_boss_gave_me": "Min chef gav mig en ny uppgift.",
+    "i_often_work_late": {
+      "t": "Jag jobbar ofta sent för att göra klart rapporterna.",
+      "g": [
+        8
+      ]
+    },
+    "our_office_has_a": "Vårt kontor har ett litet kök.",
+    "please_send_me_the": "Skicka mig rapporten före lunch, tack.",
+    "she_was_promoted_to": "Hon befordrades till senior chef.",
+    "we_share_one_printer": "Vi delar en skrivare med alla.",
+    "project": "projekt",
+    "task": "uppgift",
+    "teamwork": "lagarbete",
+    "workload": "arbetsbelastning",
+    "i_get_along_well": {
+      "t": "Jag kommer bra överens med mitt team.",
+      "g": [
+        2
+      ]
+    },
+    "i_am_writing_to": "Jag skriver för att fråga om tjänsten.",
+    "i_am_attaching_my": "Jag bifogar mitt CV för er granskning.",
+    "should_you_need_anything": "Om ni behöver något mer, kontakta mig gärna.",
+    "please_find_the_attached": "Se det bifogade dokumentet.",
+    "please_let_me_know": {
+      "t": "Meddela mig gärna om något ändras.",
+      "g": [
+        5
+      ]
+    },
+    "i_am_available_for": {
+      "t": "Jag är tillgänglig för ett samtal på tisdag.",
+      "g": [
+        7
+      ]
+    },
+    "attachment": "bilaga",
+    "regards": "hälsningar",
+    "sincerely": "uppriktigt",
+    "inform": "informera",
+    "i_would_be_grateful": "Jag vore tacksam för ert svar.",
+    "thank_you_for_your": {
+      "t": "Tack för ert snabba svar.",
+      "g": [
+        3
+      ]
+    },
+    "i_look_forward_to": "Jag ser fram emot att höra från er.",
+    "i_am_sorry_for": {
+      "t": "Jag ber om ursäkt för det sena svaret.",
+      "g": [
+        6
+      ]
+    },
+    "could_you_kindly_confirm": "Skulle ni vänligen kunna bekräfta mötestiden?",
+    "i_would_like_to": "Jag skulle vilja begära lite information.",
+    "please_accept_my_sincere": "Vänligen acceptera min uppriktiga ursäkt för besväret.",
+    "we_regret_to_inform": "Vi beklagar att behöva informera er om förseningen.",
+    "request": "begäran",
+    "inquiry": "förfrågan",
+    "kindly": "vänligen",
+    "response": "svar",
+    "best_regards_and_thank": {
+      "t": "Med vänliga hälsningar och tack för er tid.",
+      "g": [
+        2
+      ]
+    },
+    "good_morning_everyone_and": "God morgon allihop, och välkomna till mitt föredrag.",
+    "i_will_now_hand": "Nu lämnar jag över till min kollega.",
+    "our_topic_today_is": "Vårt ämne idag är hälsosam kost.",
+    "today_i'm_going_to": "Idag ska jag prata om återvinning.",
+    "does_anyone_have_any": {
+      "t": "Har någon några frågor hittills?",
+      "g": [
+        1
+      ]
+    },
+    "i'd_like_to_thank": {
+      "t": "Jag vill tacka er för att ni lyssnade.",
+      "g": [
+        7
+      ]
+    },
+    "audience": "publik",
+    "slide": "bild",
+    "topic": "ämne",
+    "summary": "sammanfattning",
+    "my_presentation_has_three": "Min presentation har tre huvuddelar.",
+    "first_let_me_give": {
+      "t": "Först ska jag ge er lite bakgrund.",
+      "g": [
+        6
+      ]
+    },
+    "as_you_can_see": "Som ni ser på den här bilden ökade försäljningen.",
+    "this_chart_shows_the": {
+      "t": "Det här diagrammet visar resultaten tydligt.",
+      "g": [
+        2
+      ]
+    },
+    "let_me_move_on": "Jag går vidare till nästa punkt.",
+    "to_summarize_we_have": "Sammanfattningsvis har vi tre alternativ.",
+    "please_feel_free_to": "Avbryt mig gärna när som helst.",
+    "that_brings_me_to": "Det för mig till min slutsats.",
+    "introduce": "presentera",
+    "conclusion": "slutsats",
+    "chart": "diagram",
+    "example": "exempel",
+    "for_example_many_people": {
+      "t": "Till exempel glömmer många sina lösenord.",
+      "g": [
+        5
+      ]
+    },
+    "i_want_to_study": "Jag vill studera utomlands nästa år.",
+    "studying_abroad_changed_my": "Att studera utomlands förändrade mitt sätt att tänka.",
+    "i_will_return_home": "Jag återvänder hem när jag har tagit examen.",
+    "she_won_a_scholarship": "Hon vann ett stipendium till ett brittiskt universitet.",
+    "i'm_learning_about_a": {
+      "t": "Jag lär mig om en helt annan kultur.",
+      "g": [
+        7
+      ]
+    },
+    "my_professor_speaks_very": {
+      "t": "Min professor talar ibland väldigt snabbt.",
+      "g": [
+        1
+      ]
+    },
+    "scholarship": "stipendium",
+    "campus": "campus",
+    "tuition": "terminsavgift",
+    "dormitory": "studentkorridor",
+    "the_tuition_fees_are": "Terminsavgifterna är ganska höga.",
+    "i_live_in_a": {
+      "t": "Jag bor på en studentkorridor.",
+      "g": [
+        4
+      ]
+    },
+    "at_first_i_felt": "Först kände jag mig väldigt hemlängtande.",
+    "making_friends_helped_me": {
+      "t": "Att skaffa vänner hjälpte mig att anpassa mig snabbt.",
+      "g": [
+        6
+      ]
+    },
+    "i_have_to_improve": "Jag måste förbättra mitt akademiska skrivande.",
+    "the_campus_is_beautiful": "Campus är vackert och mycket lugnt.",
+    "i_share_an_apartment": "Jag delar en lägenhet med två klasskamrater.",
+    "applying_for_a_student": "Att ansöka om studentvisum tar veckor.",
+    "homesick": "hemlängtande",
+    "foreign": "utländsk",
+    "culture": "kultur",
+    "adapt": "anpassa sig",
+    "i_miss_my_family": {
+      "t": "Jag saknar min familj, men jag är glad.",
+      "g": [
+        1
+      ]
+    },
+    "technology_makes_our_daily": "Tekniken gör vårt dagliga liv mycket enklare.",
+    "artificial_intelligence_is_changing": "Artificiell intelligens förändrar världen snabbt.",
+    "we_should_not_depend": "Vi borde inte vara för beroende av teknik.",
+    "i_use_my_phone": "Jag använder min telefon till nästan allt.",
+    "children_spend_too_many": {
+      "t": "Barn tillbringar för många timmar framför skärmar.",
+      "g": [
+        6
+      ]
+    },
+    "i_forgot_my_password": {
+      "t": "Jag glömde mitt lösenord igen, tyvärr.",
+      "g": [
+        3
+      ]
+    },
+    "device": "enhet",
+    "software": "programvara",
+    "battery": "batteri",
+    "download": "ladda ner",
+    "my_battery_dies_very": "Mitt batteri tar slut väldigt fort nuförtiden.",
+    "please_update_the_app": {
+      "t": "Uppdatera appen innan du börjar.",
+      "g": [
+        0
+      ]
+    },
+    "i_downloaded_a_new": "Jag laddade ner en ny språkapp.",
+    "the_internet_is_down": {
+      "t": "Internet ligger nere igen idag.",
+      "g": [
+        0
+      ]
+    },
+    "many_jobs_will_be": "Många jobb kommer att ersättas av maskiner.",
+    "i_can't_live_without": "Jag kan inte leva utan min bärbara dator.",
+    "video_calls_help_me": "Videosamtal hjälper mig att se min familj.",
+    "online_banking_is_safe": "Internetbank är säkert om du är försiktig.",
+    "update": "uppdatering",
+    "screen": "skärm",
+    "digital": "digital",
+    "internet": "internet",
+    "smart_watches_can_track": {
+      "t": "Smarta klockor kan mäta din puls.",
+      "g": [
+        3
+      ]
+    },
+    "i_post_photos_on": "Jag lägger upp bilder på sociala medier varje vecka.",
+    "i_deleted_that_app": "Jag tog bort den appen för att spara tid.",
+    "always_think_before_you": "Tänk alltid efter innan du lägger upp något online.",
+    "she_has_over_ten": "Hon har över tio tusen följare.",
+    "fake_news_spreads_very": {
+      "t": "Falska nyheter sprids väldigt snabbt på sociala medier.",
+      "g": [
+        2
+      ]
+    },
+    "my_profile_picture_is": {
+      "t": "Min profilbild är ett familjefoto.",
+      "g": [
+        1
+      ]
+    },
+    "post": "inlägg",
+    "follow": "följa",
+    "share": "dela",
+    "comment": "kommentar",
+    "i_follow_many_travel": "Jag följer många reskonton online.",
+    "don't_share_your_password": {
+      "t": "Dela inte ditt lösenord med någon.",
+      "g": [
+        0
+      ]
+    },
+    "he_got_a_thousand": "Han fick tusen gillamarkeringar på det inlägget.",
+    "privacy_settings_protect_your": {
+      "t": "Integritetsinställningar skyddar din personliga information.",
+      "g": [
+        0
+      ]
+    },
+    "some_people_compare_themselves": "Vissa människor jämför sig med andra online.",
+    "i_spend_an_hour": "Jag lägger en timme om dagen på att scrolla.",
+    "teenagers_use_social_media": "Tonåringar använder sociala medier mer än vuxna.",
+    "she_wrote_a_kind": "Hon skrev en vänlig kommentar under mitt foto.",
+    "privacy": "integritet",
+    "profile": "profil",
+    "account": "konto",
+    "message": "meddelande",
+    "social_media_helps_me": {
+      "t": "Sociala medier hjälper mig att hålla kontakten.",
+      "g": [
+        6
+      ]
+    },
+    "i_read_the_news": "Jag läser nyheterna varje morgon.",
+    "i_always_check_two": "Jag kollar alltid två källor innan jag tror på något.",
+    "breaking_news_interrupted_my": "Extra nyheter avbröt mitt favoritprogram.",
+    "the_headline_caught_my": "Rubriken fångade min uppmärksamhet direkt.",
+    "i_prefer_watching_the": {
+      "t": "Jag föredrar att se nyheterna på television.",
+      "g": [
+        6
+      ]
+    },
+    "the_president_gave_a": {
+      "t": "Presidenten höll ett kort tal igår.",
+      "g": [
+        4
+      ]
+    },
+    "headline": "rubrik",
+    "journalist": "journalist",
+    "newspaper": "dagstidning",
+    "broadcast": "sändning",
+    "journalists_must_check_their": "Journalister måste granska sina källor noggrant.",
+    "this_channel_broadcasts_news": {
+      "t": "Den här kanalen sänder nyheter hela dagen.",
+      "g": [
+        3
+      ]
+    },
+    "my_grandfather_still_buys": "Min morfar köper fortfarande en dagstidning varje dag.",
+    "source": "källa",
+    "not_everything_online_is": {
+      "t": "Inte allt online är pålitlig information.",
+      "g": [
+        4
+      ]
+    },
+    "fake_news_can_cause": "Falska nyheter kan orsaka allvarliga problem.",
+    "the_interview_will_be": "Intervjun sänds ikväll.",
+    "newspapers_are_losing_readers": "Tidningar förlorar läsare varje år.",
+    "the_report_was_published": "Rapporten publicerades i morse.",
+    "reliable": "pålitlig",
+    "fake": "falsk",
+    "channel": "kanal",
+    "many_people_get_news": {
+      "t": "Många människor får sina nyheter från sociala medier.",
+      "g": [
+        1
+      ]
+    },
+    "pollution_is_a_serious": "Föroreningar är ett allvarligt problem i storstäder.",
+    "i_bring_my_own": "Jag tar med min egen väska till butiker.",
+    "everyone_must_do_something": "Alla måste göra något för vår planet.",
+    "we_should_recycle_paper": "Vi borde återvinna papper, glas och plast.",
+    "we_must_protect_endangered": {
+      "t": "Vi måste skydda utrotningshotade djur nu.",
+      "g": [
+        3
+      ]
+    },
+    "the_air_quality_has": {
+      "t": "Luftens kvalitet har förbättrats i år.",
+      "g": [
+        1
+      ]
+    },
+    "pollution": "förorening",
+    "recycle": "återvinna",
+    "climate": "klimat",
+    "energy": "energi",
+    "climate_change_is_affecting": "Klimatförändringarna påverkar hela planeten.",
+    "i_try_to_save": {
+      "t": "Jag försöker spara energi hemma.",
+      "g": [
+        3
+      ]
+    },
+    "plastic_waste_is_harming": "Plastavfall skadar haven.",
+    "many_forests_are_disappearing": {
+      "t": "Många skogar försvinner väldigt snabbt.",
+      "g": [
+        2
+      ]
+    },
+    "solar_energy_is_clean": "Solenergi är ren och förnybar.",
+    "i_walk_to_work": "Jag går till jobbet istället för att köra.",
+    "planting_trees_can_reduce": "Att plantera träd kan minska den globala uppvärmningen.",
+    "using_less_water_helps": "Att använda mindre vatten hjälper miljön.",
+    "waste": "avfall",
+    "forest": "skog",
+    "protect": "skydda",
+    "planet": "planet",
+    "plastic_bags_are_banned": {
+      "t": "Plastpåsar är förbjudna i vår stad.",
+      "g": [
+        2
+      ]
+    },
+    "i_exercise_three_times": "Jag tränar tre gånger i veckan.",
+    "yoga_helps_me_relax": "Yoga hjälper mig att slappna av efter en lång dag.",
+    "staying_active_makes_me": "Att vara aktiv får mig att känna mig mycket yngre.",
+    "getting_enough_sleep_is": "Att få tillräckligt med sömn är mycket viktigt.",
+    "drinking_water_keeps_you": {
+      "t": "Att dricka vatten håller dig pigg hela dagen.",
+      "g": [
+        5
+      ]
+    },
+    "keeping_a_balance_between": {
+      "t": "Att hålla en balans mellan arbete och vila är viktigt.",
+      "g": [
+        3
+      ]
+    },
+    "exercise": "träna",
+    "sleep": "sömn",
+    "stress": "stress",
+    "routine": "rutin",
+    "i_try_to_avoid": "Jag försöker undvika för mycket stress.",
+    "a_short_walk_clears": {
+      "t": "En kort promenad rensar mitt huvud.",
+      "g": [
+        5
+      ]
+    },
+    "she_goes_jogging_before": "Hon joggar före frukost varje dag.",
+    "bad_habits_are_hard": {
+      "t": "Dåliga vanor är svåra att bryta.",
+      "g": [
+        1
+      ]
+    },
+    "i_never_skip_my": "Jag hoppar aldrig över min morgonrutin.",
+    "swimming_is_great_for": "Simning är bra för hela kroppen.",
+    "we_take_the_stairs": "Vi tar trappan istället för hissen.",
+    "i_stopped_smoking_two": "Jag slutade röka för två år sedan.",
+    "habit": "vana",
+    "lifestyle": "livsstil",
+    "balance": "balans",
+    "fit": "vältränad",
+    "my_doctor_says_i": {
+      "t": "Min läkare säger att jag behöver mer motion.",
+      "g": [
+        1
+      ]
+    },
+    "a_balanced_diet_includes": "En balanserad kost innehåller många olika livsmedel.",
+    "i_eat_plenty_of": "Jag äter mycket färsk frukt varje dag.",
+    "read_the_label_before": "Läs etiketten innan du köper förpackad mat.",
+    "fruit_and_vegetables_contain": "Frukt och grönsaker innehåller viktiga vitaminer.",
+    "i'm_allergic_to_nuts": {
+      "t": "Jag är allergisk mot nötter, så jag undviker dem.",
+      "g": [
+        2
+      ]
+    },
+    "cooking_at_home_is": {
+      "t": "Att laga mat hemma är billigare och nyttigare.",
+      "g": [
+        7
+      ]
+    },
+    "protein": "protein",
+    "vitamins": "vitaminer",
+    "calories": "kalorier",
+    "fiber": "fibrer",
+    "chicken_and_fish_are": "Kyckling och fisk är bra proteinkällor.",
+    "too_much_sugar_is": {
+      "t": "För mycket socker är dåligt för dig.",
+      "g": [
+        2
+      ]
+    },
+    "i_try_to_eat": "Jag försöker äta mindre snabbmat.",
+    "breakfast_is_the_most": {
+      "t": "Frukost är dagens viktigaste måltid.",
+      "g": [
+        3
+      ]
+    },
+    "whole_grains_give_you": "Fullkorn ger dig energi i flera timmar.",
+    "she_counts_calories_to": "Hon räknar kalorier för att gå ner i vikt.",
+    "drink_at_least_two": "Drick minst två liter vatten.",
+    "fiber_helps_your_body": "Fibrer hjälper kroppen att smälta maten.",
+    "sugar": "socker",
+    "vegetable": "grönsak",
+    "balanced": "balanserad",
+    "meal": "måltid",
+    "don't_skip_meals_if": {
+      "t": "Hoppa inte över måltider om du vill ha energi.",
+      "g": [
+        0
+      ]
+    },
+    "living_in_a_city_is": "Att bo i en stad är spännande men dyrt.",
+    "my_neighbors_are_friendly": "Mina grannar är vänliga, fast vi pratar sällan.",
+    "the_city_never_sleeps": "Staden sover aldrig, och jag älskar det.",
+    "traffic_is_terrible_during": "Trafiken är hemsk under rusningstid.",
+    "public_transport_here_is": {
+      "t": "Kollektivtrafiken här är billig och pålitlig.",
+      "g": [
+        3
+      ]
+    },
+    "parking_is_almost_impossible": {
+      "t": "Det är nästan omöjligt att parkera i det här området.",
+      "g": [
+        3
+      ]
+    },
+    "traffic": "trafik",
+    "crowded": "folkfylld",
+    "noise": "buller",
+    "suburb": "förort",
+    "i_commute_to_work": "Jag pendlar till jobbet med tunnelbanan.",
+    "the_streets_are_crowded": {
+      "t": "Gatorna är fullsatta på helgerna.",
+      "g": [
+        2
+      ]
+    },
+    "it's_hard_to_sleep": "Det är svårt att sova med allt buller.",
+    "rent": "hyra",
+    "rent_is_rising_faster": {
+      "t": "Hyran stiger snabbare än lönerna.",
+      "g": [
+        4
+      ]
+    },
+    "i_prefer_living_in": "Jag föredrar att bo i en lugn förort.",
+    "there_are_always_many": "Det finns alltid många saker att göra.",
+    "city_parks_give_people": "Stadsparker ger människor en plats att slappna av.",
+    "downtown_is_full_of": "Centrum är fullt av butiker och caféer.",
+    "downtown": "centrum",
+    "commute": "pendla",
+    "lively": "livlig",
+    "i_miss_the_fresh": {
+      "t": "Jag saknar den friska luften på landsbygden.",
+      "g": [
+        6
+      ]
+    },
+    "we_are_planning_a": "Vi planerar en resa till Italien.",
+    "which_season_is_the": "Vilken årstid är bäst att besöka?",
+    "i'm_saving_money_for": "Jag sparar pengar till en sommarsemester.",
+    "first_we_need_to": "Först måste vi välja ett resmål.",
+    "is_breakfast_included_in": {
+      "t": "Ingår frukost i rumspriset?",
+      "g": [
+        0
+      ]
+    },
+    "travel_insurance_is_worth": {
+      "t": "Reseförsäkring är värd de extra pengarna.",
+      "g": [
+        0
+      ]
+    },
+    "itinerary": "resplan",
+    "destination": "resmål",
+    "accommodation": "boende",
+    "luggage": "bagage",
+    "i_booked_a_hotel": "Jag bokade ett hotell nära stranden.",
+    "how_long_will_the": {
+      "t": "Hur länge tar resan?",
+      "g": [
+        1
+      ]
+    },
+    "we_should_compare_flight": "Vi borde jämföra flygpriser online.",
+    "i_need_to_exchange": {
+      "t": "Jag måste växla lite valuta först.",
+      "g": [
+        4
+      ]
+    },
+    "don't_forget_to_pack": "Glöm inte att packa ditt pass.",
+    "our_itinerary_includes_three": "Vår resplan omfattar tre olika städer.",
+    "we'll_leave_early_to": "Vi åker tidigt för att undvika folkmassorna.",
+    "we_will_rent_a": "Vi hyr en bil på flygplatsen.",
+    "booking": "bokning",
+    "tourist": "turist",
+    "sightseeing": "sightseeing",
+    "currency": "valuta",
+    "i'd_like_to_visit": {
+      "t": "Jag vill gärna besöka gamla stan.",
+      "g": [
+        3
+      ]
+    },
+    "our_flight_has_been": "Vårt flyg har blivit försenat igen.",
+    "we_deserve_some_compensation": "Vi förtjänar ersättning för det här problemet.",
+    "sorry_but_we_missed": "Förlåt, men vi missade vårt anslutningsflyg.",
+    "the_airline_lost_my": "Flygbolaget tappade bort min resväska igår.",
+    "my_bag_arrived_damaged": {
+      "t": "Min väska kom fram skadad och blöt.",
+      "g": [
+        4
+      ]
+    },
+    "i'm_afraid_there's_been": {
+      "t": "Jag är rädd att det har skett ett fruktansvärt misstag.",
+      "g": [
+        9
+      ]
+    },
+    "complaint": "klagomål",
+    "refund": "återbetalning",
+    "delayed": "försenad",
+    "cancelled": "inställd",
+    "i_would_like_to_make": "Jag skulle vilja lämna in ett klagomål.",
+    "the_room_was_dirty": {
+      "t": "Rummet var smutsigt och mycket bullrigt.",
+      "g": [
+        2
+      ]
+    },
+    "excuse_me_the_air": "Ursäkta, luftkonditioneringen fungerar inte.",
+    "i'd_like_a_refund": {
+      "t": "Jag vill gärna ha en återbetalning för den här biljetten.",
+      "g": [
+        5
+      ]
+    },
+    "our_train_was_cancelled": "Vårt tåg ställdes in utan förvarning.",
+    "the_hotel_gave_us": "Hotellet gav oss fel rum.",
+    "the_service_at_that": "Servicen på den restaurangen var förskräcklig.",
+    "we_waited_two_hours": "Vi väntade två timmar på bussen.",
+    "missing": "saknad",
+    "damaged": "skadad",
+    "compensation": "ersättning",
+    "service": "service",
+    "could_you_please_speak": {
+      "t": "Kan ni snälla prata med chefen?",
+      "g": [
+        5
+      ]
+    },
+    "every_country_has_its": "Varje land har sina egna traditioner.",
+    "sharing_food_is_a": "Att dela mat är ett tecken på vänskap.",
+    "i_love_learning_about": "Jag älskar att lära mig om andra levnadssätt.",
+    "in_japan_people_bow": "I Japan bugar människor för att hälsa på varandra.",
+    "our_ancestors_passed_down": {
+      "t": "Våra förfäder förde vidare de här berättelserna.",
+      "g": [
+        1
+      ]
+    },
+    "visitors_should_learn_the": {
+      "t": "Besökare bör lära sig de lokala sederna.",
+      "g": [
+        6
+      ]
+    },
+    "tradition": "tradition",
+    "custom": "sed",
+    "heritage": "kulturarv",
+    "ancestors": "förfäder",
+    "it's_polite_to_remove": "Det är artigt att ta av sig skorna där.",
+    "my_grandmother_wears_a": {
+      "t": "Min mormor bär en traditionell klänning.",
+      "g": [
+        4
+      ]
+    },
+    "arabic_hospitality_is_famous": "Arabisk gästfrihet är berömd över hela världen.",
+    "we_celebrate_this_holiday": {
+      "t": "Vi firar den här högtiden varje vinter.",
+      "g": [
+        1
+      ]
+    },
+    "different_cultures_have_different": "Olika kulturer har olika bordsskick.",
+    "tipping_is_expected_in": "Dricks förväntas i vissa länder.",
+    "people_dress_up_for": "Folk klär upp sig för festivalen här.",
+    "music_is_a_big": "Musik är en stor del av vårt kulturarv.",
+    "costume": "folkdräkt",
+    "ritual": "ritual",
+    "greet": "hälsa på",
+    "generous": "generös",
+    "in_some_cultures_it's": {
+      "t": "I vissa kulturer är det oartigt att peka.",
+      "g": [
+        5
+      ]
+    },
+    "i_watched_an_amazing": "Jag såg en fantastisk film igår kväll.",
+    "music_can_express_feelings": "Musik kan uttrycka känslor utan ord.",
+    "overall_i_give_it": "Sammantaget ger jag den fyra stjärnor.",
+    "the_plot_was_clever": "Handlingen var smart och överraskande.",
+    "the_main_actor_deserves": {
+      "t": "Huvudrollsinnehavaren förtjänar ett pris.",
+      "g": [
+        1
+      ]
+    },
+    "it_was_a_bit": {
+      "t": "Den var dock lite för lång.",
+      "g": [
+        5
+      ]
+    },
+    "plot": "handling",
+    "actor": "skådespelare",
+    "scene": "scen",
+    "director": "regissör",
+    "in_my_opinion_the": "Enligt min åsikt var skådespeleriet utmärkt.",
+    "the_soundtrack_made_the": {
+      "t": "Filmmusiken gjorde scenen oförglömlig.",
+      "g": [
+        0
+      ]
+    },
+    "i_didn't_enjoy_the": "Jag gillade inte slutet så mycket.",
+    "the_director_has_made": {
+      "t": "Regissören har gjort tio filmer.",
+      "g": [
+        0
+      ]
+    },
+    "we_visited_a_modern": "Vi besökte ett galleri för modern konst.",
+    "this_painting_was_created": "Den här målningen skapades 1890.",
+    "she_plays_the_violin": "Hon spelar fiol i en orkester.",
+    "i_would_recommend_this": "Jag skulle rekommendera den här filmen till alla.",
+    "soundtrack": "filmmusik",
+    "painting": "målning",
+    "gallery": "galleri",
+    "review": "recension",
+    "the_special_effects_looked": {
+      "t": "Specialeffekterna såg mycket realistiska ut.",
+      "g": [
+        3
+      ]
+    },
+    "i_try_to_read": "Jag försöker läsa innan jag går och lägger mig.",
+    "the_ending_of_the": "Historiens slut överraskade mig.",
+    "let's_meet_at_the": "Låt oss ses vid bokhandeln på lördag.",
+    "this_author_writes_wonderful": "Den här författaren skriver underbara äventyrsberättelser.",
+    "reading_improves_your_vocabulary": {
+      "t": "Att läsa förbättrar ditt ordförråd och din fantasi.",
+      "g": [
+        4
+      ]
+    },
+    "this_bestseller_has_been": {
+      "t": "Den här bästsäljaren har översatts till tjugo språk.",
+      "g": [
+        4
+      ]
+    },
+    "author": "författare",
+    "chapter": "kapitel",
+    "character": "karaktär",
+    "library": "bibliotek",
+    "the_first_chapter_was": "Det första kapitlet var lite långsamt.",
+    "my_favorite_character_is": {
+      "t": "Min favoritkaraktär är en modig detektiv.",
+      "g": [
+        5
+      ]
+    },
+    "i_borrow_books_from": "Jag lånar böcker på det offentliga biblioteket.",
+    "fiction": "skönlitteratur",
+    "she_prefers_fiction_to": {
+      "t": "Hon föredrar skönlitteratur framför facklitteratur.",
+      "g": [
+        1
+      ]
+    },
+    "biographies_teach_us_about": "Biografier lär oss om verkliga liv.",
+    "i_couldn't_put_the": "Jag kunde inte lägga ifrån mig boken.",
+    "i_highlight_important_sentences": "Jag markerar viktiga meningar med en penna.",
+    "he_reads_an_ebook": "Han läser en e-bok på tåget.",
+    "biography": "biografi",
+    "genre": "genre",
+    "bookstore": "bokhandel",
+    "which_genre_do_you": {
+      "t": "Vilken genre tycker du mest om?",
+      "g": [
+        1
+      ]
+    },
+    "we_celebrate_eid_with": "Vi firar Eid med hela vår familj.",
+    "we_visit_our_relatives": "Vi besöker våra släktingar under högtiderna.",
+    "it_was_the_happiest": "Det var det lyckligaste firandet i mitt liv.",
+    "congratulations_on_your_new": "Grattis till ditt nya jobb!",
+    "happy_birthday_i_hope": {
+      "t": "Grattis på födelsedagen! Jag hoppas att alla dina önskningar går i uppfyllelse.",
+      "g": [
+        8
+      ]
+    },
+    "the_streets_were_full": {
+      "t": "Gatorna var fulla av musik och skratt.",
+      "g": [
+        6
+      ]
+    },
+    "gift": "present",
+    "guests": "gäster",
+    "decorations": "dekorationer",
+    "fireworks": "fyrverkerier",
+    "i_received_an_invitation": "Jag fick en inbjudan till hennes bröllop.",
+    "the_children_love_opening": {
+      "t": "Barnen älskar att öppna sina presenter.",
+      "g": [
+        5
+      ]
+    },
+    "we_decorated_the_house": "Vi dekorerade huset med färgglada lampor.",
+    "everyone_gathers_for_a": {
+      "t": "Alla samlas till en stor familjemiddag.",
+      "g": [
+        1
+      ]
+    },
+    "the_fireworks_started_at": "Fyrverkerierna började exakt vid midnatt.",
+    "my_mother_cooks_a": "Min mamma lagar en särskild festmåltid varje år.",
+    "she_baked_a_huge": "Hon bakade en jättestor tårta till festen.",
+    "we_raised_our_glasses": "Vi höjde våra glas för en skål.",
+    "feast": "festmåltid",
+    "congratulations": "grattis",
+    "invitation": "inbjudan",
+    "toast": "skål",
+    "people_wear_new_clothes": {
+      "t": "Folk bär nya kläder på den här högtiden.",
+      "g": [
+        3
+      ]
+    },
+    "the_room_is_cleaned": "Rummet städas varje morgon.",
+    "smoking_is_not_allowed": "Rökning är inte tillåten i den här byggnaden.",
+    "the_keys_were_found": "Nycklarna hittades under soffan.",
+    "this_bridge_was_built": "Den här bron byggdes 1932.",
+    "dinner_has_already_been": {
+      "t": "Middagen har redan förberetts åt oss.",
+      "g": [
+        3
+      ]
+    },
+    "were_you_invited_to": {
+      "t": "Blev du inbjuden till festen?",
+      "g": [
+        2
+      ]
+    },
+    "invented": "uppfann",
+    "discovered": "upptäckte",
+    "produced": "tillverkade",
+    "painted": "målade",
+    "english_is_spoken_all": "Engelska talas över hela världen.",
+    "the_telephone_was_invented": {
+      "t": "Telefonen uppfanns av Bell.",
+      "g": [
+        1
+      ]
+    },
+    "my_car_is_being": "Min bil repareras just nu.",
+    "the_letters_will_be": {
+      "t": "Breven kommer att levereras imorgon.",
+      "g": [
+        3
+      ]
+    },
+    "this_cheese_is_produced": "Den här osten tillverkas i Schweiz.",
+    "the_window_was_broken": "Fönstret slogs sönder av stormen.",
+    "the_company_was_founded": "Företaget grundades 1998.",
+    "the_mona_lisa_was": "Mona Lisa målades av Leonardo.",
+    "founded": "grundade",
+    "delivered": "levererade",
+    "cleaned": "städade",
+    "repaired": "reparerade",
+    "many_new_houses_are": {
+      "t": "Många nya hus byggs här.",
+      "g": [
+        2
+      ]
+    },
+    "she_said_she_was": "Hon sa att hon var väldigt trött.",
+    "she_said_she_had": "Hon sa att hon aldrig hade varit utomlands.",
+    "they_asked_us_whether": "De frågade oss om vi behövde hjälp.",
+    "he_told_me_he": "Han sa till mig att han skulle åka.",
+    "they_told_me_they": {
+      "t": "De sa till mig att de hade missat tåget.",
+      "g": [
+        7
+      ]
+    },
+    "he_promised_that_he": {
+      "t": "Han lovade att han skulle ringa mig.",
+      "g": [
+        1
+      ]
+    },
+    "said": "sa",
+    "told": "berättade",
+    "asked": "frågade",
+    "explained": "förklarade",
+    "they_said_they_had": "De sa att de redan hade ätit.",
+    "i_asked_her_where": {
+      "t": "Jag frågade henne var hon bodde.",
+      "g": [
+        5
+      ]
+    },
+    "the_teacher_said_we": "Läraren sa att vi skulle ha ett prov.",
+    "she_asked_me_if": {
+      "t": "Hon frågade mig om jag gillade kaffe.",
+      "g": [
+        5
+      ]
+    },
+    "he_said_he_couldn't": "Han sa att han inte kunde komma på festen.",
+    "my_boss_told_us": "Min chef sa åt oss att sluta tidigt.",
+    "the_doctor_said_i": "Läkaren sa att jag borde vila mer.",
+    "i_asked_him_what": "Jag frågade honom vad klockan var.",
+    "announced": "tillkännagav",
+    "admitted": "erkände",
+    "promised": "lovade",
+    "warned": "varnade",
+    "she_explained_that_the": {
+      "t": "Hon förklarade att butiken var stängd.",
+      "g": [
+        1
+      ]
+    },
+    "i_stayed_home_because": "Jag stannade hemma eftersom jag var sjuk.",
+    "despite_being_young_she": "Trots sin ungdom är hon mycket vis.",
+    "i_was_hungry_so": "Jag var hungrig, så jag gjorde smörgåsar.",
+    "it_was_raining_however": "Det regnade; ändå gick vi ut.",
+    "i_can't_come_because": {
+      "t": "Jag kan inte komma eftersom jag har jobb.",
+      "g": [
+        7
+      ]
+    },
+    "although_it_was_late": {
+      "t": "Fastän det var sent fortsatte vi att prata.",
+      "g": [
+        7
+      ]
+    },
+    "because": "eftersom",
+    "therefore": "därför",
+    "despite": "trots",
+    "besides": "förutom",
+    "although_he_was_tired": "Fastän han var trött fortsatte han arbeta.",
+    "she_studied_hard_so": {
+      "t": "Hon pluggade hårt, så hon klarade det.",
+      "g": [
+        5
+      ]
+    },
+    "despite_the_rain_we": "Trots regnet njöt vi av resan.",
+    "moreover": "dessutom",
+    "i_like_tea_whereas": {
+      "t": "Jag gillar te, däremot föredrar min bror kaffe.",
+      "g": [
+        3
+      ]
+    },
+    "the_hotel_was_cheap": "Hotellet var billigt; dessutom var det rent.",
+    "he_missed_the_bus": "Han missade bussen; därför var han sen.",
+    "we_took_a_taxi": "Vi tog en taxi eftersom det regnade.",
+    "besides_being_cheap_the": "Förutom att vara billig är telefonen pålitlig.",
+    "whereas": "däremot",
+    "so": "alltså",
+    "but": "men",
+    "she_was_nervous_but": {
+      "t": "Hon var nervös men talade tydligt.",
+      "g": [
+        5
+      ]
+    }
+  }
+  }
