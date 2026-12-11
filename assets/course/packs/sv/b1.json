@@ -1,0 +1,1255 @@
+{
+  "titles": {
+    "b1_01": "Mina erfarenheter",
+    "b1_02": "Har du någonsin...?",
+    "b1_03": "I och sedan",
+    "b1_04": "Precis, redan, än",
+    "b1_05": "Min livshistoria",
+    "b1_06": "Mina framgångar",
+    "b1_07": "Jag höll på att",
+    "b1_08": "När det hände",
+    "b1_09": "Barndomsminnen",
+    "b1_10": "Viktiga händelser",
+    "b1_11": "Berätta en historia",
+    "b1_12": "Förutsägelser",
+    "b1_13": "Bestämda planer",
+    "b1_14": "Löften och erbjudanden",
+    "b1_15": "Mina karriärmål",
+    "b1_16": "Om tio år",
+    "b1_17": "Enligt min åsikt",
+    "b1_18": "Hålla med och inte hålla med",
+    "b1_19": "Fördelar och nackdelar",
+    "b1_20": "Avancerade jämförelser",
+    "b1_21": "Råd och förslag",
+    "b1_22": "Artig oenighet",
+    "b1_23": "Om detta händer",
+    "b1_24": "Om jag vore du",
+    "b1_25": "Tänk om...?"
+  },
+  "c": {
+    "i_have_visited_three": "Jag har besökt tre olika länder.",
+    "they_have_built_a": "De har byggt ett nytt hus vid havet.",
+    "i_have_read_this": "Jag har läst den här boken tre gånger.",
+    "she_has_learned_to": "Hon har lärt sig laga italiensk mat.",
+    "my_sister_has_broken": {
+      "t": "Min syster har slagit sönder sin telefon igen.",
+      "g": [
+        3
+      ]
+    },
+    "our_team_has_won": {
+      "t": "Vårt lag har vunnit flera viktiga priser.",
+      "g": [
+        6
+      ]
+    },
+    "visited": "besöka",
+    "tried": "prova",
+    "learned": "lära sig",
+    "met": "träffa",
+    "we_have_met_many": "Vi har träffat många intressanta människor.",
+    "he_has_tried_sushi": {
+      "t": "Han har provat sushi flera gånger.",
+      "g": [
+        3
+      ]
+    },
+    "they_have_seen_that": "De har sett den filmen två gånger.",
+    "i_have_written_a": {
+      "t": "Jag har skrivit några korta berättelser.",
+      "g": [
+        2
+      ]
+    },
+    "my_brother_has_worked": "Min bror har arbetat på tre företag.",
+    "we_have_eaten_at": "Vi har ätit på den restaurangen förut.",
+    "she_has_taken_many": "Hon har tagit många vackra bilder.",
+    "i_have_lost_my": "Jag har tappat mina nycklar i morse.",
+    "seen": "se",
+    "eaten": "äta",
+    "written": "skriva",
+    "lost": "tappa",
+    "you_have_grown_so": {
+      "t": "Du har vuxit så mycket, Sara!",
+      "g": [
+        2
+      ]
+    },
+    "have_you_ever_been": "Har du någonsin varit i Japan?",
+    "my_parents_have_never": "Mina föräldrar har aldrig missat en familjemiddag.",
+    "she_has_been_to": "Hon har varit i Spanien två gånger.",
+    "yes_i_have_been": "Ja, jag har varit där en gång.",
+    "we_have_never_met": {
+      "t": "Vi har aldrig träffat dina föräldrar förut.",
+      "g": [
+        5
+      ]
+    },
+    "i_have_never_been": {
+      "t": "Jag har aldrig varit så trött förut.",
+      "g": [
+        5
+      ]
+    },
+    "ever": "någonsin",
+    "never": "aldrig",
+    "before": "förut",
+    "once": "en gång",
+    "no_i_have_never": "Nej, jag har aldrig varit utomlands.",
+    "have_you_ever_eaten": {
+      "t": "Har du någonsin ätit indisk mat?",
+      "g": [
+        4
+      ]
+    },
+    "she_has_never_flown": "Hon har aldrig flugit.",
+    "have_they_ever_climbed": {
+      "t": "Har de någonsin klättrat upp på ett högt berg?",
+      "g": [
+        8
+      ]
+    },
+    "i_have_never_seen": "Jag har aldrig sett snö i hela mitt liv.",
+    "has_he_ever_driven": "Har han någonsin kört en stor lastbil?",
+    "have_you_ever_spoken": "Har du någonsin pratat med en känd person?",
+    "have_you_ever_lost": "Har du någonsin tappat bort ditt pass?",
+    "twice": "två gånger",
+    "flown": "flyga",
+    "climbed": "klättra",
+    "driven": "köra",
+    "yes_i_have_and": {
+      "t": "Ja, och det var hemskt.",
+      "g": [
+        4
+      ]
+    },
+    "i_have_lived_here": "Jag har bott här i fem år.",
+    "how_long_have_you": "Hur länge har du bott i Kairo?",
+    "i_have_been_awake": "Jag har varit vaken sedan klockan fem.",
+    "she_has_worked_here": "Hon har arbetat här sedan januari.",
+    "we_have_waited_for": {
+      "t": "Vi har väntat på bussen i en timme.",
+      "g": [
+        2
+      ]
+    },
+    "our_teacher_has_been": {
+      "t": "Vår lärare har varit sjuk sedan måndag.",
+      "g": [
+        4
+      ]
+    },
+    "for": "i",
+    "since": "sedan",
+    "hours": "timmar",
+    "weeks": "veckor",
+    "we_have_known_each": "Vi har känt varandra i evigheter.",
+    "he_has_studied_english": {
+      "t": "Han har studerat engelska sedan förra året.",
+      "g": [
+        2
+      ]
+    },
+    "they_have_been_married": "De har varit gifta i tjugo år.",
+    "i_have_had_this": {
+      "t": "Jag har haft den här telefonen sedan 2022.",
+      "g": [
+        5
+      ]
+    },
+    "it_has_rained_for": "Det har regnat i tre dagar nu.",
+    "my_father_has_been": "Min pappa har varit läkare sedan 1995.",
+    "they_have_played_football": "De har spelat fotboll tillsammans sedan barndomen.",
+    "she_has_lived_alone": "Hon har bott ensam sedan hennes syster flyttade.",
+    "years": "år",
+    "months": "månader",
+    "monday": "måndag",
+    "childhood": "barndom",
+    "i_have_not_seen": {
+      "t": "Jag har inte sett honom på flera månader.",
+      "g": [
+        3
+      ]
+    },
+    "i_have_just_finished": "Jag har precis gjort klart mina läxor.",
+    "have_you_packed_your": "Har du packat din resväska än?",
+    "he_has_just_gone": "Han har precis gått ut för att äta lunch.",
+    "she_has_already_left": {
+      "t": "Hon har redan lämnat kontoret.",
+      "g": [
+        4
+      ]
+    },
+    "has_the_film_started": {
+      "t": "Har filmen börjat än?",
+      "g": [
+        1
+      ]
+    },
+    "she_hasn't_answered_my": {
+      "t": "Hon har inte svarat på mitt meddelande än.",
+      "g": [
+        3
+      ]
+    },
+    "just": "nyss",
+    "already": "redan",
+    "yet": "än",
+    "still": "fortfarande",
+    "have_you_called_your": "Har du ringt din mamma än?",
+    "we_have_not_eaten": {
+      "t": "Vi har inte ätit middag än.",
+      "g": [
+        4
+      ]
+    },
+    "the_train_has_just": "Tåget har precis kommit till perrong två.",
+    "he_has_already_booked": {
+      "t": "Han har redan bokat hotellrummet.",
+      "g": [
+        3
+      ]
+    },
+    "i_haven't_read_the": "Jag har inte läst nyheterna än idag.",
+    "they_have_just_started": "De har precis startat ett nytt företag.",
+    "we_have_already_seen": "Vi har redan sett alla rummen.",
+    "my_friends_have_already": "Mina vänner har redan betalat notan.",
+    "finished": "avsluta",
+    "arrived": "anlända",
+    "left": "lämna",
+    "started": "börja",
+    "i_have_just_heard": {
+      "t": "Jag har precis hört några fantastiska nyheter.",
+      "g": [
+        5
+      ]
+    },
+    "i_was_born_in": "Jag föddes i en liten by.",
+    "when_did_you_start": "När började du lära dig engelska?",
+    "i_have_learned_a": "Jag har lärt mig mycket om mig själv.",
+    "we_moved_to_the": "Vi flyttade till staden 2010.",
+    "i_have_traveled_to": {
+      "t": "Sedan dess har jag rest till många länder.",
+      "g": [
+        7
+      ]
+    },
+    "they_bought_this_house": {
+      "t": "De köpte det här huset 2015.",
+      "g": [
+        1
+      ]
+    },
+    "born": "född",
+    "moved": "flytta",
+    "graduated": "ta examen",
+    "married": "gifta sig",
+    "i_have_lived_here_x": "Jag har bott här sedan det året.",
+    "she_graduated_from_university": {
+      "t": "Hon tog examen från universitetet för tre år sedan.",
+      "g": [
+        2
+      ]
+    },
+    "she_has_worked_as": "Hon har arbetat som sjuksköterska sedan dess.",
+    "i_met_my_husband": {
+      "t": "Jag träffade min man när jag var tjugo.",
+      "g": [
+        3
+      ]
+    },
+    "we_have_been_married": "Vi har varit gifta i åtta år.",
+    "last_summer_i_traveled": "Förra sommaren reste jag ensam till Turkiet.",
+    "they_have_repaired_the": "De har redan lagat taket två gånger.",
+    "he_lost_his_job": "Han förlorade sitt jobb för två år sedan.",
+    "yesterday": "igår",
+    "recently": "nyligen",
+    "ago": "tillbaka",
+    "he_has_found_a": {
+      "t": "Han har nyligen hittat ett bättre jobb.",
+      "g": [
+        3
+      ]
+    },
+    "i_have_passed_my": "Jag har klarat mitt körkortsprov.",
+    "my_students_have_improved": "Mina elever har förbättrat sin engelska mycket.",
+    "they_have_won_first": "De har vunnit förstapriset i tävlingen.",
+    "she_has_finished_her": "Hon har avslutat sina universitetsstudier.",
+    "i_have_learned_to": {
+      "t": "Jag har lärt mig spela gitarr.",
+      "g": [
+        5
+      ]
+    },
+    "she_has_published_her": {
+      "t": "Hon har publicerat sin första roman.",
+      "g": [
+        5
+      ]
+    },
+    "passed": "klara",
+    "won": "vinna",
+    "achieved": "uppnå",
+    "completed": "slutföra",
+    "we_have_completed_the": "Vi har slutfört projektet i tid.",
+    "he_has_achieved_all": {
+      "t": "Han har uppnått alla sina mål.",
+      "g": [
+        2
+      ]
+    },
+    "i_am_proud_of": "Jag är stolt över det jag har gjort.",
+    "my_team_has_finally": {
+      "t": "Mitt lag har äntligen nått toppen.",
+      "g": [
+        3
+      ]
+    },
+    "she_has_run_three": "Hon har sprungit tre maratonlopp hittills.",
+    "they_have_raised_money": "De har samlat in pengar till ett sjukhus.",
+    "i_have_never_given": "Jag har aldrig gett upp mina drömmar.",
+    "he_has_become_the": "Han har blivit den bästa spelaren här.",
+    "proud": "stolt",
+    "prize": "pris",
+    "degree": "examen",
+    "finally": "äntligen",
+    "we_have_saved_enough": {
+      "t": "Vi har sparat tillräckligt med pengar för att resa.",
+      "g": [
+        3
+      ]
+    },
+    "i_was_sleeping_at": "Jag sov vid midnatt igår kväll.",
+    "who_was_he_talking": "Vem pratade han med i telefon?",
+    "i_was_thinking_about": "Jag tänkte på dig i morse.",
+    "what_were_you_doing": "Vad gjorde du igår klockan åtta?",
+    "were_you_studying_all": {
+      "t": "Pluggade du hela natten inför provet?",
+      "g": [
+        5
+      ]
+    },
+    "she_was_wearing_a": {
+      "t": "Hon hade på sig en vacker röd klänning.",
+      "g": [
+        7
+      ]
+    },
+    "sleeping": "sova",
+    "cooking": "laga mat",
+    "waiting": "vänta",
+    "watching": "titta",
+    "she_was_cooking_dinner": {
+      "t": "Hon höll på att laga middag åt sina gäster.",
+      "g": [
+        4
+      ]
+    },
+    "they_were_watching_a": {
+      "t": "De höll på att titta på en film hemma.",
+      "g": [
+        4
+      ]
+    },
+    "it_was_raining_all": "Det regnade hela eftermiddagen igår.",
+    "we_were_waiting_for": {
+      "t": "Vi stod och väntade på bussen tillsammans.",
+      "g": [
+        3
+      ]
+    },
+    "he_was_driving_too": "Han körde för fort på motorvägen.",
+    "i_wasn't_listening_to": "Jag lyssnade inte noga på läraren.",
+    "we_were_playing_cards": "Vi spelade kort till midnatt.",
+    "the_children_were_laughing": "Barnen skrattade i trädgården.",
+    "driving": "köra bil",
+    "studying": "studera",
+    "laughing": "skratta",
+    "thinking": "tänka",
+    "my_parents_were_traveling": {
+      "t": "Mina föräldrar reste i Italien förra månaden.",
+      "g": [
+        2
+      ]
+    },
+    "i_was_sleeping_when": "Jag sov när du ringde.",
+    "the_baby_woke_up": "Bebisen vaknade medan jag lagade mat.",
+    "what_were_you_doing_when": "Vad gjorde du när jag ringde?",
+    "she_was_cooking_while": "Hon lagade mat medan han läste.",
+    "they_were_laughing_when": {
+      "t": "De skrattade när läraren kom in.",
+      "g": [
+        3
+      ]
+    },
+    "when_he_heard_the": {
+      "t": "När han hörde nyheten grät han.",
+      "g": [
+        3
+      ]
+    },
+    "when": "när",
+    "while": "medan",
+    "suddenly": "plötsligt",
+    "then": "därefter",
+    "when_i_arrived_they": "När jag kom hade de redan börjat äta.",
+    "the_phone_rang_while": {
+      "t": "Telefonen ringde medan vi åt middag.",
+      "g": [
+        1
+      ]
+    },
+    "suddenly_the_lights_went": "Plötsligt gick ljuset.",
+    "after": "efter",
+    "he_fell_while_he": {
+      "t": "Han föll medan han klättrade i ett träd.",
+      "g": [
+        4
+      ]
+    },
+    "when_the_rain_stopped": "När regnet upphörde gick vi ut.",
+    "i_met_my_best": "Jag träffade min bästa vän medan jag studerade utomlands.",
+    "we_were_walking_home": "Vi gick hem när det började regna.",
+    "she_was_crossing_the": "Hon gick över gatan när det hände.",
+    "later": "senare",
+    "during": "under",
+    "until": "tills",
+    "while_i_was_waiting": {
+      "t": "Medan jag väntade läste jag en tidning.",
+      "g": [
+        6
+      ]
+    },
+    "i_used_to_play": "Förr lekte jag utomhus varje dag.",
+    "he_used_to_wear": "Som barn brukade han ha glasögon.",
+    "i_miss_the_way": "Jag saknar hur vi brukade leva.",
+    "we_used_to_visit": {
+      "t": "Vi brukade ofta besöka våra morföräldrar.",
+      "g": [
+        5
+      ]
+    },
+    "i_used_to_hate": {
+      "t": "Förr hatade jag att gå upp tidigt.",
+      "g": [
+        1
+      ]
+    },
+    "we_used_to_swim": {
+      "t": "Vi brukade simma i floden.",
+      "g": [
+        4
+      ]
+    },
+    "used": "brukade",
+    "memories": "minnen",
+    "grandparents": "far- och morföräldrar",
+    "toys": "leksaker",
+    "she_used_to_be": "Hon var rädd för hundar förr.",
+    "he_didn't_use_to": {
+      "t": "Han tyckte inte om grönsaker förr.",
+      "g": [
+        4
+      ]
+    },
+    "did_you_use_to": "Brukade du gå till skolan?",
+    "we_used_to_live": {
+      "t": "Vi bodde förr i en liten by.",
+      "g": [
+        1
+      ]
+    },
+    "my_father_used_to": "Min pappa brukade berätta sagor för oss.",
+    "they_used_to_collect": "De brukade samla på gamla mynt.",
+    "our_neighbors_used_to": "Våra grannar brukade ge oss godis.",
+    "there_used_to_be": "Förr fanns det en park här.",
+    "neighborhood": "kvarter",
+    "school": "skola",
+    "summer": "sommar",
+    "she_used_to_cry": {
+      "t": "Hon brukade gråta på sin första dag.",
+      "g": [
+        2
+      ]
+    },
+    "my_sister_got_married": "Min syster gifte sig förra året.",
+    "my_first_day_at": "Min första arbetsdag var spännande.",
+    "we_took_many_photos": "Vi tog många bilder på festen.",
+    "the_wedding_was_held": "Bröllopet hölls vid havet.",
+    "they_celebrated_their_anniversary": {
+      "t": "De firade sin bröllopsdag på en restaurang.",
+      "g": [
+        3
+      ]
+    },
+    "he_became_a_father": {
+      "t": "Han blev pappa för två år sedan.",
+      "g": [
+        2
+      ]
+    },
+    "wedding": "bröllop",
+    "birthday": "födelsedag",
+    "graduation": "examensceremoni",
+    "festival": "festival",
+    "we_celebrated_my_graduation": "Vi firade min examen med familjen.",
+    "it_was_the_most": {
+      "t": "Det var den mest minnesvärda dagen någonsin.",
+      "g": [
+        4
+      ]
+    },
+    "my_grandfather_died_when": "Min morfar dog när jag var tio.",
+    "we_moved_to_a": {
+      "t": "Vi flyttade till ett nytt land 2018.",
+      "g": [
+        5
+      ]
+    },
+    "she_won_an_important": "Hon vann ett viktigt pris i våras.",
+    "the_festival_takes_place": "Festivalen äger rum varje höst.",
+    "hundreds_of_people_attended": "Hundratals människor deltog i konserten.",
+    "i_will_never_forget": "Jag kommer aldrig att glömma den dagen.",
+    "anniversary": "årsdag",
+    "ceremony": "ceremoni",
+    "memorable": "minnesvärd",
+    "celebrated": "fira",
+    "the_ceremony_started_at": {
+      "t": "Ceremonin började klockan sex.",
+      "g": [
+        0
+      ]
+    },
+    "first_i_woke_up": "Först vaknade jag och gjorde kaffe.",
+    "let_me_tell_you": "Låt mig berätta vad som hände igår.",
+    "it_was_the_strangest": "Det var den konstigaste dagen i mitt liv.",
+    "then_i_walked_to": "Sedan gick jag till busshållplatsen.",
+    "the_king_was_surprised": {
+      "t": "Kungen blev förvånad och lite rädd.",
+      "g": [
+        2
+      ]
+    },
+    "in_the_end_everyone": {
+      "t": "Till slut var alla glada.",
+      "g": [
+        3
+      ]
+    },
+    "first": "först",
+    "next": "därnäst",
+    "next_i_realized_i": "Därnäst insåg jag att jag hade glömt min plånbok.",
+    "i_ran_back_home": {
+      "t": "Jag sprang tillbaka hem så fort jag kunde.",
+      "g": [
+        1
+      ]
+    },
+    "finally_i_caught_the": "Till sist hann jag med bussen precis.",
+    "once_upon_a_time": {
+      "t": "Det var en gång en kung.",
+      "g": [
+        5
+      ]
+    },
+    "he_lived_alone_in": "Han bodde ensam i ett enormt slott.",
+    "one_day_a_stranger": "En dag knackade en främling på dörren.",
+    "that_story_always_makes": "Den historien får alltid mina barn att le.",
+    "after_a_long_talk": "Efter ett långt samtal blev de goda vänner.",
+    "story": "berättelse",
+    "beginning": "början",
+    "ending": "slut",
+    "they_traveled_together_to": {
+      "t": "De reste tillsammans till många avlägsna länder.",
+      "g": [
+        5
+      ]
+    },
+    "i_think_it_will": {
+      "t": "Jag tror att det kommer att regna imorgon.",
+      "g": [
+        6
+      ]
+    },
+    "in_the_future_people": "I framtiden kommer människor att leva längre.",
+    "she_is_going_to": "Hon ska få en bebis i maj.",
+    "look_at_those_clouds": "Titta på de där molnen, det kommer att regna.",
+    "i'm_sure_you_will": {
+      "t": "Jag är säker på att du kommer att älska den här filmen.",
+      "g": [
+        11
+      ]
+    },
+    "our_team_is_going": {
+      "t": "Vårt lag kommer att vinna idag.",
+      "g": [
+        4
+      ]
+    },
+    "probably": "förmodligen",
+    "maybe": "kanske",
+    "certainly": "säkert",
+    "soon": "snart",
+    "she_will_probably_pass": "Hon klarar förmodligen provet lätt.",
+    "i_think_technology_will": {
+      "t": "Jag tror att tekniken kommer att förändra våra liv.",
+      "g": [
+        3
+      ]
+    },
+    "he_is_going_to": "Han ska snart bli pappa.",
+    "tomorrow": "imorgon",
+    "we_won't_arrive_before": {
+      "t": "Vi kommer inte att anlända före nio.",
+      "g": [
+        4
+      ]
+    },
+    "maybe_they_will_move": "Kanske flyttar de till en annan stad.",
+    "be_careful_the_baby": "Se upp, bebisen håller på att ramla!",
+    "i_don't_think_he": "Jag tror inte att han kommer.",
+    "prices_will_certainly_go": "Priserna kommer säkert att stiga nästa år.",
+    "future": "framtid",
+    "tonight": "ikväll",
+    "expect": "förvänta sig",
+    "do_you_think_it": {
+      "t": "Tror du att det kommer att snöa ikväll?",
+      "g": [
+        6
+      ]
+    },
+    "i'm_meeting_my_manager": "Jag träffar min chef klockan tio imorgon.",
+    "is_he_picking_you": "Hämtar han dig vid tolvtiden?",
+    "i'm_not_doing_anything": "Jag gör inget särskilt imorgon kväll.",
+    "we_are_flying_to": "Vi flyger till Dubai på fredag.",
+    "are_you_working_on": {
+      "t": "Arbetar du på lördag?",
+      "g": [
+        0
+      ]
+    },
+    "she's_starting_her_new": {
+      "t": "Hon börjar sitt nya jobb på måndag.",
+      "g": [
+        1
+      ]
+    },
+    "appointment": "avtalad tid",
+    "meeting": "möte",
+    "flight": "flyg",
+    "weekend": "helg",
+    "she's_seeing_the_dentist": "Hon går till tandläkaren i eftermiddag.",
+    "what_are_you_doing": {
+      "t": "Vad ska du göra i helgen?",
+      "g": [
+        5
+      ]
+    },
+    "they_are_getting_married": "De gifter sig i juni.",
+    "i'm_having_dinner_with": {
+      "t": "Jag ska äta middag med vänner ikväll.",
+      "g": [
+        2
+      ]
+    },
+    "he_isn't_coming_to": "Han kommer inte på festen.",
+    "we_are_moving_to": "Vi flyttar till ett större hus.",
+    "we're_visiting_the_museum": "Vi besöker museet med vår lärare.",
+    "my_parents_are_arriving": "Mina föräldrar kommer på måndag morgon.",
+    "tickets": "biljetter",
+    "dentist": "tandläkare",
+    "party": "fest",
+    "plans": "planer",
+    "i've_booked_the_tickets": {
+      "t": "Jag har bokat biljetterna till nästa söndag.",
+      "g": [
+        3
+      ]
+    },
+    "i_promise_i_will": {
+      "t": "Jag lovar att jag ringer dig ikväll.",
+      "g": [
+        1
+      ]
+    },
+    "you_can_trust_me": "Du kan lita på mig, jag glömmer det inte.",
+    "i'll_give_you_my": "Jag ger dig mitt svar till fredag.",
+    "i'll_help_you_with": "Jag hjälper dig med dina läxor.",
+    "i'll_pay_for_dinner": {
+      "t": "Den här gången betalar jag middagen.",
+      "g": [
+        3
+      ]
+    },
+    "let_me_repair_your": {
+      "t": "Låt mig laga din cykel i helgen.",
+      "g": [
+        2
+      ]
+    },
+    "promise": "löfte",
+    "offer": "erbjudande",
+    "help": "hjälpa",
+    "carry": "bära",
+    "shall_i_open_the": "Ska jag öppna fönstret åt dig?",
+    "don't_worry_i'll_carry": {
+      "t": "Oroa dig inte, jag bär dina väskor.",
+      "g": [
+        4
+      ]
+    },
+    "i_will_never_tell": "Jag kommer aldrig att berätta din hemlighet.",
+    "we'll_pick_you_up": {
+      "t": "Vi hämtar dig på flygplatsen.",
+      "g": [
+        4
+      ]
+    },
+    "i_promise_i_won't": "Jag lovar att jag inte ska komma försent igen.",
+    "would_you_like_some": "Vill du ha lite te eller kaffe?",
+    "i'll_do_the_dishes": "Jag diskar om du lagar mat.",
+    "can_i_give_you": "Kan jag skjutsa dig hem?",
+    "repair": "laga",
+    "return": "lämna tillbaka",
+    "secret": "hemlighet",
+    "trust": "lita på",
+    "i'll_return_your_book": {
+      "t": "Jag lämnar tillbaka din bok på måndag.",
+      "g": [
+        2
+      ]
+    },
+    "my_main_goal_is": "Mitt främsta mål är att bli läkare.",
+    "to_succeed_you_must": "För att lyckas får du aldrig sluta lära dig.",
+    "i'd_like_to_start": "Jag skulle vilja starta eget företag.",
+    "i_want_to_build": "Jag vill bygga upp en framgångsrik karriär.",
+    "i_hope_to_earn": {
+      "t": "Jag hoppas få en bättre lön.",
+      "g": [
+        5
+      ]
+    },
+    "i_intend_to_learn": {
+      "t": "Jag tänker lära mig tre språk.",
+      "g": [
+        5
+      ]
+    },
+    "career": "karriär",
+    "goal": "mål",
+    "promotion": "befordran",
+    "salary": "lön",
+    "she_hopes_to_get": "Hon hoppas få en befordran snart.",
+    "i'm_planning_to_study": {
+      "t": "Jag planerar att studera ekonomi nästa år.",
+      "g": [
+        4
+      ]
+    },
+    "he_dreams_of_opening": "Han drömmer om att öppna ett eget företag.",
+    "i_need_to_improve": {
+      "t": "Jag behöver förbättra mina datorkunskaper.",
+      "g": [
+        4
+      ]
+    },
+    "she_would_like_to": "Hon skulle vilja arbeta utomlands någon gång.",
+    "my_dream_job_is": "Mitt drömjobb är att vara pilot.",
+    "she_is_working_hard": "Hon arbetar hårt för att nå sina mål.",
+    "we_aim_to_finish": "Vi siktar på att bli klara tidigt med projektet.",
+    "experience": "erfarenhet",
+    "skills": "färdigheter",
+    "company": "företag",
+    "dream": "dröm",
+    "he_is_looking_for": {
+      "t": "Han söker mer arbetslivserfarenhet.",
+      "g": [
+        3
+      ]
+    },
+    "in_ten_years_i": "Om tio år är jag trettio.",
+    "i_will_not_be": "Jag kommer inte att vara rädd för att misslyckas.",
+    "in_a_decade_everything": "Om ett årtionde ser allt annorlunda ut.",
+    "hopefully_i_will_own": "Förhoppningsvis äger jag ett litet bageri.",
+    "i_hope_i_will": {
+      "t": "Jag hoppas att jag fortfarande är frisk.",
+      "g": [
+        6
+      ]
+    },
+    "robots_will_probably_do": {
+      "t": "Robotar kommer förmodligen att göra det mesta av hushållsarbetet.",
+      "g": [
+        8
+      ]
+    },
+    "decade": "årtionde",
+    "hopefully": "förhoppningsvis",
+    "retire": "gå i pension",
+    "wealthy": "rik",
+    "by_then_i_will": "Då har jag tagit examen från universitetet.",
+    "my_children_will_be": {
+      "t": "Mina barn kommer att vara tonåringar då.",
+      "g": [
+        5
+      ]
+    },
+    "i_imagine_i_will": "Jag föreställer mig att jag bor utomlands.",
+    "she_will_probably_be": {
+      "t": "Hon kommer förmodligen att arbeta som ingenjör.",
+      "g": [
+        6
+      ]
+    },
+    "cities_will_be_cleaner": "Städer kommer att vara renare och mycket tystare.",
+    "we_will_travel_by": "Vi kommer att resa med flygande bilar någon gång.",
+    "will_you_still_live": "Kommer du fortfarande att bo i den här staden?",
+    "my_parents_will_have": "Mina föräldrar har gått i pension då.",
+    "healthy": "frisk",
+    "settled": "etablerad",
+    "imagine": "föreställa sig",
+    "someday": "någon gång",
+    "i_will_have_saved": {
+      "t": "Jag har då sparat tillräckligt med pengar för att resa.",
+      "g": [
+        3
+      ]
+    },
+    "in_my_opinion_learning": "Enligt min åsikt är det viktigt att lära sig språk.",
+    "i_strongly_believe_honesty": "Jag tror starkt att ärlighet varar längst.",
+    "if_you_ask_me": "Om du frågar mig är det en bra idé.",
+    "i_believe_children_should": "Jag tycker att barn ska läsa varje dag.",
+    "it_seems_to_me": {
+      "t": "Det verkar som att han har rätt.",
+      "g": [
+        1
+      ]
+    },
+    "i'm_not_sure_but": {
+      "t": "Jag är inte säker, men jag tror det.",
+      "g": [
+        3
+      ]
+    },
+    "opinion": "åsikt",
+    "believe": "tro",
+    "honestly": "ärligt talat",
+    "personally": "personligen",
+    "personally_i_prefer_studying": "Personligen föredrar jag att studera på morgonen.",
+    "as_far_as_i'm": {
+      "t": "För min del är det för dyrt.",
+      "g": [
+        6
+      ]
+    },
+    "i_think_the_film": "Jag tyckte att filmen var lite tråkig.",
+    "to_be_honest_i": {
+      "t": "Ärligt talat gillar jag inte stark mat.",
+      "g": [
+        5
+      ]
+    },
+    "from_my_point_of": "Ur min synvinkel är motion nödvändigt.",
+    "i_feel_that_people": "Jag känner att folk tillbringar för mycket tid online.",
+    "in_my_view_public": "Enligt mig borde kollektivtrafiken vara billigare.",
+    "i'm_convinced_that_this": "Jag är övertygad om att den här planen kommer att fungera.",
+    "important": "viktig",
+    "true": "sann",
+    "wrong": "fel",
+    "view": "synpunkt",
+    "what_is_your_opinion": {
+      "t": "Vad är din åsikt om sociala medier?",
+      "g": [
+        3
+      ]
+    },
+    "i_completely_agree_with": "Jag håller helt med dig om det.",
+    "i_couldn't_agree_more": "Jag kunde inte hålla med mer om din idé.",
+    "sorry_but_i_see": "Förlåt, men jag ser det annorlunda.",
+    "that's_exactly_what_i": "Det är precis vad jag tänkte.",
+    "neither_do_i_i": {
+      "t": "Inte jag heller. Jag känner likadant.",
+      "g": [
+        5
+      ]
+    },
+    "we'll_have_to_agree": {
+      "t": "Vi får helt enkelt vara oense.",
+      "g": [
+        5
+      ]
+    },
+    "agree": "hålla med",
+    "disagree": "inte hålla med",
+    "exactly": "exakt",
+    "absolutely": "absolut",
+    "i'm_afraid_i_don't": "Jag är rädd att jag inte håller med om det.",
+    "you_have_a_good": {
+      "t": "Där har du en bra poäng.",
+      "g": [
+        5
+      ]
+    },
+    "i_see_what_you": "Jag förstår vad du menar, men jag håller inte med.",
+    "i_partly_agree_but": {
+      "t": "Jag håller delvis med, men det är inte så enkelt.",
+      "g": [
+        2
+      ]
+    },
+    "absolutely_that's_a_brilliant": "Absolut! Det är en lysande idé.",
+    "i_don't_think_that's": "Jag tror inte att det stämmer helt.",
+    "that_may_be_true": "Det kan vara sant, men tänk på kostnaderna.",
+    "you're_right_i_hadn't": "Du har rätt, det hade jag inte tänkt på.",
+    "partly": "delvis",
+    "point": "poäng",
+    "argue": "argumentera",
+    "convince": "övertyga",
+    "i'd_say_the_opposite": {
+      "t": "Jag skulle faktiskt säga motsatsen.",
+      "g": [
+        4
+      ]
+    },
+    "one_advantage_is_that": "En fördel är att det sparar tid.",
+    "studying_abroad_is_expensive": "Att studera utomlands är dyrt, men det är värt det.",
+    "weighing_the_pros_and": "Att väga för- och nackdelar tar tid.",
+    "a_big_disadvantage_is": "En stor nackdel är den höga kostnaden.",
+    "living_in_a_city": {
+      "t": "Att bo i en stad har flera fördelar.",
+      "g": [
+        7
+      ]
+    },
+    "the_biggest_benefit_is": {
+      "t": "Den största fördelen är att träffa nya människor.",
+      "g": [
+        5
+      ]
+    },
+    "advantage": "fördel",
+    "disadvantage": "nackdel",
+    "benefit": "nytta",
+    "drawback": "baksida",
+    "working_from_home_has": "Att arbeta hemifrån har många fördelar.",
+    "on_the_other_hand": {
+      "t": "Å andra sidan kan det vara ensamt.",
+      "g": [
+        6
+      ]
+    },
+    "cars_are_convenient_but": "Bilar är bekväma men de förorenar luften.",
+    "the_main_drawback_is": {
+      "t": "Den största nackdelen är den långa väntetiden.",
+      "g": [
+        6
+      ]
+    },
+    "online_shopping_is_quick": "Näthandel är snabbt och enkelt.",
+    "however_you_cannot_touch": "Du kan dock inte ta på produkterna.",
+    "a_disadvantage_of_the": "En nackdel med planen är bullret.",
+    "there_is_always_a": "Det finns alltid en risk för misslyckande.",
+    "cost": "kostnad",
+    "convenient": "bekväm",
+    "risk": "risk",
+    "quick": "snabb",
+    "public_transport_is_cheaper": {
+      "t": "Kollektivtrafik är billigare än att äga en bil.",
+      "g": [
+        5
+      ]
+    },
+    "this_bag_is_as": "Den här väskan är lika tung som den där.",
+    "my_phone_is_slightly": "Min telefon är något billigare än din.",
+    "nobody_is_as_patient": "Ingen är så tålmodig som min mamma.",
+    "she_isn't_as_tall": "Hon är inte lika lång som sin bror.",
+    "it's_the_least_expensive": {
+      "t": "Det är det billigaste hotellet i stan.",
+      "g": [
+        3
+      ]
+    },
+    "the_harder_we_work": {
+      "t": "Ju hårdare vi arbetar, desto tidigare blir vi klara.",
+      "g": [
+        5
+      ]
+    },
+    "equal": "lika",
+    "same": "samma",
+    "different": "annorlunda",
+    "similar": "liknande",
+    "the_more_i_practice": "Ju mer jag övar, desto bättre blir jag.",
+    "the_earlier_you_leave": {
+      "t": "Ju tidigare du åker, desto snabbare kommer du fram.",
+      "g": [
+        5
+      ]
+    },
+    "the_more_you_read": "Ju mer du läser, desto mer lär du dig.",
+    "this_test_was_much": {
+      "t": "Det här provet var mycket svårare än det förra.",
+      "g": [
+        5
+      ]
+    },
+    "cairo_is_not_nearly": "Kairo är inte alls lika kallt som Moskva.",
+    "he_drives_more_carefully": "Han kör försiktigare än sin pappa.",
+    "life_here_is_twice": "Livet här är dubbelt så dyrt som förut.",
+    "this_is_by_far": "Det här är den i särklass bästa restaurangen här.",
+    "more": "mer",
+    "less": "mindre",
+    "most": "mest",
+    "least": "minst",
+    "her_english_is_getting": {
+      "t": "Hennes engelska förbättras hela tiden.",
+      "g": [
+        2
+      ]
+    },
+    "you_should_drink_more": "Du borde dricka mer vatten varje dag.",
+    "you'd_better_not_drive": "Du bör inte köra när du är trött.",
+    "should_i_take_the": "Ska jag ta tåget eller bussen?",
+    "you'd_better_take_an": "Du bör ta med ett paraply idag.",
+    "you_ought_to_apologize": {
+      "t": "Du borde be henne om ursäkt.",
+      "g": [
+        5
+      ]
+    },
+    "my_advice_is_to": {
+      "t": "Mitt råd är att börja tidigt.",
+      "g": [
+        1
+      ]
+    },
+    "advice": "råd",
+    "suggest": "föreslå",
+    "recommend": "rekommendera",
+    "should": "borde",
+    "i_suggest_we_leave": "Jag föreslår att vi åker före rusningen.",
+    "why_don't_you_talk": {
+      "t": "Varför pratar du inte med din lärare?",
+      "g": [
+        1
+      ]
+    },
+    "you_shouldn't_stay_up": "Du borde inte vara uppe så sent.",
+    "you_had_better_see": {
+      "t": "Du bör träffa en läkare snart.",
+      "g": [
+        4
+      ]
+    },
+    "how_about_trying_a": "Vad sägs om att prova en annan restaurang?",
+    "i_recommend_reading_this": "Jag rekommenderar att du läser den här boken först.",
+    "maybe_you_could_ask": "Du kanske kan be dina grannar om hjälp.",
+    "let's_take_a_short": "Låt oss ta en kort paus nu.",
+    "rest": "vila",
+    "careful": "försiktig",
+    "wise": "vis",
+    "sensible": "förnuftig",
+    "you_shouldn't_spend_all": {
+      "t": "Du borde inte spendera alla dina besparingar.",
+      "g": [
+        6
+      ]
+    },
+    "i_see_your_point": "Jag förstår din poäng, men jag håller inte med.",
+    "please_don't_take_this": "Ta inte det här på fel sätt, snälla.",
+    "we_may_simply_see": "Vi kanske bara ser saker olika.",
+    "with_respect_i_think": "Med all respekt tror jag att du har fel.",
+    "i_respect_your_opinion": {
+      "t": "Jag respekterar din åsikt, men jag håller inte med.",
+      "g": [
+        1
+      ]
+    },
+    "that's_a_fair_point": {
+      "t": "Det är en rimlig poäng, men fundera på det här.",
+      "g": [
+        6
+      ]
+    },
+    "respect": "respekt",
+    "perhaps": "möjligen",
+    "understand": "förstå",
+    "however": "dock",
+    "i_understand_but_i": "Jag förstår, men jag har en annan syn.",
+    "perhaps_we_could_look": {
+      "t": "Vi skulle möjligen kunna se på det annorlunda.",
+      "g": [
+        7
+      ]
+    },
+    "i'm_not_sure_i": "Jag är inte säker på att jag håller med.",
+    "that's_interesting_but_i": {
+      "t": "Det är intressant, men jag ser det annorlunda.",
+      "g": [
+        2
+      ]
+    },
+    "although_you're_right_there's": "Fastän du har rätt finns det en annan sida.",
+    "forgive_me_but_i": "Förlåt, men jag ser det inte så.",
+    "i_hear_you_but": "Jag hör dig, men jag är inte övertygad.",
+    "could_i_offer_a": "Får jag erbjuda ett annat perspektiv här?",
+    "although": "fastän",
+    "politely": "artigt",
+    "mistaken": "felaktig",
+    "concern": "oro",
+    "i'm_afraid_the_facts": {
+      "t": "Jag är rädd att fakta säger något annat.",
+      "g": [
+        4
+      ]
+    },
+    "if_it_rains_we": {
+      "t": "Om det regnar stannar vi hemma.",
+      "g": [
+        2
+      ]
+    },
+    "if_you_don't_hurry": "Om du inte skyndar dig missar du bussen.",
+    "i'll_lend_you_money": "Jag lånar ut pengar till dig om du lovar.",
+    "if_you_study_hard": "Om du pluggar hårt klarar du dig.",
+    "what_will_you_do": {
+      "t": "Vad gör du om du misslyckas?",
+      "g": [
+        5
+      ]
+    },
+    "if_the_shop_is": {
+      "t": "Om butiken är stängd beställer vi online.",
+      "g": [
+        3
+      ]
+    },
+    "if": "om",
+    "unless": "såvida inte",
+    "otherwise": "annars",
+    "happen": "hända",
+    "i'll_call_you_if": "Jag ringer dig om jag blir sen.",
+    "if_he_comes_i": {
+      "t": "Om han kommer säger jag det till honom.",
+      "g": [
+        2
+      ]
+    },
+    "we'll_miss_the_train": "Vi missar tåget såvida vi inte skyndar oss.",
+    "if_she_calls_i'll": {
+      "t": "Om hon ringer svarar jag direkt.",
+      "g": [
+        2
+      ]
+    },
+    "unless_you_leave_now": "Såvida du inte går nu blir du sen.",
+    "if_we_win_we": "Om vi vinner firar vi ikväll.",
+    "she'll_be_angry_if": "Hon blir arg om du slår sönder det.",
+    "if_i_find_your": "Om jag hittar dina nycklar säger jag till.",
+    "miss": "missa",
+    "wait": "invänta",
+    "call": "ringa",
+    "hurry": "skynda sig",
+    "take_a_jacket_otherwise": {
+      "t": "Ta en jacka, annars blir du kall.",
+      "g": [
+        3
+      ]
+    },
+    "if_i_were_you": "Om jag vore du skulle jag be om ursäkt.",
+    "if_i_were_famous": "Om jag vore berömd skulle jag känna mig nervös.",
+    "they_would_move_if": "De skulle flytta om hyran vore lägre.",
+    "if_i_had_more": "Om jag hade mer pengar skulle jag resa.",
+    "if_i_were_rich": {
+      "t": "Om jag vore rik skulle jag hjälpa alla.",
+      "g": [
+        3
+      ]
+    },
+    "she'd_learn_faster_if": {
+      "t": "Hon skulle lära sig fortare om hon övade mer.",
+      "g": [
+        7
+      ]
+    },
+    "pretend": "låtsas",
+    "could": "kunde",
+    "instead": "istället",
+    "suppose": "anta",
+    "if_she_were_taller": "Om hon vore längre skulle hon spela basket.",
+    "what_would_you_do": {
+      "t": "Vad skulle du göra om du vann?",
+      "g": [
+        6
+      ]
+    },
+    "if_i_lived_near": "Om jag bodde nära havet skulle jag simma varje dag.",
+    "if_he_were_braver": {
+      "t": "Om han vore modigare skulle han säga ifrån.",
+      "g": [
+        3
+      ]
+    },
+    "i_wouldn't_buy_that": "Jag skulle inte köpa den bilen om jag var du.",
+    "if_we_had_a": "Om vi hade en trädgård skulle vi odla tomater.",
+    "if_it_were_up": "Om det berodde på mig skulle jag stanna.",
+    "would_you_go_if": "Skulle du gå om de bjöd in dig?",
+    "unlikely": "osannolik",
+    "rich": "rik",
+    "famous": "berömd",
+    "brave": "modig",
+    "if_i_knew_the": {
+      "t": "Om jag visste svaret skulle jag säga det till dig.",
+      "g": [
+        2
+      ]
+    },
+    "what_if_it_rains": "Tänk om det regnar på vårt bröllop?",
+    "what_if_there_is": "Tänk om det blir en nödsituation ikväll?",
+    "what_if_we_get": "Tänk om vi får en chans till?",
+    "what_if_we_miss": "Tänk om vi missar det sista tåget?",
+    "what_if_the_power": {
+      "t": "Tänk om strömmen går ikväll?",
+      "g": [
+        2
+      ]
+    },
+    "what_if_she_says": {
+      "t": "Tänk om hon säger ja till mitt erbjudande?",
+      "g": [
+        7
+      ]
+    },
+    "scenario": "scenario",
+    "consequence": "konsekvens",
+    "prepared": "förberedd",
+    "what_if_nobody_comes": "Tänk om ingen kommer på festen?",
+    "what_would_happen_if": {
+      "t": "Vad skulle hända om jag sa nej?",
+      "g": [
+        2
+      ]
+    },
+    "suppose_you_lost_your": "Anta att du förlorade ditt jobb imorgon.",
+    "what_if_the_plan": {
+      "t": "Tänk om planen inte fungerar?",
+      "g": [
+        2
+      ]
+    },
+    "what_if_he_finds": "Tänk om han får reda på sanningen?",
+    "what_if_we_had": "Tänk om vi hade en reservplan?",
+    "what_if_we_are": "Tänk om vi inte är förberedda?",
+    "what_if_i_made": "Tänk om jag gjorde ett stort misstag?",
+    "worst": "värst",
+    "backup": "reservplan",
+    "emergency": "nödsituation",
+    "chance": "chans",
+    "imagine_what_would_happen": {
+      "t": "Tänk dig vad som skulle hända om alla hjälpte till.",
+      "g": [
+        8
+      ]
+    }
+  }
+}
