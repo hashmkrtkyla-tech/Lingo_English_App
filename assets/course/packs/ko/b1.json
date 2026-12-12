@@ -1,0 +1,1250 @@
+{
+  "titles": {
+    "b1_01": "내 경험",
+    "b1_02": "…한 적 있어요?",
+    "b1_03": "동안과 부터",
+    "b1_04": "방금, 이미, 아직",
+    "b1_05": "내 인생 이야기",
+    "b1_06": "내 성취",
+    "b1_07": "하고 있었어요",
+    "b1_08": "그 일이 일어났을 때",
+    "b1_09": "어린 시절의 추억",
+    "b1_10": "중요한 사건",
+    "b1_11": "이야기하기",
+    "b1_12": "예측",
+    "b1_13": "확정된 일정",
+    "b1_14": "약속과 제안",
+    "b1_15": "내 커리어 목표",
+    "b1_16": "십 년 후",
+    "b1_17": "제 생각에는",
+    "b1_18": "동의와 반대",
+    "b1_19": "장점과 단점",
+    "b1_20": "고급 비교",
+    "b1_21": "조언과 제안",
+    "b1_22": "정중한 반대",
+    "b1_23": "이런 일이 생기면",
+    "b1_24": "제가 당신이라면",
+    "b1_25": "만약에...?"
+  },
+  "c": {
+    "i_have_visited_three": "저는 서로 다른 세 나라를 방문했어요.",
+    "they_have_built_a": "그들은 바다 근처에 새 집을 지었어요.",
+    "i_have_read_this": "저는 이 책을 세 번 읽었어요.",
+    "she_has_learned_to": "그녀는 이탈리아 요리를 배웠어요.",
+    "my_sister_has_broken": {
+      "t": "제 여동생이 휴대폰을 또 망가뜨렸어요.",
+      "g": [
+        4
+      ]
+    },
+    "our_team_has_won": {
+      "t": "우리 팀은 중요한 상을 여러 번 받았어요.",
+      "g": [
+        3
+      ]
+    },
+    "visited": "방문하다",
+    "tried": "해 보다",
+    "learned": "배우다",
+    "met": "만나다",
+    "we_have_met_many": "우리는 흥미로운 사람들을 많이 만났어요.",
+    "he_has_tried_sushi": {
+      "t": "그는 초밥을 여러 번 먹어 봤어요.",
+      "g": [
+        1
+      ]
+    },
+    "they_have_seen_that": "그들은 그 영화를 두 번 봤어요.",
+    "i_have_written_a": {
+      "t": "저는 짧은 이야기를 몇 편 썼어요.",
+      "g": [
+        5
+      ]
+    },
+    "my_brother_has_worked": "제 남동생은 회사 세 곳에서 일했어요.",
+    "we_have_eaten_at": "우리는 전에 그 식당에서 먹은 적이 있어요.",
+    "she_has_taken_many": "그녀는 예쁜 사진을 많이 찍었어요.",
+    "i_have_lost_my": "저는 오늘 아침에 열쇠를 잃어버렸어요.",
+    "seen": "보다",
+    "eaten": "먹다",
+    "written": "쓰다",
+    "lost": "잃어버리다",
+    "you_have_grown_so": {
+      "t": "사라, 정말 많이 컸어요!",
+      "g": [
+        3
+      ]
+    },
+    "have_you_ever_been": "일본에 가 본 적 있어요?",
+    "my_parents_have_never": "우리 부모님은 가족 저녁 식사를 한 번도 빠진 적이 없어요.",
+    "she_has_been_to": "그녀는 스페인에 두 번 가 봤어요.",
+    "yes_i_have_been": "네, 한 번 가 봤어요.",
+    "we_have_never_met": {
+      "t": "우리는 전에 당신의 부모님을 만난 적이 없어요.",
+      "g": [
+        3
+      ]
+    },
+    "i_have_never_been": {
+      "t": "저는 이렇게 피곤한 적이 없었어요.",
+      "g": [
+        2
+      ]
+    },
+    "ever": "한 번이라도",
+    "never": "한 번도",
+    "before": "전에",
+    "once": "한 번",
+    "no_i_have_never": "아니요, 저는 해외에 간 적이 없어요.",
+    "have_you_ever_eaten": {
+      "t": "인도 음식을 먹어 본 적 있어요?",
+      "g": [
+        0
+      ]
+    },
+    "she_has_never_flown": "그녀는 비행기를 타 본 적이 없어요.",
+    "have_they_ever_climbed": {
+      "t": "그들은 높은 산에 올라간 적이 있어요?",
+      "g": [
+        2
+      ]
+    },
+    "i_have_never_seen": "저는 평생 눈을 본 적이 없어요.",
+    "has_he_ever_driven": "그는 큰 트럭을 운전해 본 적이 있어요?",
+    "have_you_ever_spoken": "유명한 사람과 이야기해 본 적 있어요?",
+    "have_you_ever_lost": "여권을 잃어버린 적 있어요?",
+    "twice": "두 번",
+    "flown": "날다",
+    "climbed": "오르다",
+    "driven": "운전하다",
+    "yes_i_have_and": {
+      "t": "네, 있어요. 그리고 정말 끔찍했어요.",
+      "g": [
+        4
+      ]
+    },
+    "i_have_lived_here": "저는 여기에서 오 년째 살고 있어요.",
+    "how_long_have_you": "카이로에 얼마나 오래 살았어요?",
+    "i_have_been_awake": "저는 다섯 시부터 깨어 있어요.",
+    "she_has_worked_here": "그녀는 일월부터 여기에서 일하고 있어요.",
+    "we_have_waited_for": {
+      "t": "우리는 한 시간 동안 버스를 기다렸어요.",
+      "g": [
+        5
+      ]
+    },
+    "our_teacher_has_been": {
+      "t": "우리 선생님은 월요일부터 아프세요.",
+      "g": [
+        3
+      ]
+    },
+    "for": "동안",
+    "since": "부터",
+    "hours": "시간",
+    "weeks": "주",
+    "we_have_known_each": "우리는 오래전부터 서로 알고 지냈어요.",
+    "he_has_studied_english": {
+      "t": "그는 작년부터 영어를 공부하고 있어요.",
+      "g": [
+        3
+      ]
+    },
+    "they_have_been_married": "그들은 결혼한 지 이십 년이 됐어요.",
+    "i_have_had_this": {
+      "t": "저는 이 휴대폰을 2022년부터 쓰고 있어요.",
+      "g": [
+        2
+      ]
+    },
+    "it_has_rained_for": "비가 벌써 사흘째 오고 있어요.",
+    "my_father_has_been": "우리 아버지는 1995년부터 의사세요.",
+    "they_have_played_football": "그들은 어린 시절부터 같이 축구를 해요.",
+    "she_has_lived_alone": "그녀는 언니가 떠난 후로 혼자 살아요.",
+    "years": "년",
+    "months": "개월",
+    "monday": "월요일",
+    "childhood": "어린 시절",
+    "i_have_not_seen": {
+      "t": "저는 몇 달째 그를 보지 못했어요.",
+      "g": [
+        4
+      ]
+    },
+    "i_have_just_finished": "저는 방금 숙제를 끝냈어요.",
+    "have_you_packed_your": "벌써 짐을 쌌어요?",
+    "he_has_just_gone": "그는 방금 점심을 먹으러 나갔어요.",
+    "she_has_already_left": {
+      "t": "그녀는 이미 사무실을 떠났어요.",
+      "g": [
+        2
+      ]
+    },
+    "has_the_film_started": {
+      "t": "영화가 벌써 시작했어요?",
+      "g": [
+        0
+      ]
+    },
+    "she_hasn't_answered_my": {
+      "t": "그녀는 아직 제 메시지에 답하지 않았어요.",
+      "g": [
+        4
+      ]
+    },
+    "just": "방금",
+    "already": "이미",
+    "yet": "아직",
+    "still": "여전히",
+    "have_you_called_your": "아직 어머니께 전화 안 했어요?",
+    "we_have_not_eaten": {
+      "t": "우리는 아직 저녁을 먹지 않았어요.",
+      "g": [
+        2
+      ]
+    },
+    "the_train_has_just": "기차가 방금 2번 승강장에 도착했어요.",
+    "he_has_already_booked": {
+      "t": "그는 이미 호텔 방을 예약했어요.",
+      "g": [
+        4
+      ]
+    },
+    "i_haven't_read_the": "저는 오늘 아직 뉴스를 읽지 않았어요.",
+    "they_have_just_started": "그들은 방금 새 사업을 시작했어요.",
+    "we_have_already_seen": "우리는 이미 모든 방을 봤어요.",
+    "my_friends_have_already": "제 친구들이 이미 계산을 했어요.",
+    "finished": "끝내다",
+    "arrived": "도착하다",
+    "left": "떠나다",
+    "started": "시작하다",
+    "i_have_just_heard": {
+      "t": "방금 멋진 소식을 들었어요.",
+      "g": [
+        1
+      ]
+    },
+    "i_was_born_in": "저는 작은 마을에서 태어났어요.",
+    "when_did_you_start": "영어를 언제 배우기 시작했어요?",
+    "i_have_learned_a": "저는 저 자신에 대해 많이 배웠어요.",
+    "we_moved_to_the": "우리는 2010년에 도시로 이사했어요.",
+    "i_have_traveled_to": {
+      "t": "그 후로 저는 많은 나라를 여행했어요.",
+      "g": [
+        4
+      ]
+    },
+    "they_bought_this_house": {
+      "t": "그들은 2015년에 이 집을 샀어요.",
+      "g": [
+        4
+      ]
+    },
+    "born": "태어나다",
+    "moved": "이사하다",
+    "graduated": "졸업하다",
+    "married": "결혼하다",
+    "i_have_lived_here_x": "저는 그해부터 여기에서 살고 있어요.",
+    "she_graduated_from_university": {
+      "t": "그녀는 삼 년 전에 대학교를 졸업했어요.",
+      "g": [
+        5
+      ]
+    },
+    "she_has_worked_as": "그 후로 그녀는 간호사로 일하고 있어요.",
+    "i_met_my_husband": {
+      "t": "저는 스무 살 때 남편을 만났어요.",
+      "g": [
+        4
+      ]
+    },
+    "we_have_been_married": "우리는 결혼한 지 팔 년이 됐어요.",
+    "last_summer_i_traveled": "지난여름에 저는 혼자 튀르키예에 여행 갔어요.",
+    "they_have_repaired_the": "그들은 지붕을 벌써 두 번이나 고쳤어요.",
+    "he_lost_his_job": "그는 이 년 전에 직장을 잃었어요.",
+    "yesterday": "어제",
+    "recently": "최근에",
+    "ago": "전",
+    "he_has_found_a": {
+      "t": "그는 최근에 더 좋은 직장을 찾았어요.",
+      "g": [
+        5
+      ]
+    },
+    "i_have_passed_my": "저는 운전면허 시험에 합격했어요.",
+    "my_students_have_improved": "제 학생들은 영어 실력이 많이 늘었어요.",
+    "they_have_won_first": "그들은 대회에서 일등상을 받았어요.",
+    "she_has_finished_her": "그녀는 대학교 과정을 마쳤어요.",
+    "i_have_learned_to": {
+      "t": "저는 기타 치는 법을 배웠어요.",
+      "g": [
+        1
+      ]
+    },
+    "she_has_published_her": {
+      "t": "그녀는 첫 소설을 출간했어요.",
+      "g": [
+        2
+      ]
+    },
+    "passed": "합격하다",
+    "won": "이기다",
+    "achieved": "이루다",
+    "completed": "완료하다",
+    "we_have_completed_the": "우리는 프로젝트를 제때 마쳤어요.",
+    "he_has_achieved_all": {
+      "t": "그는 모든 목표를 이뤘어요.",
+      "g": [
+        3
+      ]
+    },
+    "i_am_proud_of": "저는 제가 한 일이 자랑스러워요.",
+    "my_team_has_finally": {
+      "t": "우리 팀이 드디어 정상에 올랐어요.",
+      "g": [
+        2
+      ]
+    },
+    "she_has_run_three": "그녀는 지금까지 마라톤을 세 번 뛰었어요.",
+    "they_have_raised_money": "그들은 병원을 위해 돈을 모았어요.",
+    "i_have_never_given": "저는 꿈을 포기한 적이 한 번도 없어요.",
+    "he_has_become_the": "그는 여기에서 가장 좋은 선수가 됐어요.",
+    "proud": "자랑스러운",
+    "prize": "상",
+    "degree": "학위",
+    "finally": "드디어",
+    "we_have_saved_enough": {
+      "t": "우리는 여행 갈 돈을 충분히 모았어요.",
+      "g": [
+        4
+      ]
+    },
+    "i_was_sleeping_at": "저는 어젯밤 자정에 자고 있었어요.",
+    "who_was_he_talking": "그는 전화로 누구와 이야기하고 있었어요?",
+    "i_was_thinking_about": "저는 오늘 아침에 당신 생각을 하고 있었어요.",
+    "what_were_you_doing": "어제 여덟 시에 뭘 하고 있었어요?",
+    "were_you_studying_all": {
+      "t": "밤새 시험 공부를 하고 있었어요?",
+      "g": [
+        1
+      ]
+    },
+    "she_was_wearing_a": {
+      "t": "그녀는 예쁜 빨간 원피스를 입고 있었어요.",
+      "g": [
+        3
+      ]
+    },
+    "sleeping": "자다",
+    "cooking": "요리하다",
+    "waiting": "기다리다",
+    "watching": "시청하다",
+    "she_was_cooking_dinner": {
+      "t": "그녀는 손님들을 위해 저녁을 요리하고 있었어요.",
+      "g": [
+        4
+      ]
+    },
+    "they_were_watching_a": {
+      "t": "그들은 집에서 영화를 보고 있었어요.",
+      "g": [
+        3
+      ]
+    },
+    "it_was_raining_all": "어제 오후 내내 비가 왔어요.",
+    "we_were_waiting_for": {
+      "t": "우리는 같이 버스를 기다리고 있었어요.",
+      "g": [
+        3
+      ]
+    },
+    "he_was_driving_too": "그는 고속도로에서 너무 빨리 운전하고 있었어요.",
+    "i_wasn't_listening_to": "저는 선생님 말씀을 집중해서 듣지 않았어요.",
+    "we_were_playing_cards": "우리는 자정까지 카드놀이를 했어요.",
+    "the_children_were_laughing": "아이들이 정원에서 웃고 있었어요.",
+    "driving": "차를 몰다",
+    "studying": "공부하다",
+    "laughing": "웃다",
+    "thinking": "생각하다",
+    "my_parents_were_traveling": {
+      "t": "우리 부모님은 지난달에 이탈리아를 여행하고 계셨어요.",
+      "g": [
+        4
+      ]
+    },
+    "i_was_sleeping_when": "당신이 전화했을 때 저는 자고 있었어요.",
+    "the_baby_woke_up": "제가 요리하는 동안 아기가 깼어요.",
+    "what_were_you_doing_when": "제가 전화했을 때 뭘 하고 있었어요?",
+    "she_was_cooking_while": "그가 책을 읽는 동안 그녀는 요리했어요.",
+    "they_were_laughing_when": {
+      "t": "선생님이 들어오셨을 때 그들은 웃고 있었어요.",
+      "g": [
+        0
+      ]
+    },
+    "when_he_heard_the": {
+      "t": "그는 소식을 듣고 울었어요.",
+      "g": [
+        1
+      ]
+    },
+    "when": "때",
+    "while": "중에",
+    "suddenly": "갑자기",
+    "then": "그다음에",
+    "when_i_arrived_they": "제가 도착했을 때 그들은 이미 먹고 있었어요.",
+    "the_phone_rang_while": {
+      "t": "저녁을 먹는 동안 전화가 울렸어요.",
+      "g": [
+        4
+      ]
+    },
+    "suddenly_the_lights_went": "갑자기 불이 나갔어요.",
+    "after": "후에",
+    "he_fell_while_he": {
+      "t": "그는 나무에 오르다가 떨어졌어요.",
+      "g": [
+        2
+      ]
+    },
+    "when_the_rain_stopped": "비가 그쳤을 때 우리는 밖으로 나갔어요.",
+    "i_met_my_best": "저는 유학하는 동안 가장 친한 친구를 만났어요.",
+    "we_were_walking_home": "우리가 집에 걸어가고 있을 때 비가 오기 시작했어요.",
+    "she_was_crossing_the": "그 일이 일어났을 때 그녀는 길을 건너고 있었어요.",
+    "later": "나중에",
+    "during": "도중에",
+    "until": "까지",
+    "while_i_was_waiting": {
+      "t": "기다리는 동안 저는 잡지를 읽었어요.",
+      "g": [
+        3
+      ]
+    },
+    "i_used_to_play": "저는 예전에 매일 밖에서 놀곤 했어요.",
+    "he_used_to_wear": "그는 어렸을 때 안경을 썼어요.",
+    "i_miss_the_way": "저는 우리가 예전에 살던 방식이 그리워요.",
+    "we_used_to_visit": "우리는 조부모님을 자주 찾아뵙곤 했어요.",
+    "i_used_to_hate": {
+      "t": "저는 일찍 일어나는 것을 싫어했어요.",
+      "g": [
+        4
+      ]
+    },
+    "we_used_to_swim": {
+      "t": "우리는 강에서 수영하곤 했어요.",
+      "g": [
+        1
+      ]
+    },
+    "used": "예전에",
+    "memories": "추억",
+    "grandparents": "조부모님",
+    "toys": "장난감",
+    "she_used_to_be": "그녀는 예전에 개를 무서워했어요.",
+    "he_didn't_use_to": {
+      "t": "그는 예전에 채소를 좋아하지 않았어요.",
+      "g": [
+        2
+      ]
+    },
+    "did_you_use_to": "예전에 걸어서 학교에 다녔어요?",
+    "we_used_to_live": {
+      "t": "우리는 예전에 작은 마을에서 살았어요.",
+      "g": [
+        3
+      ]
+    },
+    "my_father_used_to": "아버지는 우리에게 이야기를 들려주곤 하셨어요.",
+    "they_used_to_collect": "그들은 옛날 동전을 모으곤 했어요.",
+    "our_neighbors_used_to": "이웃들이 우리에게 사탕을 주곤 했어요.",
+    "there_used_to_be": "예전에 여기에 공원이 있었어요.",
+    "neighborhood": "동네",
+    "school": "학교",
+    "summer": "여름",
+    "she_used_to_cry": {
+      "t": "그녀는 첫날에 울곤 했어요.",
+      "g": [
+        2
+      ]
+    },
+    "my_sister_got_married": "제 여동생은 작년에 결혼했어요.",
+    "my_first_day_at": "직장에서의 첫날은 설렜어요.",
+    "we_took_many_photos": "우리는 파티에서 사진을 많이 찍었어요.",
+    "the_wedding_was_held": "결혼식은 바다 근처에서 열렸어요.",
+    "they_celebrated_their_anniversary": {
+      "t": "그들은 식당에서 기념일을 축하했어요.",
+      "g": [
+        2
+      ]
+    },
+    "he_became_a_father": {
+      "t": "그는 이 년 전에 아버지가 됐어요.",
+      "g": [
+        4
+      ]
+    },
+    "wedding": "결혼식",
+    "birthday": "생일",
+    "graduation": "졸업식",
+    "festival": "축제",
+    "we_celebrated_my_graduation": "우리는 가족과 함께 제 졸업을 축하했어요.",
+    "it_was_the_most": {
+      "t": "그날은 가장 기억에 남는 날이었어요.",
+      "g": [
+        2
+      ]
+    },
+    "my_grandfather_died_when": "제가 열 살 때 할아버지가 돌아가셨어요.",
+    "we_moved_to_a": {
+      "t": "우리는 2018년에 새 나라로 이사했어요.",
+      "g": [
+        3
+      ]
+    },
+    "she_won_an_important": "그녀는 지난봄에 중요한 상을 받았어요.",
+    "the_festival_takes_place": "축제는 매년 가을에 열려요.",
+    "hundreds_of_people_attended": "수백 명이 콘서트에 참석했어요.",
+    "i_will_never_forget": "저는 그날을 절대 잊지 않을 거예요.",
+    "anniversary": "기념일",
+    "ceremony": "기념식",
+    "memorable": "기억에 남는",
+    "celebrated": "축하하다",
+    "the_ceremony_started_at": {
+      "t": "기념식은 여섯 시에 시작했어요.",
+      "g": [
+        0
+      ]
+    },
+    "first_i_woke_up": "먼저 일어나서 커피를 만들었어요.",
+    "let_me_tell_you": "어제 있었던 일을 말씀드릴게요.",
+    "it_was_the_strangest": "제 인생에서 가장 이상한 날이었어요.",
+    "then_i_walked_to": "그다음에 버스 정류장까지 걸어갔어요.",
+    "the_king_was_surprised": {
+      "t": "왕은 놀랐고 조금 두려워했어요.",
+      "g": [
+        1
+      ]
+    },
+    "in_the_end_everyone": {
+      "t": "결국 모두 행복했어요.",
+      "g": [
+        1
+      ]
+    },
+    "first": "먼저",
+    "next": "그다음",
+    "next_i_realized_i": "그다음에 지갑을 두고 온 것을 깨달았어요.",
+    "i_ran_back_home": {
+      "t": "저는 가능한 한 빨리 집으로 달려 돌아갔어요.",
+      "g": [
+        5
+      ]
+    },
+    "finally_i_caught_the": "마침내 아슬아슬하게 버스를 탔어요.",
+    "once_upon_a_time": {
+      "t": "옛날 옛적에 한 왕이 있었어요.",
+      "g": [
+        3
+      ]
+    },
+    "he_lived_alone_in": "그는 거대한 성에서 혼자 살았어요.",
+    "one_day_a_stranger": "어느 날 낯선 사람이 문을 두드렸어요.",
+    "that_story_always_makes": "그 이야기는 늘 우리 아이들을 웃게 해요.",
+    "after_a_long_talk": "오랜 대화 끝에 그들은 좋은 친구가 됐어요.",
+    "story": "이야기",
+    "beginning": "시작",
+    "ending": "결말",
+    "they_traveled_together_to": {
+      "t": "그들은 함께 먼 나라들을 여행했어요.",
+      "g": [
+        3
+      ]
+    },
+    "i_think_it_will": {
+      "t": "내일 비가 올 것 같아요.",
+      "g": [
+        1
+      ]
+    },
+    "in_the_future_people": "미래에는 사람들이 더 오래 살 거예요.",
+    "she_is_going_to": "그녀는 오월에 아기를 낳을 거예요.",
+    "look_at_those_clouds": "저 구름 좀 보세요, 곧 비가 올 거예요.",
+    "i'm_sure_you_will": {
+      "t": "이 영화를 분명히 좋아할 거예요.",
+      "g": [
+        1
+      ]
+    },
+    "our_team_is_going": {
+      "t": "우리 팀이 오늘 이길 거예요.",
+      "g": [
+        3
+      ]
+    },
+    "probably": "아마도",
+    "maybe": "어쩌면",
+    "certainly": "분명히",
+    "soon": "곧",
+    "she_will_probably_pass": "그녀는 아마 시험에 쉽게 합격할 거예요.",
+    "i_think_technology_will": {
+      "t": "기술이 우리 삶을 바꿀 거라고 생각해요.",
+      "g": [
+        0
+      ]
+    },
+    "he_is_going_to": "그는 곧 아버지가 될 거예요.",
+    "tomorrow": "내일",
+    "we_won't_arrive_before": {
+      "t": "우리는 아홉 시 전에는 도착하지 못할 거예요.",
+      "g": [
+        4
+      ]
+    },
+    "maybe_they_will_move": "어쩌면 그들은 다른 도시로 이사할 거예요.",
+    "be_careful_the_baby": "조심하세요, 아기가 넘어지려고 해요!",
+    "i_don't_think_he": "그가 올 것 같지 않아요.",
+    "prices_will_certainly_go": "내년에는 분명히 물가가 오를 거예요.",
+    "future": "미래",
+    "tonight": "오늘 밤",
+    "expect": "기대하다",
+    "do_you_think_it": {
+      "t": "오늘 밤에 눈이 올 것 같아요?",
+      "g": [
+        2
+      ]
+    },
+    "i'm_meeting_my_manager": "내일 열 시에 매니저를 만나요.",
+    "is_he_picking_you": "그가 정오에 당신을 데리러 와요?",
+    "i'm_not_doing_anything": "내일 저녁에는 특별한 계획이 없어요.",
+    "we_are_flying_to": "우리는 금요일에 두바이로 가요.",
+    "are_you_working_on": {
+      "t": "토요일에 일해요?",
+      "g": [
+        1
+      ]
+    },
+    "she's_starting_her_new": {
+      "t": "그녀는 월요일에 새 일을 시작해요.",
+      "g": [
+        4
+      ]
+    },
+    "appointment": "예약",
+    "meeting": "회의",
+    "flight": "항공편",
+    "weekend": "주말",
+    "she's_seeing_the_dentist": "그녀는 오늘 오후에 치과에 가요.",
+    "what_are_you_doing": {
+      "t": "이번 주말에 뭐 해요?",
+      "g": [
+        1
+      ]
+    },
+    "they_are_getting_married": "그들은 유월에 결혼해요.",
+    "i'm_having_dinner_with": {
+      "t": "오늘 밤에 친구들과 저녁을 먹어요.",
+      "g": [
+        3
+      ]
+    },
+    "he_isn't_coming_to": "그는 파티에 안 와요.",
+    "we_are_moving_to": "우리는 더 큰 집으로 이사해요.",
+    "we're_visiting_the_museum": "우리는 선생님과 함께 박물관을 방문해요.",
+    "my_parents_are_arriving": "부모님은 월요일 아침에 도착하세요.",
+    "tickets": "표",
+    "dentist": "치과 의사",
+    "party": "파티",
+    "plans": "계획",
+    "i've_booked_the_tickets": {
+      "t": "다음 주 일요일 표를 예매했어요.",
+      "g": [
+        3
+      ]
+    },
+    "i_promise_i_will": {
+      "t": "오늘 밤에 전화하겠다고 약속해요.",
+      "g": [
+        3
+      ]
+    },
+    "you_can_trust_me": "저를 믿으세요, 잊지 않을게요.",
+    "i'll_give_you_my": "금요일까지 답을 드릴게요.",
+    "i'll_help_you_with": "숙제를 도와줄게요.",
+    "i'll_pay_for_dinner": {
+      "t": "이번에는 제가 저녁을 낼게요.",
+      "g": [
+        3
+      ]
+    },
+    "let_me_repair_your": {
+      "t": "이번 주말에 제가 자전거를 고쳐 줄게요.",
+      "g": [
+        4
+      ]
+    },
+    "promise": "약속",
+    "offer": "제안",
+    "help": "돕다",
+    "carry": "들다",
+    "shall_i_open_the": "창문을 열어 드릴까요?",
+    "don't_worry_i'll_carry": {
+      "t": "걱정하지 마세요, 제가 가방을 들게요.",
+      "g": [
+        4
+      ]
+    },
+    "i_will_never_tell": "당신의 비밀을 아무에게도 말하지 않을게요.",
+    "we'll_pick_you_up": {
+      "t": "우리가 공항에서 모시러 갈게요.",
+      "g": [
+        1
+      ]
+    },
+    "i_promise_i_won't": "다시는 늦지 않겠다고 약속해요.",
+    "would_you_like_some": "차나 커피 좀 드릴까요?",
+    "i'll_do_the_dishes": "당신이 요리하면 제가 설거지할게요.",
+    "can_i_give_you": "집까지 태워 드릴까요?",
+    "repair": "수리하다",
+    "return": "돌려주다",
+    "secret": "비밀",
+    "trust": "신뢰하다",
+    "i'll_return_your_book": {
+      "t": "월요일에 책을 돌려 드릴게요.",
+      "g": [
+        2
+      ]
+    },
+    "my_main_goal_is": "제 주요 목표는 의사가 되는 거예요.",
+    "to_succeed_you_must": "성공하려면 배우는 것을 멈추면 안 돼요.",
+    "i'd_like_to_start": "저는 제 사업을 시작하고 싶어요.",
+    "i_want_to_build": "저는 성공적인 경력을 쌓고 싶어요.",
+    "i_hope_to_earn": {
+      "t": "더 나은 월급을 받기를 바라요.",
+      "g": [
+        2
+      ]
+    },
+    "i_intend_to_learn": {
+      "t": "세 언어를 배울 생각이에요.",
+      "g": [
+        1
+      ]
+    },
+    "career": "경력",
+    "goal": "목표",
+    "promotion": "승진",
+    "salary": "월급",
+    "she_hopes_to_get": "그녀는 곧 승진하기를 바라요.",
+    "i'm_planning_to_study": {
+      "t": "내년에 경영학을 공부할 계획이에요.",
+      "g": [
+        1
+      ]
+    },
+    "he_dreams_of_opening": "그는 자기 회사를 여는 꿈을 꿔요.",
+    "i_need_to_improve": {
+      "t": "컴퓨터 기술을 향상시켜야 해요.",
+      "g": [
+        1
+      ]
+    },
+    "she_would_like_to": "그녀는 언젠가 해외에서 일하고 싶어 해요.",
+    "my_dream_job_is": "제 꿈의 직업은 조종사예요.",
+    "she_is_working_hard": "그녀는 목표를 이루려고 열심히 일하고 있어요.",
+    "we_aim_to_finish": "우리는 프로젝트를 일찍 끝내는 것을 목표로 해요.",
+    "experience": "경험",
+    "skills": "기술",
+    "company": "회사",
+    "dream": "꿈",
+    "he_is_looking_for": {
+      "t": "그는 더 많은 업무 경험을 찾고 있어요.",
+      "g": [
+        4
+      ]
+    },
+    "in_ten_years_i": "십 년 후에 저는 서른 살이 돼요.",
+    "i_will_not_be": "저는 실패를 두려워하지 않을 거예요.",
+    "in_a_decade_everything": "십 년 후에는 모든 것이 달라 보일 거예요.",
+    "hopefully_i_will_own": "바라건대 작은 빵집을 갖게 될 거예요.",
+    "i_hope_i_will": {
+      "t": "그때도 건강하길 바라요.",
+      "g": [
+        1
+      ]
+    },
+    "robots_will_probably_do": {
+      "t": "로봇이 아마 대부분의 집안일을 할 거예요.",
+      "g": [
+        3
+      ]
+    },
+    "decade": "십 년",
+    "hopefully": "바라건대",
+    "retire": "은퇴하다",
+    "wealthy": "부유한",
+    "by_then_i_will": "그때쯤이면 대학교를 졸업했을 거예요.",
+    "my_children_will_be": {
+      "t": "그때쯤 제 아이들은 청소년이 될 거예요.",
+      "g": [
+        3
+      ]
+    },
+    "i_imagine_i_will": "저는 해외에서 살고 있을 거라고 상상해요.",
+    "she_will_probably_be": {
+      "t": "그녀는 아마 엔지니어로 일하고 있을 거예요.",
+      "g": [
+        2
+      ]
+    },
+    "cities_will_be_cleaner": "도시는 더 깨끗하고 훨씬 조용해질 거예요.",
+    "we_will_travel_by": "언젠가 우리는 하늘을 나는 자동차로 여행할 거예요.",
+    "will_you_still_live": "당신은 그때도 이 도시에 살고 있을까요?",
+    "my_parents_will_have": "그때쯤이면 부모님은 은퇴하셨을 거예요.",
+    "healthy": "건강한",
+    "settled": "자리 잡은",
+    "imagine": "상상하다",
+    "someday": "언젠가",
+    "i_will_have_saved": {
+      "t": "여행할 돈을 충분히 모았을 거예요.",
+      "g": [
+        3
+      ]
+    },
+    "in_my_opinion_learning": "제 생각에 언어를 배우는 것은 중요해요.",
+    "i_strongly_believe_honesty": "저는 정직이 최선이라고 굳게 믿어요.",
+    "if_you_ask_me": "제게 물으신다면 좋은 생각이에요.",
+    "i_believe_children_should": "아이들은 매일 책을 읽어야 한다고 생각해요.",
+    "it_seems_to_me": {
+      "t": "제게는 그가 옳은 것처럼 보여요.",
+      "g": [
+        4
+      ]
+    },
+    "i'm_not_sure_but": {
+      "t": "확실하지 않지만 그렇게 생각해요.",
+      "g": [
+        0
+      ]
+    },
+    "opinion": "의견",
+    "believe": "믿다",
+    "honestly": "솔직히",
+    "personally": "개인적으로",
+    "personally_i_prefer_studying": "개인적으로 저는 아침에 공부하는 게 좋아요.",
+    "as_far_as_i'm": {
+      "t": "제 입장에서는 너무 비싸요.",
+      "g": [
+        3
+      ]
+    },
+    "i_think_the_film": "제 생각에 그 영화는 조금 지루했어요.",
+    "to_be_honest_i": {
+      "t": "솔직히 저는 매운 음식을 좋아하지 않아요.",
+      "g": [
+        2
+      ]
+    },
+    "from_my_point_of": "제 관점에서는 운동이 필수예요.",
+    "i_feel_that_people": "사람들이 온라인에서 너무 많은 시간을 보내는 것 같아요.",
+    "in_my_view_public": "제 생각에는 대중교통이 더 싸야 해요.",
+    "i'm_convinced_that_this": "저는 이 계획이 성공할 거라고 확신해요.",
+    "important": "중요한",
+    "true": "사실인",
+    "wrong": "틀린",
+    "view": "관점",
+    "what_is_your_opinion": {
+      "t": "소셜 미디어에 대한 당신의 의견은 뭐예요?",
+      "g": [
+        4
+      ]
+    },
+    "i_completely_agree_with": "그 점에 대해서는 완전히 동의해요.",
+    "i_couldn't_agree_more": "당신의 생각에 더할 나위 없이 동의해요.",
+    "sorry_but_i_see": "죄송하지만 저는 다르게 봐요.",
+    "that's_exactly_what_i": "제가 딱 그렇게 생각하고 있었어요.",
+    "neither_do_i_i": {
+      "t": "저도 그래요. 저도 똑같이 느껴요.",
+      "g": [
+        3
+      ]
+    },
+    "we'll_have_to_agree": {
+      "t": "서로 의견이 다르다는 것을 인정해야 할 것 같아요.",
+      "g": [
+        4
+      ]
+    },
+    "agree": "동의하다",
+    "disagree": "반대하다",
+    "exactly": "정확히",
+    "absolutely": "절대적으로",
+    "i'm_afraid_i_don't": "죄송하지만 저는 그것에 동의하지 않아요.",
+    "you_have_a_good": {
+      "t": "좋은 지적이에요.",
+      "g": [
+        1
+      ]
+    },
+    "i_see_what_you": "무슨 말인지 알겠지만 저는 동의하지 않아요.",
+    "i_partly_agree_but": {
+      "t": "부분적으로 동의하지만 그렇게 간단하지 않아요.",
+      "g": [
+        0
+      ]
+    },
+    "absolutely_that's_a_brilliant": "물론이죠! 정말 훌륭한 생각이에요.",
+    "i_don't_think_that's": "그게 완전히 맞다고는 생각하지 않아요.",
+    "that_may_be_true": "그럴 수도 있지만 비용도 생각해 보세요.",
+    "you're_right_i_hadn't": "맞아요, 그 생각은 못 했어요.",
+    "partly": "부분적으로",
+    "point": "논점",
+    "argue": "주장하다",
+    "convince": "설득하다",
+    "i'd_say_the_opposite": {
+      "t": "사실 저라면 반대로 말하겠어요.",
+      "g": [
+        2
+      ]
+    },
+    "one_advantage_is_that": "한 가지 장점은 시간을 절약해 준다는 거예요.",
+    "studying_abroad_is_expensive": "해외 유학은 비싸지만 그만한 가치가 있어요.",
+    "weighing_the_pros_and": "장단점을 따져 보는 데는 시간이 걸려요.",
+    "a_big_disadvantage_is": "큰 단점은 높은 비용이에요.",
+    "living_in_a_city": {
+      "t": "도시에 사는 것에는 여러 장점이 있어요.",
+      "g": [
+        4
+      ]
+    },
+    "the_biggest_benefit_is": {
+      "t": "가장 큰 이점은 새로운 사람들을 만나는 거예요.",
+      "g": [
+        5
+      ]
+    },
+    "advantage": "장점",
+    "disadvantage": "단점",
+    "benefit": "이점",
+    "drawback": "결점",
+    "working_from_home_has": "재택근무에는 이점이 많아요.",
+    "on_the_other_hand": {
+      "t": "반면에 외로울 수 있어요.",
+      "g": [
+        1
+      ]
+    },
+    "cars_are_convenient_but": "자동차는 편리하지만 공기를 오염시켜요.",
+    "the_main_drawback_is": {
+      "t": "가장 큰 결점은 긴 대기 시간이에요.",
+      "g": [
+        4
+      ]
+    },
+    "online_shopping_is_quick": "온라인 쇼핑은 빠르고 쉬워요.",
+    "however_you_cannot_touch": "하지만 제품을 만져 볼 수는 없어요.",
+    "a_disadvantage_of_the": "그 계획의 단점은 소음이에요.",
+    "there_is_always_a": "실패할 위험은 항상 있어요.",
+    "cost": "비용",
+    "convenient": "편리한",
+    "risk": "위험",
+    "quick": "빠른",
+    "public_transport_is_cheaper": {
+      "t": "대중교통은 자동차를 소유하는 것보다 싸요.",
+      "g": [
+        2
+      ]
+    },
+    "this_bag_is_as": "이 가방은 저것만큼 무거워요.",
+    "my_phone_is_slightly": "제 휴대폰은 당신 것보다 조금 더 싸요.",
+    "nobody_is_as_patient": "우리 어머니만큼 인내심이 있는 사람은 없어요.",
+    "she_isn't_as_tall": "그녀는 오빠만큼 키가 크지 않아요.",
+    "it's_the_least_expensive": {
+      "t": "도시에서 가장 싼 호텔이에요.",
+      "g": [
+        1
+      ]
+    },
+    "the_harder_we_work": {
+      "t": "열심히 일할수록 일찍 끝나요.",
+      "g": [
+        2
+      ]
+    },
+    "equal": "동등한",
+    "same": "같은",
+    "different": "다른",
+    "similar": "비슷한",
+    "the_more_i_practice": "연습할수록 더 잘하게 돼요.",
+    "the_earlier_you_leave": {
+      "t": "일찍 출발할수록 빨리 도착해요.",
+      "g": [
+        2
+      ]
+    },
+    "the_more_you_read": "많이 읽을수록 더 많이 배워요.",
+    "this_test_was_much": {
+      "t": "이번 시험은 지난번보다 훨씬 어려웠어요.",
+      "g": [
+        4
+      ]
+    },
+    "cairo_is_not_nearly": "카이로는 모스크바만큼 춥지 않아요.",
+    "he_drives_more_carefully": "그는 아버지보다 더 조심해서 운전해요.",
+    "life_here_is_twice": "여기 생활비는 예전의 두 배예요.",
+    "this_is_by_far": "여기가 단연 최고의 식당이에요.",
+    "more": "더 많이",
+    "less": "더 적게",
+    "most": "가장 많이",
+    "least": "가장 적게",
+    "her_english_is_getting": {
+      "t": "그녀의 영어가 점점 나아지고 있어요.",
+      "g": [
+        3
+      ]
+    },
+    "you_should_drink_more": "매일 물을 더 많이 마셔야 해요.",
+    "you'd_better_not_drive": "피곤할 때는 운전하지 않는 게 좋아요.",
+    "should_i_take_the": "기차를 탈까요, 버스를 탈까요?",
+    "you'd_better_take_an": "오늘은 우산을 가져가는 게 좋아요.",
+    "you_ought_to_apologize": {
+      "t": "그녀에게 사과해야 해요.",
+      "g": [
+        1
+      ]
+    },
+    "my_advice_is_to": {
+      "t": "제 조언은 일찍 시작하라는 거예요.",
+      "g": [
+        1
+      ]
+    },
+    "advice": "조언",
+    "suggest": "제안하다",
+    "recommend": "추천하다",
+    "should": "해야 하다",
+    "i_suggest_we_leave": "차가 막히기 전에 출발하자고 제안해요.",
+    "why_don't_you_talk": {
+      "t": "선생님과 이야기해 보는 게 어때요?",
+      "g": [
+        1
+      ]
+    },
+    "you_shouldn't_stay_up": "그렇게 늦게까지 깨어 있으면 안 돼요.",
+    "you_had_better_see": {
+      "t": "곧 의사에게 가 보는 게 좋아요.",
+      "g": [
+        1
+      ]
+    },
+    "how_about_trying_a": "다른 식당에 가 보는 게 어때요?",
+    "i_recommend_reading_this": "먼저 이 책을 읽어 보시길 권해요.",
+    "maybe_you_could_ask": "이웃에게 도움을 청해 볼 수도 있어요.",
+    "let's_take_a_short": "이제 잠깐 쉬어요.",
+    "rest": "휴식",
+    "careful": "조심스러운",
+    "wise": "현명한",
+    "sensible": "합리적인",
+    "you_shouldn't_spend_all": {
+      "t": "모든 저축을 다 쓰면 안 돼요.",
+      "g": [
+        1
+      ]
+    },
+    "i_see_your_point": "당신의 요점은 이해하지만 저는 반대예요.",
+    "please_don't_take_this": "이것을 나쁘게 받아들이지 마세요.",
+    "we_may_simply_see": "우리가 그냥 다르게 보는 걸지도 몰라요.",
+    "with_respect_i_think": "실례지만 제 생각에는 잘못 생각하고 계세요.",
+    "i_respect_your_opinion": {
+      "t": "의견은 존중하지만 저는 동의하지 않아요.",
+      "g": [
+        1
+      ]
+    },
+    "that's_a_fair_point": {
+      "t": "맞는 말이지만 이것도 고려해 보세요.",
+      "g": [
+        3
+      ]
+    },
+    "respect": "존중",
+    "perhaps": "아마",
+    "understand": "이해하다",
+    "however": "그러나",
+    "i_understand_but_i": "이해하지만 저는 다른 견해가 있어요.",
+    "perhaps_we_could_look": {
+      "t": "아마 우리가 그것을 다르게 볼 수도 있어요.",
+      "g": [
+        3
+      ]
+    },
+    "i'm_not_sure_i": "제가 그것에 동의하는지 잘 모르겠어요.",
+    "that's_interesting_but_i": {
+      "t": "흥미롭지만 저는 다르게 봐요.",
+      "g": [
+        0
+      ]
+    },
+    "although_you're_right_there's": "맞는 말이긴 하지만 또 다른 면이 있어요.",
+    "forgive_me_but_i": "죄송하지만 저는 그렇게 보지 않아요.",
+    "i_hear_you_but": "말씀은 알겠지만 아직 납득이 안 돼요.",
+    "could_i_offer_a": "여기서 다른 관점을 제시해도 될까요?",
+    "although": "비록",
+    "politely": "공손하게",
+    "mistaken": "잘못 알고 있는",
+    "concern": "걱정",
+    "i'm_afraid_the_facts": {
+      "t": "유감이지만 사실은 달라요.",
+      "g": [
+        1
+      ]
+    },
+    "if_it_rains_we": {
+      "t": "비가 오면 우리는 집에 있을 거예요.",
+      "g": [
+        1
+      ]
+    },
+    "if_you_don't_hurry": "서두르지 않으면 버스를 놓칠 거예요.",
+    "i'll_lend_you_money": "약속하면 돈을 빌려줄게요.",
+    "if_you_study_hard": "열심히 공부하면 합격할 거예요.",
+    "what_will_you_do": {
+      "t": "실패하면 어떻게 할 거예요?",
+      "g": [
+        0
+      ]
+    },
+    "if_the_shop_is": {
+      "t": "가게가 닫혀 있으면 온라인으로 주문할 거예요.",
+      "g": [
+        1
+      ]
+    },
+    "if": "만약",
+    "unless": "하지 않는 한",
+    "otherwise": "그렇지 않으면",
+    "happen": "일어나다",
+    "i'll_call_you_if": "늦으면 전화할게요.",
+    "if_he_comes_i": {
+      "t": "그가 오면 제가 말할게요.",
+      "g": [
+        1
+      ]
+    },
+    "we'll_miss_the_train": "서두르지 않으면 기차를 놓칠 거예요.",
+    "if_she_calls_i'll": {
+      "t": "그녀가 전화하면 바로 받을게요.",
+      "g": [
+        1
+      ]
+    },
+    "unless_you_leave_now": "지금 출발하지 않으면 늦을 거예요.",
+    "if_we_win_we": "우리가 이기면 오늘 밤에 축하할 거예요.",
+    "she'll_be_angry_if": "그것을 망가뜨리면 그녀가 화낼 거예요.",
+    "if_i_find_your": "열쇠를 찾으면 알려 줄게요.",
+    "miss": "놓치다",
+    "wait": "기다려 주다",
+    "call": "전화하다",
+    "hurry": "서두르다",
+    "take_a_jacket_otherwise": {
+      "t": "재킷을 챙기세요, 그렇지 않으면 추울 거예요.",
+      "g": [
+        2
+      ]
+    },
+    "if_i_were_you": "제가 당신이라면 사과하겠어요.",
+    "if_i_were_famous": "제가 유명하다면 긴장될 거예요.",
+    "they_would_move_if": "월세가 더 싸다면 그들은 이사할 거예요.",
+    "if_i_had_more": "돈이 더 있다면 여행할 거예요.",
+    "if_i_were_rich": {
+      "t": "제가 부자라면 모두를 도울 거예요.",
+      "g": [
+        1
+      ]
+    },
+    "she'd_learn_faster_if": {
+      "t": "더 연습한다면 그녀는 더 빨리 배울 거예요.",
+      "g": [
+        1
+      ]
+    },
+    "pretend": "~인 척하다",
+    "could": "할 수 있을 것이다",
+    "instead": "대신에",
+    "suppose": "가정하다",
+    "if_she_were_taller": "키가 더 크다면 그녀는 농구를 할 거예요.",
+    "what_would_you_do": {
+      "t": "이긴다면 뭘 하겠어요?",
+      "g": [
+        0
+      ]
+    },
+    "if_i_lived_near": "바다 근처에 산다면 매일 수영할 거예요.",
+    "if_he_were_braver": {
+      "t": "그가 더 용감하다면 자기 의견을 말할 거예요.",
+      "g": [
+        2
+      ]
+    },
+    "i_wouldn't_buy_that": "제가 당신이라면 그 차를 사지 않겠어요.",
+    "if_we_had_a": "정원이 있다면 토마토를 키울 거예요.",
+    "if_it_were_up": "제 마음대로 할 수 있다면 남아 있겠어요.",
+    "would_you_go_if": "초대받으면 가겠어요?",
+    "unlikely": "있을 법하지 않은",
+    "rich": "부자인",
+    "famous": "유명한",
+    "brave": "용감한",
+    "if_i_knew_the": {
+      "t": "답을 안다면 알려 줄게요.",
+      "g": [
+        1
+      ]
+    },
+    "what_if_it_rains": "결혼식 날 비가 오면 어쩌죠?",
+    "what_if_there_is": "오늘 밤에 응급 상황이 생기면 어쩌죠?",
+    "what_if_we_get": "한 번 더 기회가 생기면 어쩌죠?",
+    "what_if_we_miss": "마지막 기차를 놓치면 어쩌죠?",
+    "what_if_the_power": {
+      "t": "오늘 밤에 전기가 나가면 어쩌죠?",
+      "g": [
+        2
+      ]
+    },
+    "what_if_she_says": {
+      "t": "그녀가 제 제안에 좋다고 하면 어쩌죠?",
+      "g": [
+        2
+      ]
+    },
+    "scenario": "시나리오",
+    "consequence": "결과",
+    "prepared": "준비된",
+    "what_if_nobody_comes": "아무도 파티에 오지 않으면 어쩌죠?",
+    "what_would_happen_if": {
+      "t": "제가 싫다고 하면 무슨 일이 생길까요?",
+      "g": [
+        4
+      ]
+    },
+    "suppose_you_lost_your": "내일 직장을 잃는다고 가정해 보세요.",
+    "what_if_the_plan": {
+      "t": "계획이 통하지 않으면 어쩌죠?",
+      "g": [
+        0
+      ]
+    },
+    "what_if_he_finds": "그가 진실을 알게 되면 어쩌죠?",
+    "what_if_we_had": "예비 계획이 있다면 어떨까요?",
+    "what_if_we_are": "우리가 준비가 안 되어 있으면 어쩌죠?",
+    "what_if_i_made": "제가 큰 실수를 했다면 어쩌죠?",
+    "worst": "최악",
+    "backup": "예비 계획",
+    "emergency": "응급 상황",
+    "chance": "기회",
+    "imagine_what_would_happen": {
+      "t": "모두가 도왔다면 어떤 일이 일어날지 상상해 보세요.",
+      "g": [
+        1
+      ]
+    }
+  }
+}
