@@ -1,0 +1,1183 @@
+{
+  "titles": {
+    "b1_26": "Keşke",
+    "b1_27": "Olabilir, belki",
+    "b1_28": "Özgeçmişim",
+    "b1_29": "Bir iş mülakatı",
+    "b1_30": "İş yeri",
+    "b1_31": "Resmî e-postalar",
+    "b1_32": "Sunumlar",
+    "b1_33": "Yurtdışında eğitim",
+    "b1_34": "Hayatımızda teknoloji",
+    "b1_35": "Sosyal medya",
+    "b1_36": "Haberler ve medya",
+    "b1_37": "Çevre",
+    "b1_38": "Sağlıklı yaşam tarzı",
+    "b1_39": "Beslenme",
+    "b1_40": "Şehirde yaşamak",
+    "b1_41": "Gezi planlamak",
+    "b1_42": "Seyahat sorunları ve şikâyetler",
+    "b1_43": "Kültürler ve gelenekler",
+    "b1_44": "Sanat ve film",
+    "b1_45": "Kitaplar ve okuma",
+    "b1_46": "Kutlamalar",
+    "b1_47": "Edilgen çatı",
+    "b1_48": "Dolaylı anlatım",
+    "b1_49": "Bağlaçlar",
+    "b1_50": "Büyük B1 tekrarı"
+  },
+  "c": {
+    "i_wish_i_had": "Keşke daha çok boş zamanım olsaydı.",
+    "if_only_we_had": "Keşke daha erken çıksaydık!",
+    "i_wish_the_weekend": "Keşke hafta sonu daha uzun olsaydı.",
+    "i_wish_i_could": "Keşke akıcı Fransızca konuşabilseydim.",
+    "i_wish_you_would": {
+      "t": "Keşke beni dinleseydin.",
+      "g": [
+        2
+      ]
+    },
+    "she_wishes_she_had": {
+      "t": "Keşke daha büyük bir mutfağı olsaydı.",
+      "g": [
+        4
+      ]
+    },
+    "wish": "dilemek",
+    "regret": "pişmanlık",
+    "hope": "umut etmek",
+    "unfortunately": "maalesef",
+    "she_wishes_she_lived": "Keşke sahile yakın otursaydı.",
+    "i_wish_it_weren't": {
+      "t": "Keşke bugün hava bu kadar soğuk olmasaydı.",
+      "g": [
+        5
+      ]
+    },
+    "he_wishes_he_had": "Keşke daha çok çalışmış olsaydı.",
+    "i_wish_i_hadn't": {
+      "t": "Keşke o sözleri söylemeseydim.",
+      "g": [
+        2
+      ]
+    },
+    "if_only_i_knew": "Keşke doğru cevabı bilseydim!",
+    "we_wish_we_could": "Keşke biraz daha kalabilseydik.",
+    "i_wish_i_were": "Keşke on yaş daha genç olsaydım.",
+    "they_wish_they_had": "Keşke biletleri alsaydılar.",
+    "shame": "yazık",
+    "realize": "fark etmek",
+    "change": "değiştirmek",
+    "past": "geçmiş",
+    "i_wish_my_brother": {
+      "t": "Keşke erkek kardeşim bize daha yakın otursaydı.",
+      "g": [
+        5
+      ]
+    },
+    "it_might_rain_later": "Bu öğleden sonra yağmur yağabilir.",
+    "your_phone_might_be": "Telefonun arabada olabilir.",
+    "they_might_have_missed": "Son otobüsü kaçırmış olabilirler.",
+    "she_may_be_late": "Toplantıya geç kalabilir.",
+    "she_could_win_if": {
+      "t": "Pratik yaparsa kazanabilir.",
+      "g": [
+        0
+      ]
+    },
+    "we_might_move_to": {
+      "t": "Gelecek yıl Kanada'ya taşınabiliriz.",
+      "g": [
+        2
+      ]
+    },
+    "possible": "mümkün",
+    "likely": "olası",
+    "certain": "kesin",
+    "uncertain": "belirsiz",
+    "we_could_go_to": "Bu gece sinemaya gidebiliriz.",
+    "he_might_not_know": {
+      "t": "Partiyi bilmiyor olabilir.",
+      "g": [
+        1
+      ]
+    },
+    "you_may_park_your": "Arabanı dışarıya park edebilirsin.",
+    "they_could_be_stuck": {
+      "t": "Trafikte sıkışmış olabilirler.",
+      "g": [
+        1
+      ]
+    },
+    "i_might_change_my": "Yarın fikrimi değiştirebilirim.",
+    "that_may_not_be": "Bu en iyi fikir olmayabilir.",
+    "the_shop_may_be": "Dükkân pazar günleri kapalı olabilir.",
+    "it_could_be_dangerous": "Burada yüzmek tehlikeli olabilir.",
+    "doubt": "şüphe",
+    "guess": "tahmin etmek",
+    "suspect": "şüphelenmek",
+    "option": "seçenek",
+    "he_may_have_forgotten": {
+      "t": "Randevumuzu unutmuş olabilir.",
+      "g": [
+        1
+      ]
+    },
+    "i_have_a_degree": "Bilgisayar bilimleri diplomam var.",
+    "i_managed_a_team": "On kişilik bir ekibi yönettim.",
+    "i_enjoy_learning_new": "Yeni bilgisayar programları öğrenmekten hoşlanırım.",
+    "i_graduated_from_cairo": "2020'de Kahire Üniversitesi'nden mezun oldum.",
+    "my_objective_is_to": {
+      "t": "Amacım büyüyen bir şirkete katılmak.",
+      "g": [
+        0
+      ]
+    },
+    "please_find_my_cv": {
+      "t": "Özgeçmişim aşağıda ektedir.",
+      "g": [
+        2
+      ]
+    },
+    "education": "eğitim",
+    "qualification": "nitelik",
+    "reference": "referans",
+    "employer": "işveren",
+    "i_worked_as_a": "Satış asistanı olarak çalıştım.",
+    "my_strengths_are_teamwork": {
+      "t": "Güçlü yönlerim takım çalışması ve sabırdır.",
+      "g": [
+        5
+      ]
+    },
+    "i_speak_english_and": "Akıcı İngilizce ve İspanyolca konuşurum.",
+    "i'm_applying_for_the": {
+      "t": "Yönetici pozisyonuna başvuruyorum.",
+      "g": [
+        2
+      ]
+    },
+    "references_are_available_upon": "Referanslar talep üzerine sunulur.",
+    "i_volunteered_at_a": "Yerel bir hastanede gönüllü çalıştım.",
+    "i_have_five_years": "Beş yıllık ofis deneyimim var.",
+    "i_completed_a_training": "Pazarlama üzerine bir eğitim kursunu tamamladım.",
+    "apply": "başvurmak",
+    "position": "pozisyon",
+    "volunteer": "gönüllü olmak",
+    "strength": "güçlü yön",
+    "i'm_good_at_solving": {
+      "t": "Sorunları hızlıca çözmede iyiyim.",
+      "g": [
+        2
+      ]
+    },
+    "thank_you_for_inviting": "Beni bugün davet ettiğiniz için teşekkürler.",
+    "yes_what_are_the": "Evet, çalışma saatleri nedir?",
+    "we_will_contact_you": "Önümüzdeki cumaya kadar sizinle iletişime geçeceğiz.",
+    "tell_me_about_yourself": "Lütfen bana kendinizden bahsedin.",
+    "where_do_you_see": {
+      "t": "Kendinizi beş yıl sonra nerede görüyorsunuz?",
+      "g": [
+        1
+      ]
+    },
+    "i_can_start_at": {
+      "t": "Gelecek ayın başında başlayabilirim.",
+      "g": [
+        2
+      ]
+    },
+    "interview": "mülakat",
+    "candidate": "aday",
+    "hire": "işe almak",
+    "weakness": "zayıf yön",
+    "why_do_you_want": "Bu işi neden istiyorsunuz?",
+    "i'm_interested_in_this": {
+      "t": "Büyüme fırsatları nedeniyle bu role ilgi duyuyorum.",
+      "g": [
+        5
+      ]
+    },
+    "what_is_your_biggest": "En büyük zayıf yönünüz nedir?",
+    "confident": "kendine güvenen",
+    "i_sometimes_work_too": {
+      "t": "Bazen fazla çalışırım.",
+      "g": [
+        0
+      ]
+    },
+    "can_you_work_under": "Baskı altında çalışabilir misiniz?",
+    "yes_i_stay_calm": "Evet, zor durumlarda sakin kalırım.",
+    "do_you_have_any": "Bize soracağınız bir soru var mı?",
+    "i'd_like_to_become": "Takım lideri olmak istiyorum.",
+    "available": "müsait",
+    "reply": "yanıtlamak",
+    "schedule": "program",
+    "when_would_you_be": {
+      "t": "Ne zaman işe başlayabilirsiniz?",
+      "g": [
+        3
+      ]
+    },
+    "my_colleagues_are_friendly": "İş arkadaşlarım arkadaş canlısı ve yardımsever.",
+    "i_usually_have_lunch": "Genelde öğle yemeğini masamda yerim.",
+    "good_teamwork_makes_every": "İyi bir takım çalışması her projeyi kolaylaştırır.",
+    "i_start_work_at": "Her sabah saat dokuzda işe başlarım.",
+    "i'm_in_charge_of": {
+      "t": "Müşteri hizmetlerinden sorumluyum.",
+      "g": [
+        2
+      ]
+    },
+    "the_workload_has_increased": {
+      "t": "Bu ay iş yükü arttı.",
+      "g": [
+        3
+      ]
+    },
+    "colleague": "iş arkadaşı",
+    "boss": "patron",
+    "deadline": "son tarih",
+    "office": "ofis",
+    "we_have_a_team": "Pazartesi günleri takım toplantımız var.",
+    "the_deadline_for_this": {
+      "t": "Bu projenin son tarihi cuma.",
+      "g": [
+        3
+      ]
+    },
+    "my_boss_gave_me": "Patronum bana yeni bir görev verdi.",
+    "i_often_work_late": {
+      "t": "Raporları bitirmek için sık sık geç saatlere kadar çalışırım.",
+      "g": [
+        0
+      ]
+    },
+    "our_office_has_a": "Ofisimizde küçük bir mutfak var.",
+    "please_send_me_the": "Lütfen raporu öğlene kadar gönderin.",
+    "she_was_promoted_to": "Kıdemli yöneticiliğe terfi etti.",
+    "we_share_one_printer": "Herkesle tek bir yazıcıyı paylaşıyoruz.",
+    "project": "proje",
+    "task": "görev",
+    "teamwork": "takım çalışması",
+    "workload": "iş yükü",
+    "i_get_along_well": {
+      "t": "Ekibimle iyi anlaşıyorum.",
+      "g": [
+        1
+      ]
+    },
+    "i_am_writing_to": "Pozisyon hakkında bilgi almak için yazıyorum.",
+    "i_am_attaching_my": "İncelemeniz için özgeçmişimi ekliyorum.",
+    "should_you_need_anything": "Başka bir şeye ihtiyacınız olursa lütfen benimle iletişime geçin.",
+    "please_find_the_attached": "Lütfen ekteki belgeye bakın.",
+    "please_let_me_know": {
+      "t": "Bir şey değişirse lütfen bana haber verin.",
+      "g": [
+        2
+      ]
+    },
+    "i_am_available_for": {
+      "t": "Salı günü bir görüşme için müsaitim.",
+      "g": [
+        0
+      ]
+    },
+    "attachment": "ek",
+    "regards": "saygılar",
+    "sincerely": "içtenlikle",
+    "inform": "bilgilendirmek",
+    "i_would_be_grateful": "Yanıtınız için minnettar olurum.",
+    "thank_you_for_your": {
+      "t": "Hızlı yanıtınız için teşekkür ederim.",
+      "g": [
+        0
+      ]
+    },
+    "i_look_forward_to": "Sizden haber almayı dört gözle bekliyorum.",
+    "i_am_sorry_for": {
+      "t": "Geç yanıt verdiğim için özür dilerim.",
+      "g": [
+        0
+      ]
+    },
+    "could_you_kindly_confirm": "Toplantı saatini nazikçe onaylayabilir misiniz?",
+    "i_would_like_to": "Bazı bilgiler talep etmek istiyorum.",
+    "please_accept_my_sincere": "Verdiğim rahatsızlık için içten özürlerimi kabul edin.",
+    "we_regret_to_inform": "Gecikme konusunda sizi bilgilendirmekten üzüntü duyuyoruz.",
+    "request": "talep",
+    "inquiry": "bilgi talebi",
+    "kindly": "nazikçe",
+    "response": "yanıt",
+    "best_regards_and_thank": {
+      "t": "Saygılarımla, vaktiniz için teşekkür ederim.",
+      "g": [
+        0
+      ]
+    },
+    "good_morning_everyone_and": "Herkese günaydın, konuşmama hoş geldiniz.",
+    "i_will_now_hand": "Şimdi sözü meslektaşıma bırakıyorum.",
+    "our_topic_today_is": "Bugünkü konumuz sağlıklı beslenme.",
+    "today_i'm_going_to": "Bugün geri dönüşümden bahsedeceğim.",
+    "does_anyone_have_any": {
+      "t": "Şimdiye kadar kimsenin sorusu var mı?",
+      "g": [
+        2
+      ]
+    },
+    "i'd_like_to_thank": {
+      "t": "Dinlediğiniz için teşekkür etmek istiyorum.",
+      "g": [
+        0
+      ]
+    },
+    "audience": "izleyici",
+    "slide": "slayt",
+    "topic": "konu",
+    "summary": "özet",
+    "my_presentation_has_three": "Sunumum üç ana bölümden oluşuyor.",
+    "first_let_me_give": {
+      "t": "Önce size biraz arka plan vereyim.",
+      "g": [
+        3
+      ]
+    },
+    "as_you_can_see": "Bu slaytta görüldüğü gibi satışlar arttı.",
+    "this_chart_shows_the": {
+      "t": "Bu grafik sonuçları net biçimde gösteriyor.",
+      "g": [
+        1
+      ]
+    },
+    "let_me_move_on": "Bir sonraki konuya geçeyim.",
+    "to_summarize_we_have": "Özetlersek üç seçeneğimiz var.",
+    "please_feel_free_to": "İstediğiniz zaman sözümü kesmekten çekinmeyin.",
+    "that_brings_me_to": "Bu da beni sonuca getiriyor.",
+    "introduce": "tanıtmak",
+    "conclusion": "çıkarım",
+    "chart": "grafik",
+    "example": "örnek",
+    "for_example_many_people": {
+      "t": "Örneğin birçok kişi şifrelerini unutur.",
+      "g": [
+        3
+      ]
+    },
+    "i_want_to_study": "Gelecek yıl yurtdışında okumak istiyorum.",
+    "studying_abroad_changed_my": "Yurtdışında okumak düşünce tarzımı değiştirdi.",
+    "i_will_return_home": "Mezun olduktan sonra eve döneceğim.",
+    "she_won_a_scholarship": "İngiliz bir üniversiteden burs kazandı.",
+    "i'm_learning_about_a": {
+      "t": "Tamamen farklı bir kültürü öğreniyorum.",
+      "g": [
+        3
+      ]
+    },
+    "my_professor_speaks_very": {
+      "t": "Profesörüm bazen çok hızlı konuşuyor.",
+      "g": [
+        0
+      ]
+    },
+    "scholarship": "burs",
+    "campus": "kampüs",
+    "tuition": "öğrenim ücreti",
+    "dormitory": "yurt",
+    "the_tuition_fees_are": "Öğrenim ücretleri oldukça yüksek.",
+    "i_live_in_a": {
+      "t": "Bir öğrenci yurdunda yaşıyorum.",
+      "g": [
+        2
+      ]
+    },
+    "at_first_i_felt": "Başta çok vatan hasreti çektim.",
+    "making_friends_helped_me": {
+      "t": "Arkadaş edinmek hızla uyum sağlamama yardımcı oldu.",
+      "g": [
+        3
+      ]
+    },
+    "i_have_to_improve": "Akademik yazımı geliştirmem gerekiyor.",
+    "the_campus_is_beautiful": "Kampüs güzel ve çok sessiz.",
+    "i_share_an_apartment": "İki sınıf arkadaşımla bir daire paylaşıyorum.",
+    "applying_for_a_student": "Öğrenci vizesi başvurusu haftalar sürüyor.",
+    "homesick": "vatan hasreti çeken",
+    "foreign": "yabancı",
+    "culture": "kültür",
+    "adapt": "uyum sağlamak",
+    "i_miss_my_family": {
+      "t": "Ailemi özlüyorum ama mutluyum.",
+      "g": [
+        1
+      ]
+    },
+    "technology_makes_our_daily": "Teknoloji günlük hayatımızı çok kolaylaştırıyor.",
+    "artificial_intelligence_is_changing": "Yapay zekâ dünyayı hızla değiştiriyor.",
+    "we_should_not_depend": "Teknolojiye çok fazla bağımlı olmamalıyız.",
+    "i_use_my_phone": "Telefonumu hemen hemen her şey için kullanıyorum.",
+    "children_spend_too_many": {
+      "t": "Çocuklar ekranlar başında çok fazla saat harcıyor.",
+      "g": [
+        1
+      ]
+    },
+    "i_forgot_my_password": {
+      "t": "Maalesef şifremi yine unuttum.",
+      "g": [
+        1
+      ]
+    },
+    "device": "cihaz",
+    "software": "yazılım",
+    "battery": "pil",
+    "download": "indirmek",
+    "my_battery_dies_very": "Bu günlerde pilim çok çabuk bitiyor.",
+    "please_update_the_app": {
+      "t": "Başlamadan önce lütfen uygulamayı güncelle.",
+      "g": [
+        4
+      ]
+    },
+    "i_downloaded_a_new": "Yeni bir dil öğrenme uygulaması indirdim.",
+    "the_internet_is_down": {
+      "t": "İnternet bugün yine kesik.",
+      "g": [
+        0
+      ]
+    },
+    "many_jobs_will_be": "Birçok iş makinelerle değiştirilecek.",
+    "i_can't_live_without": "Dizüstü bilgisayarım olmadan yaşayamam.",
+    "video_calls_help_me": "Görüntülü aramalar ailemi görmeme yardım ediyor.",
+    "online_banking_is_safe": "Dikkatli olursan internet bankacılığı güvenlidir.",
+    "update": "güncelleme",
+    "screen": "ekran",
+    "digital": "dijital",
+    "internet": "internet",
+    "smart_watches_can_track": {
+      "t": "Akıllı saatler nabzını ölçebilir.",
+      "g": [
+        3
+      ]
+    },
+    "i_post_photos_on": "Haftalık olarak sosyal medyada fotoğraf paylaşıyorum.",
+    "i_deleted_that_app": "Zaman kazanmak için o uygulamayı sildim.",
+    "always_think_before_you": "Çevrimiçi bir şey paylaşmadan önce her zaman düşün.",
+    "she_has_over_ten": "On binden fazla takipçisi var.",
+    "fake_news_spreads_very": {
+      "t": "Sahte haberler sosyal medyada çok hızlı yayılır.",
+      "g": [
+        6
+      ]
+    },
+    "my_profile_picture_is": {
+      "t": "Profil fotoğrafım bir aile fotoğrafı.",
+      "g": [
+        0
+      ]
+    },
+    "post": "gönderi",
+    "follow": "takip etmek",
+    "share": "paylaşmak",
+    "comment": "yorum",
+    "i_follow_many_travel": "Çevrimiçi birçok seyahat hesabını takip ediyorum.",
+    "don't_share_your_password": {
+      "t": "Şifreni kimseyle paylaşma.",
+      "g": [
+        2
+      ]
+    },
+    "he_got_a_thousand": "O gönderide bin beğeni aldı.",
+    "privacy_settings_protect_your": {
+      "t": "Gizlilik ayarları kişisel bilgilerini korur.",
+      "g": [
+        1
+      ]
+    },
+    "some_people_compare_themselves": "Bazı insanlar kendilerini çevrimiçi başkalarıyla kıyaslar.",
+    "i_spend_an_hour": "Günde bir saatimi kaydırarak geçiriyorum.",
+    "teenagers_use_social_media": "Gençler sosyal medyayı yetişkinlerden daha çok kullanıyor.",
+    "she_wrote_a_kind": "Fotoğrafımın altına nazik bir yorum yazdı.",
+    "privacy": "gizlilik",
+    "profile": "profil",
+    "account": "hesap",
+    "message": "mesaj",
+    "social_media_helps_me": {
+      "t": "Sosyal medya bağlantıda kalmama yardımcı oluyor.",
+      "g": [
+        2
+      ]
+    },
+    "i_read_the_news": "Her sabah haberleri okurum.",
+    "i_always_check_two": "İnanmadan önce her zaman iki kaynağı kontrol ederim.",
+    "breaking_news_interrupted_my": "Son dakika haberi en sevdiğim programı kesti.",
+    "the_headline_caught_my": "Manşet dikkatimi hemen çekti.",
+    "i_prefer_watching_the": {
+      "t": "Haberleri televizyonda izlemeyi tercih ederim.",
+      "g": [
+        1
+      ]
+    },
+    "the_president_gave_a": {
+      "t": "Başkan dün kısa bir konuşma yaptı.",
+      "g": [
+        4
+      ]
+    },
+    "headline": "manşet",
+    "journalist": "gazeteci",
+    "newspaper": "gazete",
+    "broadcast": "yayın",
+    "journalists_must_check_their": "Gazeteciler kaynaklarını dikkatle kontrol etmeli.",
+    "this_channel_broadcasts_news": {
+      "t": "Bu kanal bütün gün haber yayınlıyor.",
+      "g": [
+        5
+      ]
+    },
+    "my_grandfather_still_buys": "Dedem hâlâ günlük gazete alıyor.",
+    "source": "kaynak",
+    "not_everything_online_is": {
+      "t": "Çevrimiçi her şey güvenilir bilgi değildir.",
+      "g": [
+        3
+      ]
+    },
+    "fake_news_can_cause": "Sahte haberler ciddi sorunlara yol açabilir.",
+    "the_interview_will_be": "Röportaj bu gece yayınlanacak.",
+    "newspapers_are_losing_readers": "Gazeteler her yıl okur kaybediyor.",
+    "the_report_was_published": "Rapor bu sabah yayımlandı.",
+    "reliable": "güvenilir",
+    "fake": "sahte",
+    "channel": "kanal",
+    "many_people_get_news": {
+      "t": "Birçok insan haberleri sosyal medyadan alıyor.",
+      "g": [
+        1
+      ]
+    },
+    "pollution_is_a_serious": "Kirlilik büyük şehirlerde ciddi bir sorun.",
+    "i_bring_my_own": "Mağazalara kendi çantamı getiriyorum.",
+    "everyone_must_do_something": "Herkes gezegenimiz için bir şey yapmalı.",
+    "we_should_recycle_paper": "Kâğıdı, camı ve plastiği geri dönüştürmeliyiz.",
+    "we_must_protect_endangered": {
+      "t": "Nesli tehlikedeki hayvanları şimdi korumalıyız.",
+      "g": [
+        1
+      ]
+    },
+    "the_air_quality_has": {
+      "t": "Hava kalitesi bu yıl iyileşti.",
+      "g": [
+        1
+      ]
+    },
+    "pollution": "kirlilik",
+    "recycle": "geri dönüştürmek",
+    "climate": "iklim",
+    "energy": "enerji",
+    "climate_change_is_affecting": "İklim değişikliği bütün gezegeni etkiliyor.",
+    "i_try_to_save": {
+      "t": "Evde enerji tasarrufu yapmaya çalışırım.",
+      "g": [
+        1
+      ]
+    },
+    "plastic_waste_is_harming": "Plastik atıklar okyanuslara zarar veriyor.",
+    "many_forests_are_disappearing": {
+      "t": "Birçok orman çok hızlı kayboluyor.",
+      "g": [
+        4
+      ]
+    },
+    "solar_energy_is_clean": "Güneş enerjisi temiz ve yenilenebilirdir.",
+    "i_walk_to_work": "Araba kullanmak yerine işe yürürüm.",
+    "planting_trees_can_reduce": "Ağaç dikmek küresel ısınmayı azaltabilir.",
+    "using_less_water_helps": "Daha az su kullanmak çevreye yardımcı olur.",
+    "waste": "atık",
+    "forest": "orman",
+    "protect": "korumak",
+    "planet": "gezegen",
+    "plastic_bags_are_banned": {
+      "t": "Şehrimizde plastik poşetler yasak.",
+      "g": [
+        3
+      ]
+    },
+    "i_exercise_three_times": "Haftada üç kez egzersiz yaparım.",
+    "yoga_helps_me_relax": "Yoga uzun bir günden sonra rahatlamama yardımcı olur.",
+    "staying_active_makes_me": "Hareketli kalmak kendimi çok daha genç hissettiriyor.",
+    "getting_enough_sleep_is": "Yeterli uyku almak çok önemlidir.",
+    "drinking_water_keeps_you": {
+      "t": "Su içmek seni gün boyu dinç tutar.",
+      "g": [
+        5
+      ]
+    },
+    "keeping_a_balance_between": {
+      "t": "İş ile dinlenme arasında denge kurmak önemlidir.",
+      "g": [
+        4
+      ]
+    },
+    "exercise": "egzersiz yapmak",
+    "sleep": "uyku",
+    "stress": "stres",
+    "routine": "rutin",
+    "i_try_to_avoid": "Çok fazla stresten kaçınmaya çalışırım.",
+    "a_short_walk_clears": {
+      "t": "Kısa bir yürüyüş zihnimi açar.",
+      "g": [
+        3
+      ]
+    },
+    "she_goes_jogging_before": "Her gün kahvaltıdan önce koşuya çıkar.",
+    "bad_habits_are_hard": {
+      "t": "Kötü alışkanlıkları bırakmak zordur.",
+      "g": [
+        1
+      ]
+    },
+    "i_never_skip_my": "Sabah rutinimi asla atlamam.",
+    "swimming_is_great_for": "Yüzmek bütün vücut için harikadır.",
+    "we_take_the_stairs": "Asansör yerine merdivenleri kullanırız.",
+    "i_stopped_smoking_two": "İki yıl önce sigarayı bıraktım.",
+    "habit": "alışkanlık",
+    "lifestyle": "yaşam tarzı",
+    "balance": "denge",
+    "fit": "formda",
+    "my_doctor_says_i": {
+      "t": "Doktorum daha çok egzersiz yapmam gerektiğini söylüyor.",
+      "g": [
+        0
+      ]
+    },
+    "a_balanced_diet_includes": "Dengeli bir beslenme birçok farklı yiyeceği içerir.",
+    "i_eat_plenty_of": "Her gün bolca taze meyve yerim.",
+    "read_the_label_before": "Paketli gıda almadan önce etiketi oku.",
+    "fruit_and_vegetables_contain": "Meyve ve sebzeler önemli vitaminler içerir.",
+    "i'm_allergic_to_nuts": {
+      "t": "Kuruyemişlere alerjim var, bu yüzden onlardan kaçınırım.",
+      "g": [
+        1
+      ]
+    },
+    "cooking_at_home_is": {
+      "t": "Evde yemek yapmak daha ucuz ve daha sağlıklıdır.",
+      "g": [
+        7
+      ]
+    },
+    "protein": "protein",
+    "vitamins": "vitaminler",
+    "calories": "kaloriler",
+    "fiber": "lif",
+    "chicken_and_fish_are": "Tavuk ve balık iyi protein kaynaklarıdır.",
+    "too_much_sugar_is": {
+      "t": "Çok fazla şeker sana zararlı.",
+      "g": [
+        2
+      ]
+    },
+    "i_try_to_eat": "Daha az fast food yemeye çalışırım.",
+    "breakfast_is_the_most": {
+      "t": "Kahvaltı günün en önemli öğünüdür.",
+      "g": [
+        3
+      ]
+    },
+    "whole_grains_give_you": "Tam tahıllar sana saatlerce enerji verir.",
+    "she_counts_calories_to": "Kilo vermek için kalori sayıyor.",
+    "drink_at_least_two": "En az iki litre su iç.",
+    "fiber_helps_your_body": "Lif vücudunun yiyecekleri sindirmesine yardım eder.",
+    "sugar": "şeker",
+    "vegetable": "sebze",
+    "balanced": "dengeli",
+    "meal": "öğün",
+    "don't_skip_meals_if": {
+      "t": "Enerji istiyorsan öğünleri atlama.",
+      "g": [
+        3
+      ]
+    },
+    "living_in_a_city_is": "Şehirde yaşamak heyecan verici ama pahalı.",
+    "my_neighbors_are_friendly": "Komşularım arkadaş canlısı, ama nadiren konuşuruz.",
+    "the_city_never_sleeps": "Şehir hiç uyumaz, ben de bunu seviyorum.",
+    "traffic_is_terrible_during": "Yoğun saatlerde trafik berbat.",
+    "public_transport_here_is": {
+      "t": "Burada toplu taşıma ucuz ve güvenilir.",
+      "g": [
+        3
+      ]
+    },
+    "parking_is_almost_impossible": {
+      "t": "Bu bölgede park etmek neredeyse imkânsız.",
+      "g": [
+        5
+      ]
+    },
+    "traffic": "trafik",
+    "crowded": "kalabalık",
+    "noise": "gürültü",
+    "suburb": "banliyö",
+    "i_commute_to_work": "İşe metroyla gidip geliyorum.",
+    "the_streets_are_crowded": {
+      "t": "Hafta sonları sokaklar kalabalık.",
+      "g": [
+        3
+      ]
+    },
+    "it's_hard_to_sleep": "Bunca gürültüde uyumak zor.",
+    "rent": "kira",
+    "rent_is_rising_faster": {
+      "t": "Kiralar maaşlardan daha hızlı artıyor.",
+      "g": [
+        1
+      ]
+    },
+    "i_prefer_living_in": "Sessiz bir banliyöde yaşamayı tercih ederim.",
+    "there_are_always_many": "Her zaman yapacak çok şey var.",
+    "city_parks_give_people": "Şehir parkları insanlara dinlenecek bir yer sunar.",
+    "downtown_is_full_of": "Şehir merkezi mağaza ve kafelerle dolu.",
+    "downtown": "şehir merkezi",
+    "commute": "işe gidip gelmek",
+    "lively": "canlı",
+    "i_miss_the_fresh": {
+      "t": "Kırın temiz havasını özlüyorum.",
+      "g": [
+        0
+      ]
+    },
+    "we_are_planning_a": "İtalya'ya bir gezi planlıyoruz.",
+    "which_season_is_the": "Ziyaret için en iyi mevsim hangisi?",
+    "i'm_saving_money_for": "Yaz tatili için para biriktiriyorum.",
+    "first_we_need_to": "Önce bir varış noktası seçmemiz gerekiyor.",
+    "is_breakfast_included_in": {
+      "t": "Kahvaltı oda fiyatına dahil mi?",
+      "g": [
+        3
+      ]
+    },
+    "travel_insurance_is_worth": {
+      "t": "Seyahat sigortası fazladan paraya değer.",
+      "g": [
+        1
+      ]
+    },
+    "itinerary": "güzergâh",
+    "destination": "varış noktası",
+    "accommodation": "konaklama",
+    "luggage": "bagaj",
+    "i_booked_a_hotel": "Plajın yakınında bir otel ayırttım.",
+    "how_long_will_the": {
+      "t": "Yolculuk ne kadar sürecek?",
+      "g": [
+        3
+      ]
+    },
+    "we_should_compare_flight": "Uçuş fiyatlarını internette karşılaştırmalıyız.",
+    "i_need_to_exchange": {
+      "t": "Önce biraz döviz bozdurmam gerekiyor.",
+      "g": [
+        2
+      ]
+    },
+    "don't_forget_to_pack": "Pasaportunu çantana koymayı unutma.",
+    "our_itinerary_includes_three": "Güzergâhımız üç farklı şehri içeriyor.",
+    "we'll_leave_early_to": "Kalabalıktan kaçınmak için erken çıkacağız.",
+    "we_will_rent_a": "Havalimanında bir araba kiralayacağız.",
+    "booking": "rezervasyon",
+    "tourist": "turist",
+    "sightseeing": "gezi",
+    "currency": "döviz",
+    "i'd_like_to_visit": {
+      "t": "Eski şehri ziyaret etmek istiyorum.",
+      "g": [
+        2
+      ]
+    },
+    "our_flight_has_been": "Uçuşumuz yine rötar yaptı.",
+    "we_deserve_some_compensation": "Bu sorun için tazminat hak ediyoruz.",
+    "sorry_but_we_missed": "Üzgünüm ama aktarma uçuşumuzu kaçırdık.",
+    "the_airline_lost_my": "Havayolu şirketi dün bavulumu kaybetti.",
+    "my_bag_arrived_damaged": {
+      "t": "Çantam hasarlı ve ıslak geldi.",
+      "g": [
+        1
+      ]
+    },
+    "i'm_afraid_there's_been": {
+      "t": "Korkarım korkunç bir hata oldu.",
+      "g": [
+        3
+      ]
+    },
+    "complaint": "şikâyet",
+    "refund": "iade",
+    "delayed": "gecikmiş",
+    "cancelled": "iptal edilmiş",
+    "i_would_like_to_make": "Bir şikâyette bulunmak istiyorum.",
+    "the_room_was_dirty": {
+      "t": "Oda kirliydi ve çok gürültülüydü.",
+      "g": [
+        1
+      ]
+    },
+    "excuse_me_the_air": "Affedersiniz, klima çalışmıyor.",
+    "i'd_like_a_refund": {
+      "t": "Bu bilet için iade istiyorum.",
+      "g": [
+        3
+      ]
+    },
+    "our_train_was_cancelled": "Trenimiz hiçbir uyarı olmadan iptal edildi.",
+    "the_hotel_gave_us": "Otel bize yanlış odayı verdi.",
+    "the_service_at_that": "O restorandaki hizmet berbattı.",
+    "we_waited_two_hours": "Otobüs için iki saat bekledik.",
+    "missing": "kayıp",
+    "damaged": "hasarlı",
+    "compensation": "tazminat",
+    "service": "hizmet",
+    "could_you_please_speak": {
+      "t": "Lütfen müdürle konuşabilir misiniz?",
+      "g": [
+        1
+      ]
+    },
+    "every_country_has_its": "Her ülkenin kendi gelenekleri vardır.",
+    "sharing_food_is_a": "Yemek paylaşmak dostluğun bir işaretidir.",
+    "i_love_learning_about": "Diğer yaşam biçimlerini öğrenmeyi seviyorum.",
+    "in_japan_people_bow": "Japonya'da insanlar selamlaşırken eğilir.",
+    "our_ancestors_passed_down": {
+      "t": "Atalarımız bu hikâyeleri bize aktardı.",
+      "g": [
+        0
+      ]
+    },
+    "visitors_should_learn_the": {
+      "t": "Ziyaretçiler yerel gelenekleri öğrenmeli.",
+      "g": [
+        2
+      ]
+    },
+    "tradition": "gelenek",
+    "custom": "âdet",
+    "heritage": "miras",
+    "ancestors": "ata",
+    "it's_polite_to_remove": "Orada ayakkabıları çıkarmak nezakettir.",
+    "my_grandmother_wears_a": {
+      "t": "Büyükannem geleneksel bir elbise giyer.",
+      "g": [
+        1
+      ]
+    },
+    "arabic_hospitality_is_famous": "Arap misafirperverliği dünyaca ünlüdür.",
+    "we_celebrate_this_holiday": {
+      "t": "Bu bayramı her kış kutlarız.",
+      "g": [
+        4
+      ]
+    },
+    "different_cultures_have_different": "Farklı kültürlerin farklı sofra adabı vardır.",
+    "tipping_is_expected_in": "Bazı ülkelerde bahşiş beklenir.",
+    "people_dress_up_for": "İnsanlar burada festival için süslenir.",
+    "music_is_a_big": "Müzik mirasımızın büyük bir parçasıdır.",
+    "costume": "geleneksel kıyafet",
+    "ritual": "ritüel",
+    "greet": "selamlamak",
+    "generous": "cömert",
+    "in_some_cultures_it's": {
+      "t": "Bazı kültürlerde parmakla göstermek kabadır.",
+      "g": [
+        4
+      ]
+    },
+    "i_watched_an_amazing": "Dün gece muhteşem bir film izledim.",
+    "music_can_express_feelings": "Müzik duyguları sözsüz ifade edebilir.",
+    "overall_i_give_it": "Genel olarak dört yıldız veriyorum.",
+    "the_plot_was_clever": "Olay örgüsü zekice ve şaşırtıcıydı.",
+    "the_main_actor_deserves": {
+      "t": "Baş oyuncu bir ödülü hak ediyor.",
+      "g": [
+        4
+      ]
+    },
+    "it_was_a_bit": {
+      "t": "Yine de biraz uzundu.",
+      "g": [
+        3
+      ]
+    },
+    "plot": "olay örgüsü",
+    "actor": "oyuncu",
+    "scene": "sahne",
+    "director": "yönetmen",
+    "in_my_opinion_the": "Bence oyunculuk mükemmeldi.",
+    "the_soundtrack_made_the": {
+      "t": "Film müziği sahneyi unutulmaz yaptı.",
+      "g": [
+        1
+      ]
+    },
+    "i_didn't_enjoy_the": "Sonunu pek beğenmedim.",
+    "the_director_has_made": {
+      "t": "Yönetmen on film çekti.",
+      "g": [
+        0
+      ]
+    },
+    "we_visited_a_modern": "Modern bir sanat galerisini gezdik.",
+    "this_painting_was_created": "Bu tablo 1890'da yapıldı.",
+    "she_plays_the_violin": "Bir orkestrada keman çalıyor.",
+    "i_would_recommend_this": "Bu filmi herkese tavsiye ederim.",
+    "soundtrack": "film müziği",
+    "painting": "tablo",
+    "gallery": "galeri",
+    "review": "eleştiri",
+    "the_special_effects_looked": {
+      "t": "Özel efektler çok gerçekçi görünüyordu.",
+      "g": [
+        3
+      ]
+    },
+    "i_try_to_read": "Yatmadan önce okumaya çalışırım.",
+    "the_ending_of_the": "Hikâyenin sonu beni şaşırttı.",
+    "let's_meet_at_the": "Cumartesi kitapçıda buluşalım.",
+    "this_author_writes_wonderful": "Bu yazar harika macera hikâyeleri yazıyor.",
+    "reading_improves_your_vocabulary": {
+      "t": "Okumak kelime dağarcığını ve hayal gücünü geliştirir.",
+      "g": [
+        1
+      ]
+    },
+    "this_bestseller_has_been": {
+      "t": "Bu çok satan kitap yirmi dile çevrildi.",
+      "g": [
+        6
+      ]
+    },
+    "author": "yazar",
+    "chapter": "bölüm",
+    "character": "karakter",
+    "library": "kütüphane",
+    "the_first_chapter_was": "İlk bölüm biraz yavaştı.",
+    "my_favorite_character_is": {
+      "t": "En sevdiğim karakter cesur bir dedektif.",
+      "g": [
+        5
+      ]
+    },
+    "i_borrow_books_from": "Halk kütüphanesinden kitap ödünç alırım.",
+    "fiction": "kurgu",
+    "she_prefers_fiction_to": {
+      "t": "Kurguyu kurgu dışına göre tercih ediyor.",
+      "g": [
+        4
+      ]
+    },
+    "biographies_teach_us_about": "Biyografiler bize gerçek hayatları öğretir.",
+    "i_couldn't_put_the": "Kitabı elimden bırakamadım.",
+    "i_highlight_important_sentences": "Önemli cümleleri kalemle işaretlerim.",
+    "he_reads_an_ebook": "Trende bir e-kitap okuyor.",
+    "biography": "biyografi",
+    "genre": "tür",
+    "bookstore": "kitapçı",
+    "which_genre_do_you": {
+      "t": "En çok hangi türü seversin?",
+      "g": [
+        3
+      ]
+    },
+    "we_celebrate_eid_with": "Bayramı bütün ailemizle kutlarız.",
+    "we_visit_our_relatives": "Tatillerde akrabalarımızı ziyaret ederiz.",
+    "it_was_the_happiest": "Hayatımın en mutlu kutlamasıydı.",
+    "congratulations_on_your_new": "Yeni işin için tebrikler!",
+    "happy_birthday_i_hope": {
+      "t": "Doğum günün kutlu olsun! Umarım tüm dileklerin gerçek olur.",
+      "g": [
+        6
+      ]
+    },
+    "the_streets_were_full": {
+      "t": "Sokaklar müzik ve kahkaha doluydu.",
+      "g": [
+        3
+      ]
+    },
+    "gift": "hediye",
+    "guests": "misafirler",
+    "decorations": "süslemeler",
+    "fireworks": "havai fişek",
+    "i_received_an_invitation": "Düğününe davetiye aldım.",
+    "the_children_love_opening": {
+      "t": "Çocuklar hediyelerini açmayı sever.",
+      "g": [
+        1
+      ]
+    },
+    "we_decorated_the_house": "Evi renkli ışıklarla süsledik.",
+    "everyone_gathers_for_a": {
+      "t": "Herkes büyük bir aile yemeği için toplanır.",
+      "g": [
+        6
+      ]
+    },
+    "the_fireworks_started_at": "Havai fişekler tam gece yarısı başladı.",
+    "my_mother_cooks_a": "Annem her yıl özel bir ziyafet hazırlar.",
+    "she_baked_a_huge": "Parti için kocaman bir pasta yaptı.",
+    "we_raised_our_glasses": "Kadeh kaldırmak için bardaklarımızı havaya kaldırdık.",
+    "feast": "ziyafet",
+    "congratulations": "tebrikler",
+    "invitation": "davetiye",
+    "toast": "kadeh kaldırma",
+    "people_wear_new_clothes": {
+      "t": "Bu bayramda insanlar yeni kıyafetler giyer.",
+      "g": [
+        4
+      ]
+    },
+    "the_room_is_cleaned": "Oda her sabah temizlenir.",
+    "smoking_is_not_allowed": "Bu binada sigara içmek yasaktır.",
+    "the_keys_were_found": "Anahtarlar kanepenin altında bulundu.",
+    "this_bridge_was_built": "Bu köprü 1932'de inşa edildi.",
+    "dinner_has_already_been": {
+      "t": "Akşam yemeği bizim için zaten hazırlandı.",
+      "g": [
+        5
+      ]
+    },
+    "were_you_invited_to": {
+      "t": "Partiye davet edildin mi?",
+      "g": [
+        1
+      ]
+    },
+    "invented": "icat etti",
+    "discovered": "keşfetti",
+    "produced": "üretti",
+    "painted": "resmetti",
+    "english_is_spoken_all": "İngilizce dünyanın her yerinde konuşulur.",
+    "the_telephone_was_invented": {
+      "t": "Telefon Bell tarafından icat edildi.",
+      "g": [
+        3
+      ]
+    },
+    "my_car_is_being": "Arabam şu anda onarılıyor.",
+    "the_letters_will_be": {
+      "t": "Mektuplar yarın teslim edilecek.",
+      "g": [
+        2
+      ]
+    },
+    "this_cheese_is_produced": "Bu peynir İsviçre'de üretilir.",
+    "the_window_was_broken": "Pencere fırtına tarafından kırıldı.",
+    "the_company_was_founded": "Şirket 1998'de kuruldu.",
+    "the_mona_lisa_was": "Mona Lisa'yı Leonardo resmetti.",
+    "founded": "kurdu",
+    "delivered": "teslim etti",
+    "cleaned": "temizledi",
+    "repaired": "onardı",
+    "many_new_houses_are": {
+      "t": "Burada birçok yeni ev inşa ediliyor.",
+      "g": [
+        0
+      ]
+    },
+    "she_said_she_was": "Çok yorgun olduğunu söyledi.",
+    "she_said_she_had": "Hiç yurtdışında bulunmadığını söyledi.",
+    "they_asked_us_whether": "Yardıma ihtiyacımız olup olmadığını sordular.",
+    "he_told_me_he": "Bana ayrıldığını söyledi.",
+    "they_told_me_they": {
+      "t": "Bana treni kaçırdıklarını söylediler.",
+      "g": [
+        2
+      ]
+    },
+    "he_promised_that_he": {
+      "t": "Beni arayacağına söz verdi.",
+      "g": [
+        2
+      ]
+    },
+    "said": "dedi",
+    "told": "söyledi",
+    "asked": "sordu",
+    "explained": "açıkladı",
+    "they_said_they_had": "Zaten yemek yediklerini söylediler.",
+    "i_asked_her_where": {
+      "t": "Ona nerede oturduğunu sordum.",
+      "g": [
+        2
+      ]
+    },
+    "the_teacher_said_we": "Öğretmen sınav olacağımızı söyledi.",
+    "she_asked_me_if": {
+      "t": "Kahveyi sevip sevmediğimi sordu.",
+      "g": [
+        3
+      ]
+    },
+    "he_said_he_couldn't": "Partiye gelemeyeceğini söyledi.",
+    "my_boss_told_us": "Patronum bize erken bitirmemizi söyledi.",
+    "the_doctor_said_i": "Doktor daha çok dinlenmem gerektiğini söyledi.",
+    "i_asked_him_what": "Ona saatin kaç olduğunu sordum.",
+    "announced": "duyurdu",
+    "admitted": "kabul etti",
+    "promised": "söz verdi",
+    "warned": "uyardı",
+    "she_explained_that_the": {
+      "t": "Dükkânın kapalı olduğunu açıkladı.",
+      "g": [
+        3
+      ]
+    },
+    "i_stayed_home_because": "Hasta olduğum için evde kaldım.",
+    "despite_being_young_she": "Genç olmasına rağmen çok bilge.",
+    "i_was_hungry_so": "Acıkmıştım, bu yüzden sandviç yaptım.",
+    "it_was_raining_however": "Yağmur yağıyordu; yine de dışarı çıktık.",
+    "i_can't_come_because": {
+      "t": "İşim olduğu için gelemiyorum.",
+      "g": [
+        0
+      ]
+    },
+    "although_it_was_late": {
+      "t": "Geç olmasına rağmen konuşmaya devam ettik.",
+      "g": [
+        3
+      ]
+    },
+    "because": "çünkü",
+    "therefore": "bu nedenle",
+    "despite": "karşın",
+    "besides": "ayrıca",
+    "although_he_was_tired": "Yorgun olmasına rağmen çalışmaya devam etti.",
+    "she_studied_hard_so": {
+      "t": "Çok çalıştı, bu yüzden geçti.",
+      "g": [
+        4
+      ]
+    },
+    "despite_the_rain_we": "Yağmura rağmen geziden keyif aldık.",
+    "moreover": "üstelik",
+    "i_like_tea_whereas": {
+      "t": "Ben çayı severim, oysa erkek kardeşim kahveyi tercih eder.",
+      "g": [
+        3
+      ]
+    },
+    "the_hotel_was_cheap": "Otel ucuzdu; üstelik temizdi.",
+    "he_missed_the_bus": "Otobüsü kaçırdı; bu nedenle geç kaldı.",
+    "we_took_a_taxi": "Yağmur yağdığı için taksi tuttuk.",
+    "besides_being_cheap_the": "Ucuz olmasının yanı sıra telefon güvenilir.",
+    "whereas": "oysa",
+    "so": "bu yüzden",
+    "but": "ama",
+    "she_was_nervous_but": {
+      "t": "Gergindi ama net konuştu.",
+      "g": [
+        2
+      ]
+    }
+  }
+}

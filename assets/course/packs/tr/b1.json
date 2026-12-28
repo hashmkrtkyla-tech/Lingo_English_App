@@ -1,0 +1,1250 @@
+{
+  "titles": {
+    "b1_01": "Deneyimlerim",
+    "b1_02": "Hiç...?",
+    "b1_03": "Boyunca ve beri",
+    "b1_04": "Az önce, zaten, henüz",
+    "b1_05": "Hayat hikâyem",
+    "b1_06": "Başarılarım",
+    "b1_07": "Yapıyordum",
+    "b1_08": "Olduğu zaman",
+    "b1_09": "Çocukluk anıları",
+    "b1_10": "Önemli olaylar",
+    "b1_11": "Hikâye anlatmak",
+    "b1_12": "Tahminler",
+    "b1_13": "Kesin planlar",
+    "b1_14": "Sözler ve teklifler",
+    "b1_15": "Kariyer hedeflerim",
+    "b1_16": "On yıl sonra",
+    "b1_17": "Bence",
+    "b1_18": "Katılmak ve katılmamak",
+    "b1_19": "Avantajlar ve dezavantajlar",
+    "b1_20": "İleri karşılaştırmalar",
+    "b1_21": "Tavsiyeler ve öneriler",
+    "b1_22": "Kibar itiraz",
+    "b1_23": "Bu olursa",
+    "b1_24": "Senin yerinde olsam",
+    "b1_25": "Ya olursa...?"
+  },
+  "c": {
+    "i_have_visited_three": "Üç farklı ülkeyi ziyaret ettim.",
+    "they_have_built_a": "Denizin yanında yeni bir ev inşa ettiler.",
+    "i_have_read_this": "Bu kitabı üç kez okudum.",
+    "she_has_learned_to": "İtalyan yemeği pişirmeyi öğrendi.",
+    "my_sister_has_broken": {
+      "t": "Kız kardeşim telefonunu yine kırdı.",
+      "g": [
+        4
+      ]
+    },
+    "our_team_has_won": {
+      "t": "Takımımız birçok önemli ödül kazandı.",
+      "g": [
+        3
+      ]
+    },
+    "visited": "ziyaret etmek",
+    "tried": "denemek",
+    "learned": "öğrenmek",
+    "met": "tanışmak",
+    "we_have_met_many": "Birçok ilginç insanla tanıştık.",
+    "he_has_tried_sushi": {
+      "t": "Birkaç kez suşi denedi.",
+      "g": [
+        2
+      ]
+    },
+    "they_have_seen_that": "O filmi iki kez izlediler.",
+    "i_have_written_a": {
+      "t": "Birkaç kısa hikâye yazdım.",
+      "g": [
+        3
+      ]
+    },
+    "my_brother_has_worked": "Erkek kardeşim üç şirkette çalıştı.",
+    "we_have_eaten_at": "Daha önce o restoranda yemek yedik.",
+    "she_has_taken_many": "Birçok güzel fotoğraf çekti.",
+    "i_have_lost_my": "Bu sabah anahtarlarımı kaybettim.",
+    "seen": "görmek",
+    "eaten": "yemek",
+    "written": "yazmak",
+    "lost": "kaybetmek",
+    "you_have_grown_so": {
+      "t": "Çok büyümüşsün, Sara!",
+      "g": [
+        1
+      ]
+    },
+    "have_you_ever_been": "Hiç Japonya'ya gittin mi?",
+    "my_parents_have_never": "Annemle babam hiç aile yemeğini kaçırmadı.",
+    "she_has_been_to": "İki kez İspanya'ya gitti.",
+    "yes_i_have_been": "Evet, bir kez oraya gittim.",
+    "we_have_never_met": {
+      "t": "Ailenle daha önce hiç tanışmadık.",
+      "g": [
+        0
+      ]
+    },
+    "i_have_never_been": {
+      "t": "Daha önce hiç bu kadar yorgun olmadım.",
+      "g": [
+        5
+      ]
+    },
+    "ever": "hiç",
+    "never": "asla",
+    "before": "daha önce",
+    "once": "bir kez",
+    "no_i_have_never": "Hayır, hiç yurtdışında bulunmadım.",
+    "have_you_ever_eaten": {
+      "t": "Hiç Hint yemeği yedin mi?",
+      "g": [
+        1
+      ]
+    },
+    "she_has_never_flown": "Hiç uçakla seyahat etmedi.",
+    "have_they_ever_climbed": {
+      "t": "Hiç yüksek bir dağa tırmandılar mı?",
+      "g": [
+        3
+      ]
+    },
+    "i_have_never_seen": "Hayatımda hiç kar görmedim.",
+    "has_he_ever_driven": "Hiç büyük bir kamyon kullandı mı?",
+    "have_you_ever_spoken": "Hiç ünlü biriyle konuştun mu?",
+    "have_you_ever_lost": "Hiç pasaportunu kaybettin mi?",
+    "twice": "iki kez",
+    "flown": "uçmak",
+    "climbed": "tırmanmak",
+    "driven": "sürmek",
+    "yes_i_have_and": {
+      "t": "Evet, ve çok korkunçtu.",
+      "g": [
+        3
+      ]
+    },
+    "i_have_lived_here": "Beş yıldır burada yaşıyorum.",
+    "how_long_have_you": "Ne zamandır Kahire'de yaşıyorsun?",
+    "i_have_been_awake": "Saat beşten beri uyanığım.",
+    "she_has_worked_here": "Ocak'tan beri burada çalışıyor.",
+    "we_have_waited_for": {
+      "t": "Bir saattir otobüsü bekliyoruz.",
+      "g": [
+        3
+      ]
+    },
+    "our_teacher_has_been": {
+      "t": "Öğretmenimiz pazartesiden beri hasta.",
+      "g": [
+        3
+      ]
+    },
+    "for": "boyunca",
+    "since": "beri",
+    "hours": "saat",
+    "weeks": "hafta",
+    "we_have_known_each": "Birbirimizi çok uzun zamandır tanıyoruz.",
+    "he_has_studied_english": {
+      "t": "Geçen yıldan beri İngilizce öğreniyor.",
+      "g": [
+        4
+      ]
+    },
+    "they_have_been_married": "Yirmi yıldır evliler.",
+    "i_have_had_this": {
+      "t": "Bu telefonu 2022'den beri kullanıyorum.",
+      "g": [
+        1
+      ]
+    },
+    "it_has_rained_for": "Üç gündür yağmur yağıyor.",
+    "my_father_has_been": "Babam 1995'ten beri doktor.",
+    "they_have_played_football": "Çocukluktan beri birlikte futbol oynuyorlar.",
+    "she_has_lived_alone": "Kız kardeşi gittiğinden beri yalnız yaşıyor.",
+    "years": "yıl",
+    "months": "ay",
+    "monday": "pazartesi",
+    "childhood": "çocukluk",
+    "i_have_not_seen": {
+      "t": "Onu aylardır görmedim.",
+      "g": [
+        2
+      ]
+    },
+    "i_have_just_finished": "Ödevimi az önce bitirdim.",
+    "have_you_packed_your": "Valizini hazırladın mı?",
+    "he_has_just_gone": "Öğle yemeğine az önce çıktı.",
+    "she_has_already_left": {
+      "t": "Ofisten zaten ayrıldı.",
+      "g": [
+        2
+      ]
+    },
+    "has_the_film_started": {
+      "t": "Film başladı mı?",
+      "g": [
+        0
+      ]
+    },
+    "she_hasn't_answered_my": {
+      "t": "Mesajıma henüz cevap vermedi.",
+      "g": [
+        2
+      ]
+    },
+    "just": "az önce",
+    "already": "zaten",
+    "yet": "henüz",
+    "still": "hâlâ",
+    "have_you_called_your": "Annene henüz telefon ettin mi?",
+    "we_have_not_eaten": {
+      "t": "Henüz akşam yemeğini yemedik.",
+      "g": [
+        2
+      ]
+    },
+    "the_train_has_just": "Tren iki numaralı perona az önce geldi.",
+    "he_has_already_booked": {
+      "t": "Otel odasını zaten ayırttı.",
+      "g": [
+        3
+      ]
+    },
+    "i_haven't_read_the": "Bugün haberleri henüz okumadım.",
+    "they_have_just_started": "Yeni bir iş az önce kurdular.",
+    "we_have_already_seen": "Bütün odaları zaten gördük.",
+    "my_friends_have_already": "Arkadaşlarım hesabı zaten ödedi.",
+    "finished": "bitirmek",
+    "arrived": "varmak",
+    "left": "ayrılmak",
+    "started": "başlamak",
+    "i_have_just_heard": {
+      "t": "Az önce harika haberler duydum.",
+      "g": [
+        2
+      ]
+    },
+    "i_was_born_in": "Küçük bir köyde doğdum.",
+    "when_did_you_start": "İngilizce öğrenmeye ne zaman başladın?",
+    "i_have_learned_a": "Kendim hakkında çok şey öğrendim.",
+    "we_moved_to_the": "2010'da şehre taşındık.",
+    "i_have_traveled_to": {
+      "t": "O zamandan beri birçok ülkeye seyahat ettim.",
+      "g": [
+        4
+      ]
+    },
+    "they_bought_this_house": {
+      "t": "Bu evi 2015'te satın aldılar.",
+      "g": [
+        3
+      ]
+    },
+    "born": "doğmak",
+    "moved": "taşınmak",
+    "graduated": "mezun olmak",
+    "married": "evlenmek",
+    "i_have_lived_here_x": "O yıldan beri burada yaşıyorum.",
+    "she_graduated_from_university": {
+      "t": "Üç yıl önce üniversiteden mezun oldu.",
+      "g": [
+        4
+      ]
+    },
+    "she_has_worked_as": "O zamandan beri hemşire olarak çalışıyor.",
+    "i_met_my_husband": {
+      "t": "Kocamla yirmi yaşındayken tanıştım.",
+      "g": [
+        0
+      ]
+    },
+    "we_have_been_married": "Sekiz yıldır evliyiz.",
+    "last_summer_i_traveled": "Geçen yaz tek başıma Türkiye'ye gittim.",
+    "they_have_repaired_the": "Çatıyı şimdiden iki kez onardılar.",
+    "he_lost_his_job": "İki yıl önce işini kaybetti.",
+    "yesterday": "dün",
+    "recently": "yakın zamanda",
+    "ago": "önce",
+    "he_has_found_a": {
+      "t": "Yakın zamanda daha iyi bir iş buldu.",
+      "g": [
+        6
+      ]
+    },
+    "i_have_passed_my": "Sürücü sınavını geçtim.",
+    "my_students_have_improved": "Öğrencilerim İngilizcelerini çok geliştirdi.",
+    "they_have_won_first": "Yarışmada birincilik ödülünü kazandılar.",
+    "she_has_finished_her": "Üniversite eğitimini tamamladı.",
+    "i_have_learned_to": {
+      "t": "Gitar çalmayı öğrendim.",
+      "g": [
+        0
+      ]
+    },
+    "she_has_published_her": {
+      "t": "İlk romanını yayımladı.",
+      "g": [
+        1
+      ]
+    },
+    "passed": "geçmek",
+    "won": "kazanmak",
+    "achieved": "başarmak",
+    "completed": "tamamlamak",
+    "we_have_completed_the": "Projeyi zamanında tamamladık.",
+    "he_has_achieved_all": {
+      "t": "Bütün hedeflerine ulaştı.",
+      "g": [
+        2
+      ]
+    },
+    "i_am_proud_of": "Yaptığım şeyle gurur duyuyorum.",
+    "my_team_has_finally": {
+      "t": "Takımım sonunda zirveye ulaştı.",
+      "g": [
+        1
+      ]
+    },
+    "she_has_run_three": "Şimdiye kadar üç maraton koştu.",
+    "they_have_raised_money": "Bir hastane için para topladılar.",
+    "i_have_never_given": "Hayallerimden asla vazgeçmedim.",
+    "he_has_become_the": "Burada en iyi oyuncu oldu.",
+    "proud": "gururlu",
+    "prize": "ödül",
+    "degree": "diploma",
+    "finally": "sonunda",
+    "we_have_saved_enough": {
+      "t": "Seyahat için yeterince para biriktirdik.",
+      "g": [
+        2
+      ]
+    },
+    "i_was_sleeping_at": "Dün gece yarısı uyuyordum.",
+    "who_was_he_talking": "Telefonda kiminle konuşuyordu?",
+    "i_was_thinking_about": "Bu sabah seni düşünüyordum.",
+    "what_were_you_doing": "Dün saat sekizde ne yapıyordun?",
+    "were_you_studying_all": {
+      "t": "Bütün gece sınav için mi çalışıyordun?",
+      "g": [
+        2
+      ]
+    },
+    "she_was_wearing_a": {
+      "t": "Güzel kırmızı bir elbise giyiyordu.",
+      "g": [
+        3
+      ]
+    },
+    "sleeping": "uyumak",
+    "cooking": "yemek pişirmek",
+    "waiting": "beklemek",
+    "watching": "izlemek",
+    "she_was_cooking_dinner": {
+      "t": "Konukları için akşam yemeği pişiriyordu.",
+      "g": [
+        4
+      ]
+    },
+    "they_were_watching_a": {
+      "t": "Evde bir film izliyorlardı.",
+      "g": [
+        3
+      ]
+    },
+    "it_was_raining_all": "Dün öğleden sonra boyunca yağmur yağıyordu.",
+    "we_were_waiting_for": {
+      "t": "Otobüsü birlikte bekliyorduk.",
+      "g": [
+        2
+      ]
+    },
+    "he_was_driving_too": "Otoyolda çok hızlı araba kullanıyordu.",
+    "i_wasn't_listening_to": "Öğretmeni dikkatle dinlemiyordum.",
+    "we_were_playing_cards": "Gece yarısına kadar iskambil oynuyorduk.",
+    "the_children_were_laughing": "Çocuklar bahçede gülüyordu.",
+    "driving": "araba sürmek",
+    "studying": "ders çalışmak",
+    "laughing": "gülmek",
+    "thinking": "düşünmek",
+    "my_parents_were_traveling": {
+      "t": "Annemle babam geçen ay İtalya'da geziyordu.",
+      "g": [
+        5
+      ]
+    },
+    "i_was_sleeping_when": "Sen aradığında uyuyordum.",
+    "the_baby_woke_up": "Ben yemek yaparken bebek uyandı.",
+    "what_were_you_doing_when": "Seni aradığımda ne yapıyordun?",
+    "she_was_cooking_while": "O yemek yaparken, o kitap okuyordu.",
+    "they_were_laughing_when": {
+      "t": "Öğretmen içeri girdiğinde gülüyorlardı.",
+      "g": [
+        0
+      ]
+    },
+    "when_he_heard_the": {
+      "t": "Haberi duyduğunda ağladı.",
+      "g": [
+        0
+      ]
+    },
+    "when": "olduğunda",
+    "while": "iken",
+    "suddenly": "aniden",
+    "then": "sonra",
+    "when_i_arrived_they": "Ben vardığımda zaten yemek yiyorlardı.",
+    "the_phone_rang_while": {
+      "t": "Akşam yemeği yerken telefon çaldı.",
+      "g": [
+        4
+      ]
+    },
+    "suddenly_the_lights_went": "Aniden ışıklar söndü.",
+    "after": "ardından",
+    "he_fell_while_he": {
+      "t": "Bir ağaca tırmanırken düştü.",
+      "g": [
+        2
+      ]
+    },
+    "when_the_rain_stopped": "Yağmur dinince dışarı çıktık.",
+    "i_met_my_best": "En iyi arkadaşımla yurtdışında okurken tanıştık.",
+    "we_were_walking_home": "Yağmur başladığında eve yürüyorduk.",
+    "she_was_crossing_the": "Bu olduğunda caddeyi geçiyordu.",
+    "later": "daha sonra",
+    "during": "sırasında",
+    "until": "kadar",
+    "while_i_was_waiting": {
+      "t": "Beklerken bir dergi okudum.",
+      "g": [
+        2
+      ]
+    },
+    "i_used_to_play": "Eskiden her gün dışarıda oynardım.",
+    "he_used_to_wear": "Çocukken gözlük takardı.",
+    "i_miss_the_way": "Eskiden yaşadığımız şekli özlüyorum.",
+    "we_used_to_visit": "Büyükanne ve büyükbabamızı sık sık ziyaret ederdik.",
+    "i_used_to_hate": {
+      "t": "Eskiden erken kalkmaktan nefret ederdim.",
+      "g": [
+        3
+      ]
+    },
+    "we_used_to_swim": {
+      "t": "Eskiden nehirde yüzerdik.",
+      "g": [
+        1
+      ]
+    },
+    "used": "eskiden",
+    "memories": "anılar",
+    "grandparents": "büyükanne ve büyükbaba",
+    "toys": "oyuncaklar",
+    "she_used_to_be": "Eskiden köpeklerden korkardı.",
+    "he_didn't_use_to": {
+      "t": "Eskiden sebzeleri sevmezdi.",
+      "g": [
+        1
+      ]
+    },
+    "did_you_use_to": "Eskiden okula yürüyerek gider miydin?",
+    "we_used_to_live": {
+      "t": "Eskiden küçük bir köyde yaşardık.",
+      "g": [
+        3
+      ]
+    },
+    "my_father_used_to": "Babam bize eskiden hikâyeler anlatırdı.",
+    "they_used_to_collect": "Eskiden eski paralar toplarlardı.",
+    "our_neighbors_used_to": "Komşularımız bize eskiden şeker verirdi.",
+    "there_used_to_be": "Eskiden burada bir park vardı.",
+    "neighborhood": "mahalle",
+    "school": "okul",
+    "summer": "yaz",
+    "she_used_to_cry": {
+      "t": "İlk gün ağlardı.",
+      "g": [
+        2
+      ]
+    },
+    "my_sister_got_married": "Kız kardeşim geçen yıl evlendi.",
+    "my_first_day_at": "İş yerindeki ilk günüm heyecan vericiydi.",
+    "we_took_many_photos": "Partide birçok fotoğraf çektik.",
+    "the_wedding_was_held": "Düğün deniz kenarında yapıldı.",
+    "they_celebrated_their_anniversary": {
+      "t": "Yıl dönümlerini bir restoranda kutladılar.",
+      "g": [
+        1
+      ]
+    },
+    "he_became_a_father": {
+      "t": "İki yıl önce baba oldu.",
+      "g": [
+        3
+      ]
+    },
+    "wedding": "düğün",
+    "birthday": "doğum günü",
+    "graduation": "mezuniyet",
+    "festival": "festival",
+    "we_celebrated_my_graduation": "Mezuniyetimi ailemle kutladık.",
+    "it_was_the_most": {
+      "t": "Şimdiye kadarki en unutulmaz gündü.",
+      "g": [
+        3
+      ]
+    },
+    "my_grandfather_died_when": "Dedem ben on yaşındayken öldü.",
+    "we_moved_to_a": {
+      "t": "2018'de yeni bir ülkeye taşındık.",
+      "g": [
+        3
+      ]
+    },
+    "she_won_an_important": "Geçen bahar önemli bir ödül kazandı.",
+    "the_festival_takes_place": "Festival her sonbahar yapılıyor.",
+    "hundreds_of_people_attended": "Yüzlerce kişi konsere katıldı.",
+    "i_will_never_forget": "O günü asla unutmayacağım.",
+    "anniversary": "yıl dönümü",
+    "ceremony": "tören",
+    "memorable": "unutulmaz",
+    "celebrated": "kutlamak",
+    "the_ceremony_started_at": {
+      "t": "Tören saat altıda başladı.",
+      "g": [
+        0
+      ]
+    },
+    "first_i_woke_up": "Önce uyandım ve kahve yaptım.",
+    "let_me_tell_you": "Sana dün ne olduğunu anlatayım.",
+    "it_was_the_strangest": "Hayatımın en garip günüydü.",
+    "then_i_walked_to": "Sonra otobüs durağına yürüdüm.",
+    "the_king_was_surprised": {
+      "t": "Kral şaşırmıştı ve biraz korkmuştu.",
+      "g": [
+        1
+      ]
+    },
+    "in_the_end_everyone": {
+      "t": "Sonunda herkes mutluydu.",
+      "g": [
+        1
+      ]
+    },
+    "first": "ilk olarak",
+    "next": "bundan sonra",
+    "next_i_realized_i": "Sonra cüzdanımı unuttuğumu fark ettim.",
+    "i_ran_back_home": {
+      "t": "Eve olabildiğince hızlı koştum.",
+      "g": [
+        3
+      ]
+    },
+    "finally_i_caught_the": "Sonunda otobüse tam zamanında yetiştim.",
+    "once_upon_a_time": {
+      "t": "Bir varmış, bir yokmuş, bir kral varmış.",
+      "g": [
+        5
+      ]
+    },
+    "he_lived_alone_in": "Kocaman bir şatoda yalnız yaşıyordu.",
+    "one_day_a_stranger": "Bir gün bir yabancı kapıyı çaldı.",
+    "that_story_always_makes": "Bu hikâye çocuklarımı hep güldürür.",
+    "after_a_long_talk": "Uzun bir sohbetten sonra iyi arkadaş oldular.",
+    "story": "hikâye",
+    "beginning": "başlangıç",
+    "ending": "son",
+    "they_traveled_together_to": {
+      "t": "Birlikte birçok uzak diyarı gezdiler.",
+      "g": [
+        2
+      ]
+    },
+    "i_think_it_will": {
+      "t": "Bence yarın yağmur yağacak.",
+      "g": [
+        2
+      ]
+    },
+    "in_the_future_people": "Gelecekte insanlar daha uzun yaşayacak.",
+    "she_is_going_to": "Mayıs'ta bir bebeği olacak.",
+    "look_at_those_clouds": "Şu bulutlara bak, yağmur yağacak.",
+    "i'm_sure_you_will": {
+      "t": "Eminim bu filmi çok seveceksin.",
+      "g": [
+        2
+      ]
+    },
+    "our_team_is_going": {
+      "t": "Takımımız bugün kazanacak.",
+      "g": [
+        2
+      ]
+    },
+    "probably": "muhtemelen",
+    "maybe": "belki",
+    "certainly": "kesinlikle",
+    "soon": "yakında",
+    "she_will_probably_pass": "Muhtemelen sınavı kolayca geçecek.",
+    "i_think_technology_will": {
+      "t": "Bence teknoloji hayatımızı değiştirecek.",
+      "g": [
+        1
+      ]
+    },
+    "he_is_going_to": "Yakında baba olacak.",
+    "tomorrow": "yarın",
+    "we_won't_arrive_before": {
+      "t": "Saat dokuzdan önce varmayacağız.",
+      "g": [
+        3
+      ]
+    },
+    "maybe_they_will_move": "Belki başka bir şehre taşınacaklar.",
+    "be_careful_the_baby": "Dikkat et, bebek düşecek!",
+    "i_don't_think_he": "Gelmeyeceğini düşünüyorum.",
+    "prices_will_certainly_go": "Fiyatlar gelecek yıl kesinlikle artacak.",
+    "future": "gelecek",
+    "tonight": "bu gece",
+    "expect": "ummak",
+    "do_you_think_it": {
+      "t": "Sence bu gece kar yağacak mı?",
+      "g": [
+        3
+      ]
+    },
+    "i'm_meeting_my_manager": "Yarın saat onda müdürümle buluşuyorum.",
+    "is_he_picking_you": "Öğlen seni alacak mı?",
+    "i'm_not_doing_anything": "Yarın akşam özel bir şey yapmıyorum.",
+    "we_are_flying_to": "Cuma günü Dubai'ye uçuyoruz.",
+    "are_you_working_on": {
+      "t": "Cumartesi çalışıyor musun?",
+      "g": [
+        1
+      ]
+    },
+    "she's_starting_her_new": {
+      "t": "Pazartesi yeni işine başlıyor.",
+      "g": [
+        3
+      ]
+    },
+    "appointment": "randevu",
+    "meeting": "toplantı",
+    "flight": "uçuş",
+    "weekend": "hafta sonu",
+    "she's_seeing_the_dentist": "Bu öğleden sonra diş hekimine gidiyor.",
+    "what_are_you_doing": {
+      "t": "Bu hafta sonu ne yapıyorsun?",
+      "g": [
+        1
+      ]
+    },
+    "they_are_getting_married": "Haziranda evleniyorlar.",
+    "i'm_having_dinner_with": {
+      "t": "Bu akşam arkadaşlarla yemek yiyorum.",
+      "g": [
+        3
+      ]
+    },
+    "he_isn't_coming_to": "Partiye gelmiyor.",
+    "we_are_moving_to": "Daha büyük bir eve taşınıyoruz.",
+    "we're_visiting_the_museum": "Öğretmenimizle müzeyi geziyoruz.",
+    "my_parents_are_arriving": "Annemle babam pazartesi sabahı geliyor.",
+    "tickets": "biletler",
+    "dentist": "diş hekimi",
+    "party": "parti",
+    "plans": "planlar",
+    "i've_booked_the_tickets": {
+      "t": "Önümüzdeki pazar için biletleri ayırttım.",
+      "g": [
+        3
+      ]
+    },
+    "i_promise_i_will": {
+      "t": "Bu akşam seni arayacağıma söz veriyorum.",
+      "g": [
+        4
+      ]
+    },
+    "you_can_trust_me": "Bana güvenebilirsin, unutmayacağım.",
+    "i'll_give_you_my": "Cumaya kadar sana cevabımı vereceğim.",
+    "i'll_help_you_with": "Ödevinde sana yardım edeceğim.",
+    "i'll_pay_for_dinner": {
+      "t": "Bu sefer akşam yemeğini ben ödeyeceğim.",
+      "g": [
+        5
+      ]
+    },
+    "let_me_repair_your": {
+      "t": "Bu hafta sonu bisikletini onarayım.",
+      "g": [
+        4
+      ]
+    },
+    "promise": "söz",
+    "offer": "teklif",
+    "help": "yardım etmek",
+    "carry": "taşımak",
+    "shall_i_open_the": "Senin için pencereyi açayım mı?",
+    "don't_worry_i'll_carry": {
+      "t": "Merak etme, çantalarını ben taşırım.",
+      "g": [
+        4
+      ]
+    },
+    "i_will_never_tell": "Sırrını asla kimseye söylemeyeceğim.",
+    "we'll_pick_you_up": {
+      "t": "Seni havalimanından alacağız.",
+      "g": [
+        1
+      ]
+    },
+    "i_promise_i_won't": "Bir daha geç kalmayacağıma söz veriyorum.",
+    "would_you_like_some": "Biraz çay ya da kahve ister misin?",
+    "i'll_do_the_dishes": "Sen yemek yaparsan bulaşıkları ben yıkarım.",
+    "can_i_give_you": "Seni eve bırakayım mı?",
+    "repair": "onarmak",
+    "return": "geri vermek",
+    "secret": "sır",
+    "trust": "güvenmek",
+    "i'll_return_your_book": {
+      "t": "Kitabını pazartesi geri vereceğim.",
+      "g": [
+        2
+      ]
+    },
+    "my_main_goal_is": "Ana hedefim doktor olmak.",
+    "to_succeed_you_must": "Başarılı olmak için öğrenmeyi asla bırakmamalısın.",
+    "i'd_like_to_start": "Kendi işimi kurmak istiyorum.",
+    "i_want_to_build": "Başarılı bir kariyer yapmak istiyorum.",
+    "i_hope_to_earn": {
+      "t": "Daha iyi bir maaş almayı umuyorum.",
+      "g": [
+        3
+      ]
+    },
+    "i_intend_to_learn": {
+      "t": "Üç dil öğrenmeyi düşünüyorum.",
+      "g": [
+        1
+      ]
+    },
+    "career": "kariyer",
+    "goal": "hedef",
+    "promotion": "terfi",
+    "salary": "maaş",
+    "she_hopes_to_get": "Yakında terfi almayı umuyor.",
+    "i'm_planning_to_study": {
+      "t": "Gelecek yıl işletme okumayı planlıyorum.",
+      "g": [
+        2
+      ]
+    },
+    "he_dreams_of_opening": "Kendi şirketini açmayı hayal ediyor.",
+    "i_need_to_improve": {
+      "t": "Bilgisayar becerilerimi geliştirmem gerekiyor.",
+      "g": [
+        1
+      ]
+    },
+    "she_would_like_to": "Bir gün yurtdışında çalışmak istiyor.",
+    "my_dream_job_is": "Hayalimdeki iş pilot olmak.",
+    "she_is_working_hard": "Hedeflerine ulaşmak için çok çalışıyor.",
+    "we_aim_to_finish": "Projeyi erken bitirmeyi hedefliyoruz.",
+    "experience": "deneyim",
+    "skills": "beceriler",
+    "company": "şirket",
+    "dream": "hayal",
+    "he_is_looking_for": {
+      "t": "Daha fazla iş deneyimi arıyor.",
+      "g": [
+        3
+      ]
+    },
+    "in_ten_years_i": "On yıl sonra otuz yaşında olacağım.",
+    "i_will_not_be": "Başarısızlıktan korkmayacağım.",
+    "in_a_decade_everything": "On yıl içinde her şey farklı görünecek.",
+    "hopefully_i_will_own": "Umarım küçük bir fırınım olur.",
+    "i_hope_i_will": {
+      "t": "Umarım hâlâ sağlıklı olurum.",
+      "g": [
+        2
+      ]
+    },
+    "robots_will_probably_do": {
+      "t": "Robotlar muhtemelen ev işlerinin çoğunu yapacak.",
+      "g": [
+        3
+      ]
+    },
+    "decade": "on yıl",
+    "hopefully": "umarım",
+    "retire": "emekli olmak",
+    "wealthy": "zengin",
+    "by_then_i_will": "O zamana kadar üniversiteyi bitirmiş olacağım.",
+    "my_children_will_be": {
+      "t": "O zamana kadar çocuklarım ergen olacak.",
+      "g": [
+        4
+      ]
+    },
+    "i_imagine_i_will": "Sanırım yurtdışında yaşıyor olacağım.",
+    "she_will_probably_be": {
+      "t": "Muhtemelen mühendis olarak çalışıyor olacak.",
+      "g": [
+        1
+      ]
+    },
+    "cities_will_be_cleaner": "Şehirler daha temiz ve çok daha sessiz olacak.",
+    "we_will_travel_by": "Bir gün uçan arabalarla seyahat edeceğiz.",
+    "will_you_still_live": "Hâlâ bu şehirde yaşıyor olacak mısın?",
+    "my_parents_will_have": "O zamana kadar annemle babam emekli olmuş olacak.",
+    "healthy": "sağlıklı",
+    "settled": "yerleşik",
+    "imagine": "gözünde canlandırmak",
+    "someday": "bir gün",
+    "i_will_have_saved": {
+      "t": "Seyahat için yeterli para biriktirmiş olacağım.",
+      "g": [
+        4
+      ]
+    },
+    "in_my_opinion_learning": "Bence dil öğrenmek önemli.",
+    "i_strongly_believe_honesty": "Dürüstlüğün en iyi politika olduğuna kesinlikle inanıyorum.",
+    "if_you_ask_me": "Bana sorarsan harika bir fikir.",
+    "i_believe_children_should": "Bence çocuklar her gün okumalı.",
+    "it_seems_to_me": {
+      "t": "Bana göre haklı görünüyor.",
+      "g": [
+        3
+      ]
+    },
+    "i'm_not_sure_but": {
+      "t": "Emin değilim ama öyle sanıyorum.",
+      "g": [
+        0
+      ]
+    },
+    "opinion": "fikir",
+    "believe": "inanmak",
+    "honestly": "dürüstçe",
+    "personally": "kişisel olarak",
+    "personally_i_prefer_studying": "Kişisel olarak sabahları çalışmayı tercih ederim.",
+    "as_far_as_i'm": {
+      "t": "Bana kalırsa çok pahalı.",
+      "g": [
+        3
+      ]
+    },
+    "i_think_the_film": "Bence film biraz sıkıcıydı.",
+    "to_be_honest_i": {
+      "t": "Dürüst olmak gerekirse acılı yemeği sevmem.",
+      "g": [
+        3
+      ]
+    },
+    "from_my_point_of": "Bana göre egzersiz şart.",
+    "i_feel_that_people": "İnsanların çevrimiçi çok fazla zaman harcadığını hissediyorum.",
+    "in_my_view_public": "Bence toplu taşıma daha ucuz olmalı.",
+    "i'm_convinced_that_this": "Bu planın işe yarayacağına ikna oldum.",
+    "important": "önemli",
+    "true": "doğru",
+    "wrong": "yanlış",
+    "view": "bakış açısı",
+    "what_is_your_opinion": {
+      "t": "Sosyal medya hakkındaki fikrin ne?",
+      "g": [
+        3
+      ]
+    },
+    "i_completely_agree_with": "Bu konuda seninle tamamen aynı fikirdeyim.",
+    "i_couldn't_agree_more": "Fikrine daha fazla katılamazdım.",
+    "sorry_but_i_see": "Üzgünüm ama ben farklı görüyorum.",
+    "that's_exactly_what_i": "Tam da bunu düşünüyordum.",
+    "neither_do_i_i": {
+      "t": "Ben de. Aynı şeyi hissediyorum.",
+      "g": [
+        3
+      ]
+    },
+    "we'll_have_to_agree": {
+      "t": "Farklı düşünmeye razı olmamız gerekecek.",
+      "g": [
+        2
+      ]
+    },
+    "agree": "katılmak",
+    "disagree": "katılmamak",
+    "exactly": "tam olarak",
+    "absolutely": "tamamen",
+    "i'm_afraid_i_don't": "Korkarım buna katılmıyorum.",
+    "you_have_a_good": {
+      "t": "Orada haklı bir noktan var.",
+      "g": [
+        3
+      ]
+    },
+    "i_see_what_you": "Ne demek istediğini anlıyorum ama katılmıyorum.",
+    "i_partly_agree_but": {
+      "t": "Kısmen katılıyorum ama o kadar basit değil.",
+      "g": [
+        0
+      ]
+    },
+    "absolutely_that's_a_brilliant": "Kesinlikle! Bu harika bir fikir.",
+    "i_don't_think_that's": "Bunun tamamen doğru olduğunu sanmıyorum.",
+    "that_may_be_true": "Doğru olabilir ama maliyetleri düşün.",
+    "you're_right_i_hadn't": "Haklısın, bunu düşünmemiştim.",
+    "partly": "kısmen",
+    "point": "nokta",
+    "argue": "tartışmak",
+    "convince": "ikna etmek",
+    "i'd_say_the_opposite": {
+      "t": "Aslında ben tam tersini söylerdim.",
+      "g": [
+        4
+      ]
+    },
+    "one_advantage_is_that": "Bir avantajı zaman kazandırması.",
+    "studying_abroad_is_expensive": "Yurtdışında okumak pahalı ama buna değer.",
+    "weighing_the_pros_and": "Artıları ve eksileri tartmak zaman alır.",
+    "a_big_disadvantage_is": "Büyük bir dezavantaj yüksek maliyet.",
+    "living_in_a_city": {
+      "t": "Şehirde yaşamanın birkaç avantajı var.",
+      "g": [
+        3
+      ]
+    },
+    "the_biggest_benefit_is": {
+      "t": "En büyük fayda yeni insanlarla tanışmak.",
+      "g": [
+        5
+      ]
+    },
+    "advantage": "avantaj",
+    "disadvantage": "dezavantaj",
+    "benefit": "fayda",
+    "drawback": "olumsuz yön",
+    "working_from_home_has": "Evden çalışmanın birçok faydası var.",
+    "on_the_other_hand": {
+      "t": "Öte yandan yalnız olabilir.",
+      "g": [
+        2
+      ]
+    },
+    "cars_are_convenient_but": "Arabalar elverişli ama havayı kirletiyor.",
+    "the_main_drawback_is": {
+      "t": "Asıl olumsuz yön uzun bekleme süresi.",
+      "g": [
+        4
+      ]
+    },
+    "online_shopping_is_quick": "Çevrimiçi alışveriş hızlı ve kolay.",
+    "however_you_cannot_touch": "Ancak ürünlere dokunamazsın.",
+    "a_disadvantage_of_the": "Planın bir dezavantajı gürültü.",
+    "there_is_always_a": "Başarısızlık riski her zaman vardır.",
+    "cost": "maliyet",
+    "convenient": "elverişli",
+    "risk": "risk",
+    "quick": "hızlı",
+    "public_transport_is_cheaper": {
+      "t": "Toplu taşıma, araba sahibi olmaktan daha ucuz.",
+      "g": [
+        3
+      ]
+    },
+    "this_bag_is_as": "Bu çanta şu kadar ağır.",
+    "my_phone_is_slightly": "Benim telefonum seninkinden biraz daha ucuz.",
+    "nobody_is_as_patient": "Kimse annem kadar sabırlı değil.",
+    "she_isn't_as_tall": "Erkek kardeşi kadar uzun değil.",
+    "it's_the_least_expensive": {
+      "t": "Şehrin en ucuz oteli.",
+      "g": [
+        0
+      ]
+    },
+    "the_harder_we_work": {
+      "t": "Ne kadar çok çalışırsak, o kadar erken bitiririz.",
+      "g": [
+        6
+      ]
+    },
+    "equal": "eşit",
+    "same": "aynı",
+    "different": "farklı",
+    "similar": "benzer",
+    "the_more_i_practice": "Ne kadar çok pratik yaparsam o kadar iyi olurum.",
+    "the_earlier_you_leave": {
+      "t": "Ne kadar erken çıkarsan, o kadar hızlı varırsın.",
+      "g": [
+        6
+      ]
+    },
+    "the_more_you_read": "Ne kadar çok okursan, o kadar çok öğrenirsin.",
+    "this_test_was_much": {
+      "t": "Bu test sonuncudan çok daha zordu.",
+      "g": [
+        5
+      ]
+    },
+    "cairo_is_not_nearly": "Kahire Moskova kadar soğuk değil.",
+    "he_drives_more_carefully": "Babasından daha dikkatli araba kullanıyor.",
+    "life_here_is_twice": "Burada hayat eskisinin iki katı pahalı.",
+    "this_is_by_far": "Burası açık ara buradaki en iyi restoran.",
+    "more": "daha fazla",
+    "less": "daha az",
+    "most": "en çok",
+    "least": "en az",
+    "her_english_is_getting": {
+      "t": "İngilizcesi gittikçe düzeliyor.",
+      "g": [
+        2
+      ]
+    },
+    "you_should_drink_more": "Her gün daha fazla su içmelisin.",
+    "you'd_better_not_drive": "Yorgunken araba kullanmasan iyi olur.",
+    "should_i_take_the": "Trene mi otobüse mi bineyim?",
+    "you'd_better_take_an": "Bugün şemsiye alsan iyi olur.",
+    "you_ought_to_apologize": {
+      "t": "Ondan özür dilemelisin.",
+      "g": [
+        1
+      ]
+    },
+    "my_advice_is_to": {
+      "t": "Tavsiyem erken başlamandır.",
+      "g": [
+        0
+      ]
+    },
+    "advice": "tavsiye",
+    "suggest": "önermek",
+    "recommend": "tavsiye etmek",
+    "should": "gerekmek",
+    "i_suggest_we_leave": "Trafikten önce çıkmamızı öneriyorum.",
+    "why_don't_you_talk": {
+      "t": "Neden öğretmeninle konuşmuyorsun?",
+      "g": [
+        2
+      ]
+    },
+    "you_shouldn't_stay_up": "O kadar geç saatlere kadar uyanık kalmamalısın.",
+    "you_had_better_see": {
+      "t": "Yakında bir doktora görünsen iyi olur.",
+      "g": [
+        2
+      ]
+    },
+    "how_about_trying_a": "Farklı bir restoran denesek nasıl olur?",
+    "i_recommend_reading_this": "Önce bu kitabı okumanı tavsiye ederim.",
+    "maybe_you_could_ask": "Belki komşularından yardım isteyebilirsin.",
+    "let's_take_a_short": "Şimdi kısa bir mola verelim.",
+    "rest": "dinlenme",
+    "careful": "dikkatli",
+    "wise": "bilge",
+    "sensible": "makul",
+    "you_shouldn't_spend_all": {
+      "t": "Bütün birikimini harcamamalısın.",
+      "g": [
+        1
+      ]
+    },
+    "i_see_your_point": "Bakış açını anlıyorum ama katılmıyorum.",
+    "please_don't_take_this": "Lütfen bunu yanlış anlama.",
+    "we_may_simply_see": "Belki de olaylara sadece farklı bakıyoruz.",
+    "with_respect_i_think": "Saygımla, bence yanılıyorsun.",
+    "i_respect_your_opinion": {
+      "t": "Fikrine saygı duyuyorum, ancak katılmıyorum.",
+      "g": [
+        1
+      ]
+    },
+    "that's_a_fair_point": {
+      "t": "Bu haklı bir nokta ama şunu düşün.",
+      "g": [
+        6
+      ]
+    },
+    "respect": "saygı",
+    "perhaps": "belki de",
+    "understand": "anlamak",
+    "however": "ancak",
+    "i_understand_but_i": "Anlıyorum ama benim başka bir görüşüm var.",
+    "perhaps_we_could_look": {
+      "t": "Belki de buna farklı bakabiliriz.",
+      "g": [
+        3
+      ]
+    },
+    "i'm_not_sure_i": "Buna katıldığımdan emin değilim.",
+    "that's_interesting_but_i": {
+      "t": "Bu ilginç ama ben farklı görüyorum.",
+      "g": [
+        1
+      ]
+    },
+    "although_you're_right_there's": "Haklı olsan da başka bir yön var.",
+    "forgive_me_but_i": "Affet beni ama ben öyle görmüyorum.",
+    "i_hear_you_but": "Seni anlıyorum ama ikna olmadım.",
+    "could_i_offer_a": "Burada farklı bir bakış açısı sunabilir miyim?",
+    "although": "rağmen",
+    "politely": "kibarca",
+    "mistaken": "yanılmış",
+    "concern": "endişe",
+    "i'm_afraid_the_facts": {
+      "t": "Korkarım gerçekler aksini söylüyor.",
+      "g": [
+        1
+      ]
+    },
+    "if_it_rains_we": {
+      "t": "Yağmur yağarsa evde kalırız.",
+      "g": [
+        1
+      ]
+    },
+    "if_you_don't_hurry": "Acele etmezsen otobüsü kaçırırsın.",
+    "i'll_lend_you_money": "Söz verirsen sana borç veririm.",
+    "if_you_study_hard": "Sıkı çalışırsan geçersin.",
+    "what_will_you_do": {
+      "t": "Başarısız olursan ne yapacaksın?",
+      "g": [
+        1
+      ]
+    },
+    "if_the_shop_is": {
+      "t": "Dükkân kapalıysa internetten sipariş veririz.",
+      "g": [
+        1
+      ]
+    },
+    "if": "eğer",
+    "unless": "olmadıkça",
+    "otherwise": "aksi halde",
+    "happen": "olmak",
+    "i'll_call_you_if": "Geç kalırsam seni ararım.",
+    "if_he_comes_i": {
+      "t": "O gelirse ona söylerim.",
+      "g": [
+        1
+      ]
+    },
+    "we'll_miss_the_train": "Acele etmezsek treni kaçıracağız.",
+    "if_she_calls_i'll": {
+      "t": "O ararsa hemen cevap veririm.",
+      "g": [
+        1
+      ]
+    },
+    "unless_you_leave_now": "Şimdi çıkmazsan geç kalacaksın.",
+    "if_we_win_we": "Kazanırsak bu gece kutlarız.",
+    "she'll_be_angry_if": "Onu kırarsan kızar.",
+    "if_i_find_your": "Anahtarlarını bulursam sana söylerim.",
+    "miss": "kaçırmak",
+    "wait": "bekle",
+    "call": "aramak",
+    "hurry": "acele etmek",
+    "take_a_jacket_otherwise": {
+      "t": "Bir ceket al, aksi halde üşürsün.",
+      "g": [
+        3
+      ]
+    },
+    "if_i_were_you": "Senin yerinde olsam özür dilerdim.",
+    "if_i_were_famous": "Ünlü olsam gergin olurdum.",
+    "they_would_move_if": "Kira daha düşük olsa taşınırlardı.",
+    "if_i_had_more": "Daha çok param olsa seyahat ederdim.",
+    "if_i_were_rich": {
+      "t": "Zengin olsam herkese yardım ederdim.",
+      "g": [
+        0
+      ]
+    },
+    "she'd_learn_faster_if": {
+      "t": "Daha çok çalışsa daha hızlı öğrenirdi.",
+      "g": [
+        2
+      ]
+    },
+    "pretend": "numara yapmak",
+    "could": "yapabilirdi",
+    "instead": "yerine",
+    "suppose": "varsaymak",
+    "if_she_were_taller": "Daha uzun olsa basketbol oynardı.",
+    "what_would_you_do": {
+      "t": "Kazansan ne yapardın?",
+      "g": [
+        2
+      ]
+    },
+    "if_i_lived_near": "Denize yakın yaşasam her gün yüzerdim.",
+    "if_he_were_braver": {
+      "t": "Daha cesur olsa açıkça konuşurdu.",
+      "g": [
+        1
+      ]
+    },
+    "i_wouldn't_buy_that": "Senin yerinde olsam o arabayı almazdım.",
+    "if_we_had_a": "Bahçemiz olsa domates yetiştirirdik.",
+    "if_it_were_up": "Bana kalsa kalırdım.",
+    "would_you_go_if": "Seni davet etseler gider miydin?",
+    "unlikely": "olası değil",
+    "rich": "zengin",
+    "famous": "ünlü",
+    "brave": "cesur",
+    "if_i_knew_the": {
+      "t": "Cevabı bilsem sana söylerdim.",
+      "g": [
+        1
+      ]
+    },
+    "what_if_it_rains": "Ya düğünümüzde yağmur yağarsa?",
+    "what_if_there_is": "Ya bu gece bir acil durum olursa?",
+    "what_if_we_get": "Ya bir şansımız daha olursa?",
+    "what_if_we_miss": "Ya son treni kaçırırsak?",
+    "what_if_the_power": {
+      "t": "Ya bu gece elektrikler kesilirse?",
+      "g": [
+        3
+      ]
+    },
+    "what_if_she_says": {
+      "t": "Ya teklifime evet derse?",
+      "g": [
+        1
+      ]
+    },
+    "scenario": "senaryo",
+    "consequence": "sonuç",
+    "prepared": "hazırlıklı",
+    "what_if_nobody_comes": "Ya partiye kimse gelmezse?",
+    "what_would_happen_if": {
+      "t": "Hayır desem ne olurdu?",
+      "g": [
+        3
+      ]
+    },
+    "suppose_you_lost_your": "Diyelim ki yarın işini kaybettin.",
+    "what_if_the_plan": {
+      "t": "Ya plan işe yaramazsa?",
+      "g": [
+        1
+      ]
+    },
+    "what_if_he_finds": "Ya gerçeği öğrenirse?",
+    "what_if_we_had": "Ya yedek planımız olsaydı?",
+    "what_if_we_are": "Ya hazırlıklı değilsek?",
+    "what_if_i_made": "Ya büyük bir hata yaptıysam?",
+    "worst": "en kötü",
+    "backup": "yedek plan",
+    "emergency": "acil durum",
+    "chance": "şans",
+    "imagine_what_would_happen": {
+      "t": "Herkes yardım etseydi ne olurdu, düşün.",
+      "g": [
+        1
+      ]
+    }
+  }
+}
