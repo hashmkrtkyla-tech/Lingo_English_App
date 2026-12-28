@@ -1,0 +1,1250 @@
+{
+  "titles": {
+    "b1_01": "Le mie esperienze",
+    "b1_02": "Hai mai...?",
+    "b1_03": "Da e per",
+    "b1_04": "Appena, già, ancora",
+    "b1_05": "La storia della mia vita",
+    "b1_06": "I miei traguardi",
+    "b1_07": "Stavo facendo",
+    "b1_08": "Quando è successo",
+    "b1_09": "Ricordi d'infanzia",
+    "b1_10": "Eventi importanti",
+    "b1_11": "Raccontare una storia",
+    "b1_12": "Previsioni",
+    "b1_13": "Accordi già fissati",
+    "b1_14": "Promesse e offerte",
+    "b1_15": "I miei obiettivi professionali",
+    "b1_16": "Tra dieci anni",
+    "b1_17": "Secondo me",
+    "b1_18": "Essere d'accordo e non",
+    "b1_19": "Vantaggi e svantaggi",
+    "b1_20": "Confronti avanzati",
+    "b1_21": "Consigli e suggerimenti",
+    "b1_22": "Disaccordo educato",
+    "b1_23": "Se succede questo",
+    "b1_24": "Se fossi in te",
+    "b1_25": "E se...?"
+  },
+  "c": {
+    "i_have_visited_three": "Ho visitato tre paesi diversi.",
+    "they_have_built_a": "Hanno costruito una nuova casa vicino al mare.",
+    "i_have_read_this": "Ho letto questo libro tre volte.",
+    "she_has_learned_to": "Ha imparato a cucinare piatti italiani.",
+    "my_sister_has_broken": {
+      "t": "Mia sorella ha di nuovo rotto il telefono.",
+      "g": [
+        5
+      ]
+    },
+    "our_team_has_won": {
+      "t": "La nostra squadra ha vinto diversi premi importanti.",
+      "g": [
+        6
+      ]
+    },
+    "visited": "visitare",
+    "tried": "provare",
+    "learned": "imparare",
+    "met": "incontrare",
+    "we_have_met_many": "Abbiamo incontrato molte persone interessanti.",
+    "he_has_tried_sushi": {
+      "t": "Ha provato il sushi più volte.",
+      "g": [
+        3
+      ]
+    },
+    "they_have_seen_that": "Hanno visto quel film due volte.",
+    "i_have_written_a": {
+      "t": "Ho scritto alcuni racconti brevi.",
+      "g": [
+        1
+      ]
+    },
+    "my_brother_has_worked": "Mio fratello ha lavorato in tre aziende.",
+    "we_have_eaten_at": "Abbiamo già mangiato in quel ristorante.",
+    "she_has_taken_many": "Ha scattato molte belle foto.",
+    "i_have_lost_my": "Ho perso le chiavi stamattina.",
+    "seen": "vedere",
+    "eaten": "mangiare",
+    "written": "scrivere",
+    "lost": "perdere",
+    "you_have_grown_so": {
+      "t": "Sei cresciuta così tanto, Sara!",
+      "g": [
+        1
+      ]
+    },
+    "have_you_ever_been": "Sei mai stato in Giappone?",
+    "my_parents_have_never": "I miei genitori non hanno mai saltato una cena di famiglia.",
+    "she_has_been_to": "È stata in Spagna due volte.",
+    "yes_i_have_been": "Sì, ci sono stato una volta.",
+    "we_have_never_met": {
+      "t": "Non abbiamo mai incontrato i tuoi genitori prima.",
+      "g": [
+        6
+      ]
+    },
+    "i_have_never_been": {
+      "t": "Non sono mai stato così stanco prima.",
+      "g": [
+        5
+      ]
+    },
+    "ever": "qualche volta",
+    "never": "mai",
+    "before": "prima",
+    "once": "una volta",
+    "no_i_have_never": "No, non sono mai stato all'estero.",
+    "have_you_ever_eaten": {
+      "t": "Hai mai mangiato cibo indiano?",
+      "g": [
+        4
+      ]
+    },
+    "she_has_never_flown": "Non ha mai preso l'aereo.",
+    "have_they_ever_climbed": {
+      "t": "Hanno mai scalato un'alta montagna?",
+      "g": [
+        4
+      ]
+    },
+    "i_have_never_seen": "Non ho mai visto la neve in vita mia.",
+    "has_he_ever_driven": "Ha mai guidato un grosso camion?",
+    "have_you_ever_spoken": "Hai mai parlato con una persona famosa?",
+    "have_you_ever_lost": "Hai mai perso il passaporto?",
+    "twice": "due volte",
+    "flown": "volare",
+    "climbed": "scalare",
+    "driven": "guidare",
+    "yes_i_have_and": {
+      "t": "Sì, e fu terribile.",
+      "g": [
+        3
+      ]
+    },
+    "i_have_lived_here": "Vivo qui da cinque anni.",
+    "how_long_have_you": "Da quanto tempo vivi al Cairo?",
+    "i_have_been_awake": "Sono sveglio dalle cinque.",
+    "she_has_worked_here": "Lavora qui da gennaio.",
+    "we_have_waited_for": {
+      "t": "Abbiamo aspettato l'autobus per un'ora.",
+      "g": [
+        1
+      ]
+    },
+    "our_teacher_has_been": {
+      "t": "Il nostro insegnante è malato da lunedì.",
+      "g": [
+        4
+      ]
+    },
+    "for": "per",
+    "since": "da",
+    "hours": "ore",
+    "weeks": "settimane",
+    "we_have_known_each": "Ci conosciamo da molto tempo.",
+    "he_has_studied_english": {
+      "t": "Studia inglese dall'anno scorso.",
+      "g": [
+        0
+      ]
+    },
+    "they_have_been_married": "Sono sposati da vent'anni.",
+    "i_have_had_this": {
+      "t": "Ho questo telefono dal 2022.",
+      "g": [
+        2
+      ]
+    },
+    "it_has_rained_for": "Piove da tre giorni ormai.",
+    "my_father_has_been": "Mio padre è medico dal 1995.",
+    "they_have_played_football": "Giocano a calcio insieme fin dall'infanzia.",
+    "she_has_lived_alone": "Vive da sola da quando sua sorella se n'è andata.",
+    "years": "anni",
+    "months": "mesi",
+    "monday": "lunedì",
+    "childhood": "infanzia",
+    "i_have_not_seen": {
+      "t": "Non lo vedo da mesi.",
+      "g": [
+        2
+      ]
+    },
+    "i_have_just_finished": "Ho appena finito i compiti.",
+    "have_you_packed_your": "Hai già fatto la valigia?",
+    "he_has_just_gone": "È appena uscito a pranzo.",
+    "she_has_already_left": {
+      "t": "Ha già lasciato l'ufficio.",
+      "g": [
+        3
+      ]
+    },
+    "has_the_film_started": {
+      "t": "Il film è già iniziato?",
+      "g": [
+        1
+      ]
+    },
+    "she_hasn't_answered_my": {
+      "t": "Non ha ancora risposto al mio messaggio.",
+      "g": [
+        3
+      ]
+    },
+    "just": "appena",
+    "already": "già",
+    "yet": "finora",
+    "still": "ancora",
+    "have_you_called_your": "Hai già chiamato tua madre?",
+    "we_have_not_eaten": {
+      "t": "Non abbiamo ancora mangiato la cena.",
+      "g": [
+        5
+      ]
+    },
+    "the_train_has_just": "Il treno è appena arrivato al binario due.",
+    "he_has_already_booked": {
+      "t": "Ha già prenotato la camera d'albergo.",
+      "g": [
+        2
+      ]
+    },
+    "i_haven't_read_the": "Non ho ancora letto le notizie oggi.",
+    "they_have_just_started": "Hanno appena avviato una nuova attività.",
+    "we_have_already_seen": "Abbiamo già visto tutte le stanze.",
+    "my_friends_have_already": "I miei amici hanno già pagato il conto.",
+    "finished": "finire",
+    "arrived": "arrivare",
+    "left": "partire",
+    "started": "iniziare",
+    "i_have_just_heard": {
+      "t": "Ho appena sentito delle ottime notizie.",
+      "g": [
+        4
+      ]
+    },
+    "i_was_born_in": "Sono nato in un piccolo villaggio.",
+    "when_did_you_start": "Quando hai iniziato a imparare l'inglese?",
+    "i_have_learned_a": "Ho imparato molto su me stesso.",
+    "we_moved_to_the": "Ci siamo trasferiti in città nel 2010.",
+    "i_have_traveled_to": {
+      "t": "Da allora ho viaggiato in molti paesi.",
+      "g": [
+        6
+      ]
+    },
+    "they_bought_this_house": {
+      "t": "Hanno comprato questa casa nel 2015.",
+      "g": [
+        1
+      ]
+    },
+    "born": "nascere",
+    "moved": "trasferirsi",
+    "graduated": "laurearsi",
+    "married": "sposarsi",
+    "i_have_lived_here_x": "Vivo qui da quell'anno.",
+    "she_graduated_from_university": {
+      "t": "Si è laureata tre anni fa.",
+      "g": [
+        2
+      ]
+    },
+    "she_has_worked_as": "Lavora come infermiera da allora.",
+    "i_met_my_husband": {
+      "t": "Ho conosciuto mio marito quando avevo vent'anni.",
+      "g": [
+        3
+      ]
+    },
+    "we_have_been_married": "Siamo sposati da otto anni.",
+    "last_summer_i_traveled": "L'estate scorsa ho viaggiato da solo in Turchia.",
+    "they_have_repaired_the": "Hanno già riparato il tetto due volte.",
+    "he_lost_his_job": "Ha perso il lavoro due anni fa.",
+    "yesterday": "ieri",
+    "recently": "di recente",
+    "ago": "fa",
+    "he_has_found_a": {
+      "t": "Ha trovato di recente un lavoro migliore.",
+      "g": [
+        1
+      ]
+    },
+    "i_have_passed_my": "Ho superato l'esame di guida.",
+    "my_students_have_improved": "I miei studenti hanno migliorato molto il loro inglese.",
+    "they_have_won_first": "Hanno vinto il primo premio al concorso.",
+    "she_has_finished_her": "Ha finito gli studi universitari.",
+    "i_have_learned_to": {
+      "t": "Ho imparato a suonare la chitarra.",
+      "g": [
+        5
+      ]
+    },
+    "she_has_published_her": {
+      "t": "Ha pubblicato il suo primo romanzo.",
+      "g": [
+        5
+      ]
+    },
+    "passed": "superare",
+    "won": "vincere",
+    "achieved": "raggiungere",
+    "completed": "completare",
+    "we_have_completed_the": "Abbiamo completato il progetto in tempo.",
+    "he_has_achieved_all": {
+      "t": "Ha raggiunto tutti i suoi obiettivi.",
+      "g": [
+        1
+      ]
+    },
+    "i_am_proud_of": "Sono orgoglioso di ciò che ho fatto.",
+    "my_team_has_finally": {
+      "t": "La mia squadra ha finalmente raggiunto la vetta.",
+      "g": [
+        4
+      ]
+    },
+    "she_has_run_three": "Finora ha corso tre maratone.",
+    "they_have_raised_money": "Hanno raccolto fondi per un ospedale.",
+    "i_have_never_given": "Non ho mai rinunciato ai miei sogni.",
+    "he_has_become_the": "È diventato il miglior giocatore qui.",
+    "proud": "orgoglioso",
+    "prize": "premio",
+    "degree": "titolo di studio",
+    "finally": "finalmente",
+    "we_have_saved_enough": {
+      "t": "Abbiamo risparmiato abbastanza soldi per viaggiare.",
+      "g": [
+        2
+      ]
+    },
+    "i_was_sleeping_at": "Dormivo a mezzanotte ieri sera.",
+    "who_was_he_talking": "Con chi parlava al telefono?",
+    "i_was_thinking_about": "Stamattina pensavo a te.",
+    "what_were_you_doing": "Che cosa facevi ieri alle otto?",
+    "were_you_studying_all": {
+      "t": "Hai studiato tutta la notte per l'esame?",
+      "g": [
+        6
+      ]
+    },
+    "she_was_wearing_a": {
+      "t": "Indossava un bel vestito rosso.",
+      "g": [
+        3
+      ]
+    },
+    "sleeping": "dormire",
+    "cooking": "cucinare",
+    "waiting": "aspettare",
+    "watching": "guardare",
+    "she_was_cooking_dinner": {
+      "t": "Stava cucinando la cena per i suoi ospiti.",
+      "g": [
+        1
+      ]
+    },
+    "they_were_watching_a": {
+      "t": "Guardavano un film a casa.",
+      "g": [
+        0
+      ]
+    },
+    "it_was_raining_all": "Ieri pioveva tutto il pomeriggio.",
+    "we_were_waiting_for": {
+      "t": "Stavamo aspettando l'autobus insieme.",
+      "g": [
+        1
+      ]
+    },
+    "he_was_driving_too": "Guidava troppo veloce in autostrada.",
+    "i_wasn't_listening_to": "Non ascoltavo con attenzione l'insegnante.",
+    "we_were_playing_cards": "Giocavamo a carte fino a mezzanotte.",
+    "the_children_were_laughing": "I bambini ridevano in giardino.",
+    "driving": "essere alla guida",
+    "studying": "studiare",
+    "laughing": "ridere",
+    "thinking": "pensare",
+    "my_parents_were_traveling": {
+      "t": "I miei genitori viaggiavano in Italia il mese scorso.",
+      "g": [
+        3
+      ]
+    },
+    "i_was_sleeping_when": "Dormivo quando hai chiamato.",
+    "the_baby_woke_up": "Il bambino si è svegliato mentre cucinavo.",
+    "what_were_you_doing_when": "Che cosa facevi quando ti ho chiamato?",
+    "she_was_cooking_while": "Lei cucinava mentre lui leggeva.",
+    "they_were_laughing_when": {
+      "t": "Ridevano quando è entrato l'insegnante.",
+      "g": [
+        4
+      ]
+    },
+    "when_he_heard_the": {
+      "t": "Quando ha sentito la notizia, ha pianto.",
+      "g": [
+        4
+      ]
+    },
+    "when": "quando",
+    "while": "mentre",
+    "suddenly": "all'improvviso",
+    "then": "poi",
+    "when_i_arrived_they": "Quando sono arrivato, stavano già mangiando.",
+    "the_phone_rang_while": {
+      "t": "Il telefono ha squillato mentre cenavamo.",
+      "g": [
+        3
+      ]
+    },
+    "suddenly_the_lights_went": "All'improvviso, le luci si sono spente.",
+    "after": "dopo",
+    "he_fell_while_he": {
+      "t": "È caduto mentre si arrampicava su un albero.",
+      "g": [
+        4
+      ]
+    },
+    "when_the_rain_stopped": "Quando la pioggia è finita, siamo usciti.",
+    "i_met_my_best": "Ho conosciuto il mio migliore amico mentre studiavo all'estero.",
+    "we_were_walking_home": "Stavamo tornando a casa a piedi quando ha iniziato a piovere.",
+    "she_was_crossing_the": "Stava attraversando la strada quando è successo.",
+    "later": "più tardi",
+    "during": "durante",
+    "until": "fino a",
+    "while_i_was_waiting": {
+      "t": "Mentre aspettavo, ho letto una rivista.",
+      "g": [
+        5
+      ]
+    },
+    "i_used_to_play": "Giocavo fuori ogni giorno.",
+    "he_used_to_wear": "Da bambino portava gli occhiali.",
+    "i_miss_the_way": "Mi manca il modo in cui vivevamo.",
+    "we_used_to_visit": "Andavamo spesso a trovare i nostri nonni.",
+    "i_used_to_hate": {
+      "t": "Una volta odiavo alzarmi presto.",
+      "g": [
+        2
+      ]
+    },
+    "we_used_to_swim": {
+      "t": "Nuotavamo nel fiume.",
+      "g": [
+        2
+      ]
+    },
+    "used": "solere",
+    "memories": "ricordi",
+    "grandparents": "nonni",
+    "toys": "giocattoli",
+    "she_used_to_be": "Aveva paura dei cani.",
+    "he_didn't_use_to": {
+      "t": "Non gli piacevano le verdure.",
+      "g": [
+        4
+      ]
+    },
+    "did_you_use_to": "Andavi a scuola a piedi?",
+    "we_used_to_live": {
+      "t": "Abitavamo in un piccolo villaggio.",
+      "g": [
+        4
+      ]
+    },
+    "my_father_used_to": "Mio padre ci raccontava delle storie.",
+    "they_used_to_collect": "Collezionavano vecchie monete.",
+    "our_neighbors_used_to": "I nostri vicini ci davano le caramelle.",
+    "there_used_to_be": "Qui c'era un parco.",
+    "neighborhood": "quartiere",
+    "school": "scuola",
+    "summer": "estate",
+    "she_used_to_cry": {
+      "t": "Il primo giorno piangeva.",
+      "g": [
+        3
+      ]
+    },
+    "my_sister_got_married": "Mia sorella si è sposata l'anno scorso.",
+    "my_first_day_at": "Il mio primo giorno di lavoro è stato emozionante.",
+    "we_took_many_photos": "Abbiamo fatto molte foto alla festa.",
+    "the_wedding_was_held": "Il matrimonio si è tenuto vicino al mare.",
+    "they_celebrated_their_anniversary": {
+      "t": "Hanno festeggiato il loro anniversario in un ristorante.",
+      "g": [
+        4
+      ]
+    },
+    "he_became_a_father": {
+      "t": "È diventato padre due anni fa.",
+      "g": [
+        2
+      ]
+    },
+    "wedding": "matrimonio",
+    "birthday": "compleanno",
+    "graduation": "cerimonia di laurea",
+    "festival": "festival",
+    "we_celebrated_my_graduation": "Abbiamo festeggiato la mia laurea con la famiglia.",
+    "it_was_the_most": {
+      "t": "È stato il giorno più memorabile di sempre.",
+      "g": [
+        5
+      ]
+    },
+    "my_grandfather_died_when": "Mio nonno è morto quando avevo dieci anni.",
+    "we_moved_to_a": {
+      "t": "Ci siamo trasferiti in un nuovo paese nel 2018.",
+      "g": [
+        6
+      ]
+    },
+    "she_won_an_important": "Ha vinto un premio importante la scorsa primavera.",
+    "the_festival_takes_place": "Il festival si tiene ogni autunno.",
+    "hundreds_of_people_attended": "Centinaia di persone hanno assistito al concerto.",
+    "i_will_never_forget": "Non dimenticherò mai quel giorno.",
+    "anniversary": "anniversario",
+    "ceremony": "cerimonia",
+    "memorable": "memorabile",
+    "celebrated": "festeggiare",
+    "the_ceremony_started_at": {
+      "t": "La cerimonia è iniziata alle sei.",
+      "g": [
+        1
+      ]
+    },
+    "first_i_woke_up": "Prima di tutto mi sono svegliato e ho preparato il caffè.",
+    "let_me_tell_you": "Lascia che ti racconti cosa è successo ieri.",
+    "it_was_the_strangest": "È stato il giorno più strano della mia vita.",
+    "then_i_walked_to": "Poi sono andato a piedi alla fermata dell'autobus.",
+    "the_king_was_surprised": {
+      "t": "Il re era sorpreso e un po' spaventato.",
+      "g": [
+        3
+      ]
+    },
+    "in_the_end_everyone": {
+      "t": "Alla fine tutti erano felici.",
+      "g": [
+        2
+      ]
+    },
+    "first": "prima di tutto",
+    "next": "in seguito",
+    "next_i_realized_i": "In seguito ho capito di aver dimenticato il portafoglio.",
+    "i_ran_back_home": {
+      "t": "Ho corso fino a casa il più velocemente possibile.",
+      "g": [
+        1
+      ]
+    },
+    "finally_i_caught_the": "Alla fine ho preso l'autobus appena in tempo.",
+    "once_upon_a_time": {
+      "t": "C'era una volta un re.",
+      "g": [
+        0
+      ]
+    },
+    "he_lived_alone_in": "Viveva da solo in un enorme castello.",
+    "one_day_a_stranger": "Un giorno uno sconosciuto bussò alla porta.",
+    "that_story_always_makes": "Quella storia fa sempre sorridere i miei figli.",
+    "after_a_long_talk": "Dopo una lunga chiacchierata, diventarono buoni amici.",
+    "story": "storia",
+    "beginning": "inizio",
+    "ending": "fine",
+    "they_traveled_together_to": {
+      "t": "Viaggiarono insieme in molte terre lontane.",
+      "g": [
+        5
+      ]
+    },
+    "i_think_it_will": {
+      "t": "Penso che domani pioverà.",
+      "g": [
+        3
+      ]
+    },
+    "in_the_future_people": "In futuro le persone vivranno più a lungo.",
+    "she_is_going_to": "Avrà un bambino a maggio.",
+    "look_at_those_clouds": "Guarda quelle nuvole, sta per piovere.",
+    "i'm_sure_you_will": {
+      "t": "Sono sicuro che amerai questo film.",
+      "g": [
+        5
+      ]
+    },
+    "our_team_is_going": {
+      "t": "La nostra squadra vincerà oggi.",
+      "g": [
+        3
+      ]
+    },
+    "probably": "probabilmente",
+    "maybe": "forse",
+    "certainly": "certamente",
+    "soon": "presto",
+    "she_will_probably_pass": "Probabilmente supererà facilmente l'esame.",
+    "i_think_technology_will": {
+      "t": "Penso che la tecnologia cambierà le nostre vite.",
+      "g": [
+        3
+      ]
+    },
+    "he_is_going_to": "Sta per diventare padre.",
+    "tomorrow": "domani",
+    "we_won't_arrive_before": {
+      "t": "Non arriveremo prima delle nove.",
+      "g": [
+        1
+      ]
+    },
+    "maybe_they_will_move": "Forse si trasferiranno in un'altra città.",
+    "be_careful_the_baby": "Attento, il bambino sta per cadere!",
+    "i_don't_think_he": "Non penso che verrà.",
+    "prices_will_certainly_go": "I prezzi saliranno sicuramente l'anno prossimo.",
+    "future": "futuro",
+    "tonight": "stasera",
+    "expect": "aspettarsi",
+    "do_you_think_it": {
+      "t": "Pensi che nevicherà stasera?",
+      "g": [
+        2
+      ]
+    },
+    "i'm_meeting_my_manager": "Domani alle dieci incontro il mio capo.",
+    "is_he_picking_you": "Ti viene a prendere a mezzogiorno?",
+    "i'm_not_doing_anything": "Domani sera non faccio niente di speciale.",
+    "we_are_flying_to": "Voliamo a Dubai venerdì.",
+    "are_you_working_on": {
+      "t": "Lavori sabato?",
+      "g": [
+        0
+      ]
+    },
+    "she's_starting_her_new": {
+      "t": "Lunedì inizia il suo nuovo lavoro.",
+      "g": [
+        1
+      ]
+    },
+    "appointment": "appuntamento",
+    "meeting": "riunione",
+    "flight": "volo",
+    "weekend": "fine settimana",
+    "she's_seeing_the_dentist": "Questo pomeriggio va dal dentista.",
+    "what_are_you_doing": {
+      "t": "Che fai questo weekend?",
+      "g": [
+        3
+      ]
+    },
+    "they_are_getting_married": "Si sposano a giugno.",
+    "i'm_having_dinner_with": {
+      "t": "Stasera ho una cena con gli amici.",
+      "g": [
+        3
+      ]
+    },
+    "he_isn't_coming_to": "Non viene alla festa.",
+    "we_are_moving_to": "Ci trasferiamo in una casa più grande.",
+    "we're_visiting_the_museum": "Visitiamo il museo con il nostro insegnante.",
+    "my_parents_are_arriving": "I miei genitori arrivano lunedì mattina.",
+    "tickets": "biglietti",
+    "dentist": "dentista",
+    "party": "festa",
+    "plans": "piani",
+    "i've_booked_the_tickets": {
+      "t": "Ho prenotato i biglietti per domenica prossima.",
+      "g": [
+        3
+      ]
+    },
+    "i_promise_i_will": {
+      "t": "Prometto che ti chiamerò stasera.",
+      "g": [
+        0
+      ]
+    },
+    "you_can_trust_me": "Puoi fidarti di me, non dimenticherò.",
+    "i'll_give_you_my": "Ti darò la mia risposta entro venerdì.",
+    "i'll_help_you_with": "Ti aiuterò con i compiti.",
+    "i'll_pay_for_dinner": {
+      "t": "Questa volta la cena la pago io.",
+      "g": [
+        5
+      ]
+    },
+    "let_me_repair_your": {
+      "t": "Lascia che ti ripari la bici questo fine settimana.",
+      "g": [
+        3
+      ]
+    },
+    "promise": "promessa",
+    "offer": "offerta",
+    "help": "aiutare",
+    "carry": "portare",
+    "shall_i_open_the": "Vuoi che ti apra la finestra?",
+    "don't_worry_i'll_carry": {
+      "t": "Non preoccuparti, ti porto io le borse.",
+      "g": [
+        3
+      ]
+    },
+    "i_will_never_tell": "Non dirò mai a nessuno il tuo segreto.",
+    "we'll_pick_you_up": {
+      "t": "Ti veniamo a prendere in aeroporto.",
+      "g": [
+        5
+      ]
+    },
+    "i_promise_i_won't": "Prometto che non sarò più in ritardo.",
+    "would_you_like_some": "Vuoi un po' di tè o di caffè?",
+    "i'll_do_the_dishes": "Lavo io i piatti se tu cucini.",
+    "can_i_give_you": "Posso darti un passaggio a casa?",
+    "repair": "riparare",
+    "return": "restituire",
+    "secret": "segreto",
+    "trust": "fidarsi",
+    "i'll_return_your_book": {
+      "t": "Ti restituirò il libro lunedì.",
+      "g": [
+        1
+      ]
+    },
+    "my_main_goal_is": "Il mio obiettivo principale è diventare medico.",
+    "to_succeed_you_must": "Per riuscire, non devi mai smettere di imparare.",
+    "i'd_like_to_start": "Vorrei avviare un'attività tutta mia.",
+    "i_want_to_build": "Voglio costruire una carriera di successo.",
+    "i_hope_to_earn": {
+      "t": "Spero di guadagnare uno stipendio migliore.",
+      "g": [
+        4
+      ]
+    },
+    "i_intend_to_learn": {
+      "t": "Ho intenzione di imparare tre lingue.",
+      "g": [
+        5
+      ]
+    },
+    "career": "carriera",
+    "goal": "obiettivo",
+    "promotion": "promozione",
+    "salary": "stipendio",
+    "she_hopes_to_get": "Spera di ottenere presto una promozione.",
+    "i'm_planning_to_study": {
+      "t": "Ho intenzione di studiare economia il prossimo anno.",
+      "g": [
+        4
+      ]
+    },
+    "he_dreams_of_opening": "Sogna di aprire una sua azienda.",
+    "i_need_to_improve": {
+      "t": "Devo migliorare le mie competenze informatiche.",
+      "g": [
+        4
+      ]
+    },
+    "she_would_like_to": "Le piacerebbe lavorare all'estero un giorno.",
+    "my_dream_job_is": "Il lavoro dei miei sogni è fare il pilota.",
+    "she_is_working_hard": "Lavora sodo per raggiungere i suoi obiettivi.",
+    "we_aim_to_finish": "Puntiamo a finire presto il progetto.",
+    "experience": "esperienza",
+    "skills": "competenze",
+    "company": "azienda",
+    "dream": "sogno",
+    "he_is_looking_for": {
+      "t": "Cerca più esperienza lavorativa.",
+      "g": [
+        2
+      ]
+    },
+    "in_ten_years_i": "Tra dieci anni avrò trent'anni.",
+    "i_will_not_be": "Non avrò paura del fallimento.",
+    "in_a_decade_everything": "Tra un decennio tutto sarà diverso.",
+    "hopefully_i_will_own": "Spero di avere una piccola panetteria.",
+    "i_hope_i_will": {
+      "t": "Spero di essere ancora in salute.",
+      "g": [
+        5
+      ]
+    },
+    "robots_will_probably_do": {
+      "t": "I robot faranno probabilmente la maggior parte dei lavori domestici.",
+      "g": [
+        8
+      ]
+    },
+    "decade": "decennio",
+    "hopefully": "speriamo",
+    "retire": "andare in pensione",
+    "wealthy": "benestante",
+    "by_then_i_will": "Per allora avrò finito l'università.",
+    "my_children_will_be": {
+      "t": "Per allora i miei figli saranno degli adolescenti.",
+      "g": [
+        7
+      ]
+    },
+    "i_imagine_i_will": "Immagino che vivrò all'estero.",
+    "she_will_probably_be": {
+      "t": "Probabilmente lavorerà come ingegnere.",
+      "g": [
+        3
+      ]
+    },
+    "cities_will_be_cleaner": "Le città saranno più pulite e molto più tranquille.",
+    "we_will_travel_by": "Un giorno viaggeremo con le auto volanti.",
+    "will_you_still_live": "Vivrai ancora in questa città?",
+    "my_parents_will_have": "Per allora i miei genitori saranno andati in pensione.",
+    "healthy": "in salute",
+    "settled": "stabile",
+    "imagine": "immaginare",
+    "someday": "un giorno",
+    "i_will_have_saved": {
+      "t": "Avrò risparmiato abbastanza soldi per viaggiare.",
+      "g": [
+        1
+      ]
+    },
+    "in_my_opinion_learning": "Secondo me, imparare le lingue è importante.",
+    "i_strongly_believe_honesty": "Credo fermamente che l'onestà sia la migliore politica.",
+    "if_you_ask_me": "Se lo chiedi a me, è un'ottima idea.",
+    "i_believe_children_should": "Credo che i bambini dovrebbero leggere ogni giorno.",
+    "it_seems_to_me": {
+      "t": "Mi sembra che abbia ragione.",
+      "g": [
+        1
+      ]
+    },
+    "i'm_not_sure_but": {
+      "t": "Non sono sicuro, ma credo di sì.",
+      "g": [
+        2
+      ]
+    },
+    "opinion": "opinione",
+    "believe": "credere",
+    "honestly": "onestamente",
+    "personally": "personalmente",
+    "personally_i_prefer_studying": "Personalmente preferisco studiare la mattina.",
+    "as_far_as_i'm": {
+      "t": "Per quanto mi riguarda, è troppo costoso.",
+      "g": [
+        6
+      ]
+    },
+    "i_think_the_film": "Penso che il film fosse un po' noioso.",
+    "to_be_honest_i": {
+      "t": "Per essere onesto, non mi piace il cibo piccante.",
+      "g": [
+        8
+      ]
+    },
+    "from_my_point_of": "Dal mio punto di vista, l'esercizio è essenziale.",
+    "i_feel_that_people": "Sento che le persone passano troppo tempo online.",
+    "in_my_view_public": "A mio avviso, i trasporti pubblici dovrebbero costare meno.",
+    "i'm_convinced_that_this": "Sono convinto che questo piano funzionerà.",
+    "important": "importante",
+    "true": "vero",
+    "wrong": "sbagliato",
+    "view": "punto di vista",
+    "what_is_your_opinion": {
+      "t": "Qual è la tua opinione sui social media?",
+      "g": [
+        4
+      ]
+    },
+    "i_completely_agree_with": "Sono completamente d'accordo con te su questo.",
+    "i_couldn't_agree_more": "Non potrei essere più d'accordo con la tua idea.",
+    "sorry_but_i_see": "Scusa, ma io la vedo diversamente.",
+    "that's_exactly_what_i": "È esattamente quello che stavo pensando.",
+    "neither_do_i_i": {
+      "t": "Neanch'io. Provo la stessa cosa.",
+      "g": [
+        3
+      ]
+    },
+    "we'll_have_to_agree": {
+      "t": "Dovremo accettare di dissentire.",
+      "g": [
+        3
+      ]
+    },
+    "agree": "essere d'accordo",
+    "disagree": "non essere d'accordo",
+    "exactly": "esattamente",
+    "absolutely": "assolutamente",
+    "i'm_afraid_i_don't": "Temo di non essere d'accordo su questo.",
+    "you_have_a_good": {
+      "t": "Su questo hai un buon punto.",
+      "g": [
+        5
+      ]
+    },
+    "i_see_what_you": "Capisco cosa intendi, ma non sono d'accordo.",
+    "i_partly_agree_but": {
+      "t": "Sono parzialmente d'accordo, ma non è così semplice.",
+      "g": [
+        1
+      ]
+    },
+    "absolutely_that's_a_brilliant": "Assolutamente! È un'idea geniale.",
+    "i_don't_think_that's": "Non penso che sia del tutto vero.",
+    "that_may_be_true": "Può essere vero, ma pensa ai costi.",
+    "you're_right_i_hadn't": "Hai ragione, non ci avevo pensato.",
+    "partly": "in parte",
+    "point": "punto",
+    "argue": "discutere",
+    "convince": "convincere",
+    "i'd_say_the_opposite": {
+      "t": "In realtà direi il contrario.",
+      "g": [
+        4
+      ]
+    },
+    "one_advantage_is_that": "Un vantaggio è che fa risparmiare tempo.",
+    "studying_abroad_is_expensive": "Studiare all'estero è costoso, ma ne vale la pena.",
+    "weighing_the_pros_and": "Valutare i pro e i contro richiede tempo.",
+    "a_big_disadvantage_is": "Un grosso svantaggio è il costo elevato.",
+    "living_in_a_city": {
+      "t": "Vivere in città ha diversi vantaggi.",
+      "g": [
+        5
+      ]
+    },
+    "the_biggest_benefit_is": {
+      "t": "Il beneficio maggiore è conoscere nuove persone.",
+      "g": [
+        4
+      ]
+    },
+    "advantage": "vantaggio",
+    "disadvantage": "svantaggio",
+    "benefit": "beneficio",
+    "drawback": "punto debole",
+    "working_from_home_has": "Lavorare da casa ha molti vantaggi.",
+    "on_the_other_hand": {
+      "t": "D'altra parte, può essere solitario.",
+      "g": [
+        4
+      ]
+    },
+    "cars_are_convenient_but": "Le auto sono comode, ma inquinano l'aria.",
+    "the_main_drawback_is": {
+      "t": "Il principale svantaggio è il lungo tempo di attesa.",
+      "g": [
+        8
+      ]
+    },
+    "online_shopping_is_quick": "Fare acquisti online è rapido e facile.",
+    "however_you_cannot_touch": "Tuttavia, non puoi toccare i prodotti.",
+    "a_disadvantage_of_the": "Uno svantaggio del piano è il rumore.",
+    "there_is_always_a": "C'è sempre un rischio di fallimento.",
+    "cost": "costo",
+    "convenient": "comodo",
+    "risk": "rischio",
+    "quick": "rapido",
+    "public_transport_is_cheaper": {
+      "t": "I trasporti pubblici costano meno che possedere un'auto.",
+      "g": [
+        6
+      ]
+    },
+    "this_bag_is_as": "Questa borsa è pesante come quella.",
+    "my_phone_is_slightly": "Il mio telefono costa un po' meno del tuo.",
+    "nobody_is_as_patient": "Nessuno è paziente come mia madre.",
+    "she_isn't_as_tall": "Non è alta come suo fratello.",
+    "it's_the_least_expensive": {
+      "t": "È l'hotel meno caro della città.",
+      "g": [
+        2
+      ]
+    },
+    "the_harder_we_work": {
+      "t": "Più lavoriamo sodo, prima finiamo.",
+      "g": [
+        3
+      ]
+    },
+    "equal": "uguale",
+    "same": "stesso",
+    "different": "diverso",
+    "similar": "simile",
+    "the_more_i_practice": "Più mi esercito, meglio riesco.",
+    "the_earlier_you_leave": {
+      "t": "Prima parti, più veloce arrivi.",
+      "g": [
+        3
+      ]
+    },
+    "the_more_you_read": "Più leggi, più impari.",
+    "this_test_was_much": {
+      "t": "Questo test è stato molto più difficile dell'ultimo.",
+      "g": [
+        6
+      ]
+    },
+    "cairo_is_not_nearly": "Il Cairo non è affatto freddo come Mosca.",
+    "he_drives_more_carefully": "Guida con più attenzione di suo padre.",
+    "life_here_is_twice": "La vita qui costa il doppio rispetto a prima.",
+    "this_is_by_far": "Questo è di gran lunga il miglior ristorante qui.",
+    "more": "più",
+    "less": "meno",
+    "most": "il più",
+    "least": "il meno",
+    "her_english_is_getting": {
+      "t": "Il suo inglese sta migliorando sempre di più.",
+      "g": [
+        4
+      ]
+    },
+    "you_should_drink_more": "Dovresti bere più acqua ogni giorno.",
+    "you'd_better_not_drive": "Faresti meglio a non guidare quando sei stanco.",
+    "should_i_take_the": "Devo prendere il treno o l'autobus?",
+    "you'd_better_take_an": "Faresti meglio a prendere un ombrello oggi.",
+    "you_ought_to_apologize": {
+      "t": "Dovresti scusarti con lei.",
+      "g": [
+        1
+      ]
+    },
+    "my_advice_is_to": {
+      "t": "Il mio consiglio è di iniziare presto.",
+      "g": [
+        2
+      ]
+    },
+    "advice": "consiglio",
+    "suggest": "suggerire",
+    "recommend": "raccomandare",
+    "should": "dovrebbe",
+    "i_suggest_we_leave": "Suggerisco di partire prima del traffico.",
+    "why_don't_you_talk": {
+      "t": "Perché non parli con il tuo insegnante?",
+      "g": [
+        2
+      ]
+    },
+    "you_shouldn't_stay_up": "Non dovresti stare alzato così tardi.",
+    "you_had_better_see": {
+      "t": "Faresti meglio a vedere presto un medico.",
+      "g": [
+        6
+      ]
+    },
+    "how_about_trying_a": "Che ne dici di provare un altro ristorante?",
+    "i_recommend_reading_this": "Consiglio di leggere prima questo libro.",
+    "maybe_you_could_ask": "Forse potresti chiedere aiuto ai tuoi vicini.",
+    "let's_take_a_short": "Facciamo una breve pausa adesso.",
+    "rest": "riposo",
+    "careful": "attento",
+    "wise": "saggio",
+    "sensible": "ragionevole",
+    "you_shouldn't_spend_all": {
+      "t": "Non dovresti spendere tutti i tuoi risparmi.",
+      "g": [
+        6
+      ]
+    },
+    "i_see_your_point": "Capisco il tuo punto di vista, ma non sono d'accordo.",
+    "please_don't_take_this": "Per favore, non prenderla male.",
+    "we_may_simply_see": "Forse vediamo semplicemente le cose in modo diverso.",
+    "with_respect_i_think": "Con rispetto, penso che tu ti sbagli.",
+    "i_respect_your_opinion": {
+      "t": "Rispetto la tua opinione, però non sono d'accordo.",
+      "g": [
+        0
+      ]
+    },
+    "that's_a_fair_point": {
+      "t": "È un punto giusto, ma considera questo.",
+      "g": [
+        5
+      ]
+    },
+    "respect": "rispetto",
+    "perhaps": "magari",
+    "understand": "capire",
+    "however": "tuttavia",
+    "i_understand_but_i": "Capisco, ma ho un'altra opinione.",
+    "perhaps_we_could_look": {
+      "t": "Magari potremmo vederla in modo diverso.",
+      "g": [
+        5
+      ]
+    },
+    "i'm_not_sure_i": "Non sono sicuro di essere d'accordo.",
+    "that's_interesting_but_i": {
+      "t": "È interessante, ma io la vedo diversamente.",
+      "g": [
+        1
+      ]
+    },
+    "although_you're_right_there's": "Anche se hai ragione, c'è un altro lato.",
+    "forgive_me_but_i": "Perdonami, ma io non la vedo così.",
+    "i_hear_you_but": "Ti ascolto, ma non sono convinto.",
+    "could_i_offer_a": "Posso offrire un punto di vista diverso qui?",
+    "although": "sebbene",
+    "politely": "educatamente",
+    "mistaken": "in errore",
+    "concern": "preoccupazione",
+    "i'm_afraid_the_facts": {
+      "t": "Temo che i fatti dicano il contrario.",
+      "g": [
+        3
+      ]
+    },
+    "if_it_rains_we": {
+      "t": "Se piove, resteremo a casa.",
+      "g": [
+        1
+      ]
+    },
+    "if_you_don't_hurry": "Se non ti sbrighi, perderai l'autobus.",
+    "i'll_lend_you_money": "Ti presterò dei soldi se prometti.",
+    "if_you_study_hard": "Se studi sodo, passerai l'esame.",
+    "what_will_you_do": {
+      "t": "Che cosa farai se fallisci?",
+      "g": [
+        4
+      ]
+    },
+    "if_the_shop_is": {
+      "t": "Se il negozio è chiuso, ordineremo online.",
+      "g": [
+        4
+      ]
+    },
+    "if": "se",
+    "unless": "a meno che",
+    "otherwise": "altrimenti",
+    "happen": "succedere",
+    "i'll_call_you_if": "Ti chiamo se faccio tardi.",
+    "if_he_comes_i": {
+      "t": "Se viene, glielo dirò.",
+      "g": [
+        1
+      ]
+    },
+    "we'll_miss_the_train": "Perderemo il treno a meno che non ci sbrighiamo.",
+    "if_she_calls_i'll": {
+      "t": "Se chiama, risponderò subito.",
+      "g": [
+        1
+      ]
+    },
+    "unless_you_leave_now": "A meno che tu non parta adesso, farai tardi.",
+    "if_we_win_we": "Se vinciamo, festeggeremo stasera.",
+    "she'll_be_angry_if": "Si arrabbierà se lo rompi.",
+    "if_i_find_your": "Se trovo le tue chiavi, te lo dico.",
+    "miss": "mancare",
+    "wait": "attendere",
+    "call": "chiamare",
+    "hurry": "sbrigarsi",
+    "take_a_jacket_otherwise": {
+      "t": "Prendi una giacca, altrimenti avrai freddo.",
+      "g": [
+        3
+      ]
+    },
+    "if_i_were_you": "Se fossi in te, mi scuserei.",
+    "if_i_were_famous": "Se fossi famoso, mi sentirei nervoso.",
+    "they_would_move_if": "Si trasferirebbero se l'affitto fosse più basso.",
+    "if_i_had_more": "Se avessi più soldi, viaggerei.",
+    "if_i_were_rich": {
+      "t": "Se fossi ricco, aiuterei tutti.",
+      "g": [
+        2
+      ]
+    },
+    "she'd_learn_faster_if": {
+      "t": "Imparerebbe più in fretta se si esercitasse di più.",
+      "g": [
+        6
+      ]
+    },
+    "pretend": "fingere",
+    "could": "potrebbe",
+    "instead": "invece",
+    "suppose": "supporre",
+    "if_she_were_taller": "Se fosse più alta, giocherebbe a basket.",
+    "what_would_you_do": {
+      "t": "Che cosa faresti se vincessi?",
+      "g": [
+        4
+      ]
+    },
+    "if_i_lived_near": "Se abitassi vicino al mare, nuoterei ogni giorno.",
+    "if_he_were_braver": {
+      "t": "Se fosse più coraggioso, parlerebbe.",
+      "g": [
+        3
+      ]
+    },
+    "i_wouldn't_buy_that": "Non comprerei quella macchina se fossi in te.",
+    "if_we_had_a": "Se avessimo un giardino, coltiveremmo pomodori.",
+    "if_it_were_up": "Se dipendesse da me, resterei.",
+    "would_you_go_if": "Andresti se ti invitassero?",
+    "unlikely": "improbabile",
+    "rich": "ricco",
+    "famous": "famoso",
+    "brave": "coraggioso",
+    "if_i_knew_the": {
+      "t": "Se sapessi la risposta, te la direi.",
+      "g": [
+        1
+      ]
+    },
+    "what_if_it_rains": "E se piove il giorno del nostro matrimonio?",
+    "what_if_there_is": "E se stasera c'è un'emergenza?",
+    "what_if_we_get": "E se abbiamo un'altra occasione?",
+    "what_if_we_miss": "E se perdiamo l'ultimo treno?",
+    "what_if_the_power": {
+      "t": "E se stasera va via la corrente?",
+      "g": [
+        6
+      ]
+    },
+    "what_if_she_says": {
+      "t": "E se lei dice di sì alla mia offerta?",
+      "g": [
+        8
+      ]
+    },
+    "scenario": "scenario",
+    "consequence": "conseguenza",
+    "prepared": "preparato",
+    "what_if_nobody_comes": "E se non viene nessuno alla festa?",
+    "what_would_happen_if": {
+      "t": "Che cosa succederebbe se dicessi di no?",
+      "g": [
+        2
+      ]
+    },
+    "suppose_you_lost_your": "Supponi di perdere il lavoro domani.",
+    "what_if_the_plan": {
+      "t": "E se il piano non funziona?",
+      "g": [
+        3
+      ]
+    },
+    "what_if_he_finds": "E se scopre la verità?",
+    "what_if_we_had": "E se avessimo un piano di riserva?",
+    "what_if_we_are": "E se non siamo preparati?",
+    "what_if_i_made": "E se avessi fatto un grosso errore?",
+    "worst": "il peggiore",
+    "backup": "piano di riserva",
+    "emergency": "emergenza",
+    "chance": "opportunità",
+    "imagine_what_would_happen": {
+      "t": "Immagina cosa succederebbe se tutti aiutassero.",
+      "g": [
+        5
+      ]
+    }
+  }
+}

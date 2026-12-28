@@ -1,0 +1,1183 @@
+{
+  "titles": {
+    "b1_26": "Vorrei",
+    "b1_27": "Forse, potrebbe, può darsi",
+    "b1_28": "Il mio CV",
+    "b1_29": "Un colloquio di lavoro",
+    "b1_30": "Il posto di lavoro",
+    "b1_31": "Email formali",
+    "b1_32": "Presentazioni",
+    "b1_33": "Studiare all'estero",
+    "b1_34": "La tecnologia nelle nostre vite",
+    "b1_35": "Social media",
+    "b1_36": "Notizie e media",
+    "b1_37": "L'ambiente",
+    "b1_38": "Uno stile di vita sano",
+    "b1_39": "Alimentazione",
+    "b1_40": "Vivere in città",
+    "b1_41": "Organizzare un viaggio",
+    "b1_42": "Problemi di viaggio e reclami",
+    "b1_43": "Culture e tradizioni",
+    "b1_44": "Arte e cinema",
+    "b1_45": "Libri e lettura",
+    "b1_46": "Celebrazioni",
+    "b1_47": "Il passivo",
+    "b1_48": "Il discorso indiretto",
+    "b1_49": "Connettivi",
+    "b1_50": "Grande ripasso B1"
+  },
+  "c": {
+    "i_wish_i_had": "Vorrei avere più tempo libero.",
+    "if_only_we_had": "Se solo fossimo partiti prima!",
+    "i_wish_the_weekend": "Vorrei che il fine settimana fosse più lungo.",
+    "i_wish_i_could": "Vorrei poter parlare francese fluentemente.",
+    "i_wish_you_would": {
+      "t": "Vorrei che tu mi ascoltassi.",
+      "g": [
+        4
+      ]
+    },
+    "she_wishes_she_had": {
+      "t": "Vorrebbe avere una cucina più grande.",
+      "g": [
+        3
+      ]
+    },
+    "wish": "desiderare",
+    "regret": "rimpianto",
+    "hope": "sperare",
+    "unfortunately": "purtroppo",
+    "she_wishes_she_lived": "Vorrebbe abitare vicino alla spiaggia.",
+    "i_wish_it_weren't": {
+      "t": "Vorrei che oggi non facesse così freddo.",
+      "g": [
+        6
+      ]
+    },
+    "he_wishes_he_had": "Vorrebbe aver studiato di più.",
+    "i_wish_i_hadn't": {
+      "t": "Vorrei non aver detto quelle parole.",
+      "g": [
+        5
+      ]
+    },
+    "if_only_i_knew": "Se solo sapessi la risposta giusta!",
+    "we_wish_we_could": "Vorremmo poter restare più a lungo.",
+    "i_wish_i_were": "Vorrei avere dieci anni di meno.",
+    "they_wish_they_had": "Vorrebbero aver comprato i biglietti.",
+    "shame": "peccato",
+    "realize": "rendersi conto",
+    "change": "cambiare",
+    "past": "passato",
+    "i_wish_my_brother": {
+      "t": "Vorrei che mio fratello abitasse più vicino a noi.",
+      "g": [
+        6
+      ]
+    },
+    "it_might_rain_later": "Potrebbe piovere più tardi nel pomeriggio.",
+    "your_phone_might_be": "Il tuo telefono potrebbe essere in macchina.",
+    "they_might_have_missed": "Potrebbero aver perso l'ultimo autobus.",
+    "she_may_be_late": "Potrebbe essere in ritardo alla riunione.",
+    "she_could_win_if": {
+      "t": "Potrebbe vincere se si allena.",
+      "g": [
+        4
+      ]
+    },
+    "we_might_move_to": {
+      "t": "Forse ci trasferiremo in Canada l'anno prossimo.",
+      "g": [
+        4
+      ]
+    },
+    "possible": "possibile",
+    "likely": "probabile",
+    "certain": "certo",
+    "uncertain": "incerto",
+    "we_could_go_to": "Potremmo andare al cinema stasera.",
+    "he_might_not_know": {
+      "t": "Forse non sa della festa.",
+      "g": [
+        4
+      ]
+    },
+    "you_may_park_your": "Puoi parcheggiare la macchina fuori.",
+    "they_could_be_stuck": {
+      "t": "Potrebbero essere bloccati nel traffico.",
+      "g": [
+        2
+      ]
+    },
+    "i_might_change_my": "Forse cambierò idea domani.",
+    "that_may_not_be": "Forse non è la migliore idea.",
+    "the_shop_may_be": "Il negozio potrebbe essere chiuso la domenica.",
+    "it_could_be_dangerous": "Potrebbe essere pericoloso nuotare qui.",
+    "doubt": "dubbio",
+    "guess": "indovinare",
+    "suspect": "sospettare",
+    "option": "opzione",
+    "he_may_have_forgotten": {
+      "t": "Forse ha dimenticato il nostro appuntamento.",
+      "g": [
+        2
+      ]
+    },
+    "i_have_a_degree": "Ho una laurea in informatica.",
+    "i_managed_a_team": "Ho diretto una squadra di dieci persone.",
+    "i_enjoy_learning_new": "Mi piace imparare nuovi programmi per computer.",
+    "i_graduated_from_cairo": "Mi sono laureato all'Università del Cairo nel 2020.",
+    "my_objective_is_to": {
+      "t": "Il mio obiettivo è entrare in un'azienda in crescita.",
+      "g": [
+        2
+      ]
+    },
+    "please_find_my_cv": {
+      "t": "Trova il mio CV qui sotto in allegato.",
+      "g": [
+        7
+      ]
+    },
+    "education": "istruzione",
+    "qualification": "qualifica",
+    "reference": "referenza",
+    "employer": "datore di lavoro",
+    "i_worked_as_a": "Ho lavorato come assistente alle vendite.",
+    "my_strengths_are_teamwork": {
+      "t": "I miei punti di forza sono il lavoro di squadra e la pazienza.",
+      "g": [
+        12
+      ]
+    },
+    "i_speak_english_and": "Parlo fluentemente inglese e spagnolo.",
+    "i'm_applying_for_the": {
+      "t": "Mi candido per la posizione di responsabile.",
+      "g": [
+        1
+      ]
+    },
+    "references_are_available_upon": "Le referenze sono disponibili su richiesta.",
+    "i_volunteered_at_a": "Ho fatto volontariato in un ospedale locale.",
+    "i_have_five_years": "Ho cinque anni di esperienza in ufficio.",
+    "i_completed_a_training": "Ho completato un corso di formazione in marketing.",
+    "apply": "candidarsi",
+    "position": "posizione",
+    "volunteer": "fare volontariato",
+    "strength": "punto di forza",
+    "i'm_good_at_solving": {
+      "t": "Sono bravo a risolvere i problemi velocemente.",
+      "g": [
+        3
+      ]
+    },
+    "thank_you_for_inviting": "Grazie per avermi invitato oggi.",
+    "yes_what_are_the": "Sì, quali sono gli orari di lavoro?",
+    "we_will_contact_you": "La contatteremo entro venerdì prossimo.",
+    "tell_me_about_yourself": "Mi parli di lei, per favore.",
+    "where_do_you_see": {
+      "t": "Dove si vede tra cinque anni?",
+      "g": [
+        4
+      ]
+    },
+    "i_can_start_at": {
+      "t": "Posso iniziare all'inizio del mese prossimo.",
+      "g": [
+        2
+      ]
+    },
+    "interview": "colloquio",
+    "candidate": "candidato",
+    "hire": "assumere",
+    "weakness": "punto debole",
+    "why_do_you_want": "Perché vuole questo lavoro?",
+    "i'm_interested_in_this": {
+      "t": "Sono interessato a questo ruolo per le possibilità di crescita.",
+      "g": [
+        1
+      ]
+    },
+    "what_is_your_biggest": "Qual è il suo punto debole più grande?",
+    "confident": "sicuro di sé",
+    "i_sometimes_work_too": {
+      "t": "A volte lavoro troppo.",
+      "g": [
+        1
+      ]
+    },
+    "can_you_work_under": "Può lavorare sotto pressione?",
+    "yes_i_stay_calm": "Sì, resto calmo nelle situazioni difficili.",
+    "do_you_have_any": "Ha qualche domanda per noi?",
+    "i'd_like_to_become": "Mi piacerebbe diventare caposquadra.",
+    "available": "disponibile",
+    "reply": "rispondere",
+    "schedule": "orario",
+    "when_would_you_be": {
+      "t": "Quando sarebbe in grado di iniziare?",
+      "g": [
+        3
+      ]
+    },
+    "my_colleagues_are_friendly": "I miei colleghi sono simpatici e disponibili.",
+    "i_usually_have_lunch": "Di solito pranzo alla mia scrivania.",
+    "good_teamwork_makes_every": "Un buon lavoro di squadra rende ogni progetto più facile.",
+    "i_start_work_at": "Comincio a lavorare alle nove ogni mattina.",
+    "i'm_in_charge_of": {
+      "t": "Sono responsabile del servizio clienti.",
+      "g": [
+        1
+      ]
+    },
+    "the_workload_has_increased": {
+      "t": "Il carico di lavoro è aumentato questo mese.",
+      "g": [
+        1
+      ]
+    },
+    "colleague": "collega",
+    "boss": "capo",
+    "deadline": "scadenza",
+    "office": "ufficio",
+    "we_have_a_team": "Abbiamo una riunione di squadra il lunedì.",
+    "the_deadline_for_this": {
+      "t": "La scadenza di questo progetto è venerdì.",
+      "g": [
+        1
+      ]
+    },
+    "my_boss_gave_me": "Il mio capo mi ha dato un nuovo compito.",
+    "i_often_work_late": {
+      "t": "Spesso lavoro fino a tardi per finire i rapporti.",
+      "g": [
+        8
+      ]
+    },
+    "our_office_has_a": "Il nostro ufficio ha una piccola cucina.",
+    "please_send_me_the": "Per favore, mandami il rapporto entro mezzogiorno.",
+    "she_was_promoted_to": "È stata promossa a direttrice senior.",
+    "we_share_one_printer": "Condividiamo una sola stampante con tutti.",
+    "project": "progetto",
+    "task": "compito",
+    "teamwork": "lavoro di squadra",
+    "workload": "carico di lavoro",
+    "i_get_along_well": {
+      "t": "Vado d'accordo con il mio team.",
+      "g": [
+        1
+      ]
+    },
+    "i_am_writing_to": "Le scrivo per informarmi sulla posizione.",
+    "i_am_attaching_my": "Allego il mio CV per la Sua revisione.",
+    "should_you_need_anything": "Se avesse bisogno di altro, mi contatti.",
+    "please_find_the_attached": "Troverà il documento in allegato.",
+    "please_let_me_know": {
+      "t": "Mi faccia sapere se qualcosa cambia.",
+      "g": [
+        5
+      ]
+    },
+    "i_am_available_for": {
+      "t": "Sono disponibile per una chiamata martedì.",
+      "g": [
+        5
+      ]
+    },
+    "attachment": "allegato",
+    "regards": "saluti",
+    "sincerely": "sinceramente",
+    "inform": "informare",
+    "i_would_be_grateful": "Le sarei grato per la Sua risposta.",
+    "thank_you_for_your": {
+      "t": "Grazie per la Sua pronta risposta.",
+      "g": [
+        4
+      ]
+    },
+    "i_look_forward_to": "Attendo con piacere una Sua risposta.",
+    "i_am_sorry_for": {
+      "t": "Mi scuso per la risposta tardiva.",
+      "g": [
+        5
+      ]
+    },
+    "could_you_kindly_confirm": "Potrebbe gentilmente confermare l'orario della riunione?",
+    "i_would_like_to": "Vorrei richiedere alcune informazioni.",
+    "please_accept_my_sincere": "Accetti le mie più sincere scuse per il disagio.",
+    "we_regret_to_inform": "Siamo spiacenti di informarla del ritardo.",
+    "request": "richiesta",
+    "inquiry": "richiesta di informazioni",
+    "kindly": "gentilmente",
+    "response": "risposta",
+    "best_regards_and_thank": {
+      "t": "Cordiali saluti e grazie per il Suo tempo.",
+      "g": [
+        1
+      ]
+    },
+    "good_morning_everyone_and": "Buongiorno a tutti, e benvenuti al mio intervento.",
+    "i_will_now_hand": "Ora passo la parola al mio collega.",
+    "our_topic_today_is": "Il nostro argomento di oggi è l'alimentazione sana.",
+    "today_i'm_going_to": "Oggi parlerò del riciclaggio.",
+    "does_anyone_have_any": {
+      "t": "Qualcuno ha domande finora?",
+      "g": [
+        0
+      ]
+    },
+    "i'd_like_to_thank": {
+      "t": "Vorrei ringraziarvi per l'ascolto.",
+      "g": [
+        3
+      ]
+    },
+    "audience": "pubblico",
+    "slide": "diapositiva",
+    "topic": "argomento",
+    "summary": "riassunto",
+    "my_presentation_has_three": "La mia presentazione ha tre parti principali.",
+    "first_let_me_give": {
+      "t": "Prima di tutto, vi do un po' di contesto.",
+      "g": [
+        8
+      ]
+    },
+    "as_you_can_see": "In questa diapositiva le vendite sono aumentate.",
+    "this_chart_shows_the": {
+      "t": "Questo grafico mostra chiaramente i risultati.",
+      "g": [
+        1
+      ]
+    },
+    "let_me_move_on": "Passo ora al punto successivo.",
+    "to_summarize_we_have": "Per riassumere, abbiamo tre opzioni.",
+    "please_feel_free_to": "Sentitevi liberi di interrompermi in qualsiasi momento.",
+    "that_brings_me_to": "Questo mi porta alla conclusione.",
+    "introduce": "presentare",
+    "conclusion": "conclusione",
+    "chart": "grafico",
+    "example": "esempio",
+    "for_example_many_people": {
+      "t": "Per esempio, molte persone dimenticano le loro password.",
+      "g": [
+        7
+      ]
+    },
+    "i_want_to_study": "Voglio studiare all'estero l'anno prossimo.",
+    "studying_abroad_changed_my": "Studiare all'estero ha cambiato il mio modo di pensare.",
+    "i_will_return_home": "Tornerò a casa dopo la laurea.",
+    "she_won_a_scholarship": "Ha vinto una borsa di studio per un'università britannica.",
+    "i'm_learning_about_a": {
+      "t": "Sto conoscendo una cultura completamente diversa.",
+      "g": [
+        3
+      ]
+    },
+    "my_professor_speaks_very": {
+      "t": "Il mio professore a volte parla molto velocemente.",
+      "g": [
+        2
+      ]
+    },
+    "scholarship": "borsa di studio",
+    "campus": "campus",
+    "tuition": "tasse universitarie",
+    "dormitory": "residenza universitaria",
+    "the_tuition_fees_are": "Le tasse universitarie sono piuttosto alte.",
+    "i_live_in_a": {
+      "t": "Vivo in una residenza universitaria.",
+      "g": [
+        3
+      ]
+    },
+    "at_first_i_felt": "All'inizio avevo molta nostalgia di casa.",
+    "making_friends_helped_me": {
+      "t": "Fare amicizia mi ha aiutato ad adattarmi in fretta.",
+      "g": [
+        6
+      ]
+    },
+    "i_have_to_improve": "Devo migliorare la mia scrittura accademica.",
+    "the_campus_is_beautiful": "Il campus è bello e molto tranquillo.",
+    "i_share_an_apartment": "Condivido un appartamento con due compagni di corso.",
+    "applying_for_a_student": "Richiedere un visto studentesco richiede settimane.",
+    "homesick": "nostalgico",
+    "foreign": "straniero",
+    "culture": "cultura",
+    "adapt": "adattarsi",
+    "i_miss_my_family": {
+      "t": "Mi manca la mia famiglia, ma sono felice.",
+      "g": [
+        1
+      ]
+    },
+    "technology_makes_our_daily": "La tecnologia rende la nostra vita quotidiana molto più facile.",
+    "artificial_intelligence_is_changing": "L'intelligenza artificiale sta cambiando il mondo rapidamente.",
+    "we_should_not_depend": "Non dovremmo dipendere troppo dalla tecnologia.",
+    "i_use_my_phone": "Uso il telefono per quasi tutto.",
+    "children_spend_too_many": {
+      "t": "I bambini passano troppe ore davanti agli schermi.",
+      "g": [
+        7
+      ]
+    },
+    "i_forgot_my_password": {
+      "t": "Purtroppo ho dimenticato di nuovo la password.",
+      "g": [
+        6
+      ]
+    },
+    "device": "dispositivo",
+    "software": "software",
+    "battery": "batteria",
+    "download": "scaricare",
+    "my_battery_dies_very": "La batteria si scarica molto in fretta ultimamente.",
+    "please_update_the_app": {
+      "t": "Per favore, aggiorna l'app prima di iniziare.",
+      "g": [
+        2
+      ]
+    },
+    "i_downloaded_a_new": "Ho scaricato una nuova app per imparare le lingue.",
+    "the_internet_is_down": {
+      "t": "Internet non funziona di nuovo oggi.",
+      "g": [
+        0
+      ]
+    },
+    "many_jobs_will_be": "Molti lavori saranno sostituiti dalle macchine.",
+    "i_can't_live_without": "Non posso vivere senza il mio portatile.",
+    "video_calls_help_me": "Le videochiamate mi aiutano a vedere la mia famiglia.",
+    "online_banking_is_safe": "La banca online è sicura se stai attento.",
+    "update": "aggiornamento",
+    "screen": "schermo",
+    "digital": "digitale",
+    "internet": "internet",
+    "smart_watches_can_track": {
+      "t": "Gli smartwatch possono misurare la tua frequenza cardiaca.",
+      "g": [
+        3
+      ]
+    },
+    "i_post_photos_on": "Pubblico foto sui social ogni settimana.",
+    "i_deleted_that_app": "Ho cancellato quell'app per risparmiare tempo.",
+    "always_think_before_you": "Pensa sempre prima di pubblicare qualcosa online.",
+    "she_has_over_ten": "Ha più di diecimila follower.",
+    "fake_news_spreads_very": {
+      "t": "Le notizie false si diffondono molto in fretta sui social.",
+      "g": [
+        4
+      ]
+    },
+    "my_profile_picture_is": {
+      "t": "La mia foto del profilo è una foto di famiglia.",
+      "g": [
+        4
+      ]
+    },
+    "post": "post",
+    "follow": "seguire",
+    "share": "condividere",
+    "comment": "commento",
+    "i_follow_many_travel": "Seguo molti account di viaggio online.",
+    "don't_share_your_password": {
+      "t": "Non condividere la tua password con nessuno.",
+      "g": [
+        1
+      ]
+    },
+    "he_got_a_thousand": "Ha ricevuto mille like su quel post.",
+    "privacy_settings_protect_your": {
+      "t": "Le impostazioni sulla privacy proteggono le tue informazioni personali.",
+      "g": [
+        1
+      ]
+    },
+    "some_people_compare_themselves": "Alcune persone si confrontano con gli altri online.",
+    "i_spend_an_hour": "Passo un'ora al giorno a scorrere.",
+    "teenagers_use_social_media": "Gli adolescenti usano i social più degli adulti.",
+    "she_wrote_a_kind": "Ha scritto un commento gentile sotto la mia foto.",
+    "privacy": "privacy",
+    "profile": "profilo",
+    "account": "account",
+    "message": "messaggio",
+    "social_media_helps_me": {
+      "t": "I social mi aiutano a restare in contatto.",
+      "g": [
+        7
+      ]
+    },
+    "i_read_the_news": "Leggo le notizie ogni mattina.",
+    "i_always_check_two": "Controllo sempre due fonti prima di credere.",
+    "breaking_news_interrupted_my": "Una notizia dell'ultima ora ha interrotto il mio programma preferito.",
+    "the_headline_caught_my": "Il titolo ha attirato subito la mia attenzione.",
+    "i_prefer_watching_the": {
+      "t": "Preferisco guardare le notizie in televisione.",
+      "g": [
+        5
+      ]
+    },
+    "the_president_gave_a": {
+      "t": "Il presidente ha tenuto ieri un breve discorso.",
+      "g": [
+        7
+      ]
+    },
+    "headline": "titolo",
+    "journalist": "giornalista",
+    "newspaper": "giornale",
+    "broadcast": "trasmissione",
+    "journalists_must_check_their": "I giornalisti devono controllare con attenzione le loro fonti.",
+    "this_channel_broadcasts_news": {
+      "t": "Questo canale trasmette notizie tutto il giorno.",
+      "g": [
+        2
+      ]
+    },
+    "my_grandfather_still_buys": "Mio nonno compra ancora un giornale ogni giorno.",
+    "source": "fonte",
+    "not_everything_online_is": {
+      "t": "Non tutto online è un'informazione affidabile.",
+      "g": [
+        5
+      ]
+    },
+    "fake_news_can_cause": "Le notizie false possono causare gravi problemi.",
+    "the_interview_will_be": "L'intervista andrà in onda stasera.",
+    "newspapers_are_losing_readers": "I giornali perdono lettori ogni anno.",
+    "the_report_was_published": "Il rapporto è stato pubblicato stamattina.",
+    "reliable": "affidabile",
+    "fake": "falso",
+    "channel": "canale",
+    "many_people_get_news": {
+      "t": "Molte persone si informano sui social.",
+      "g": [
+        1
+      ]
+    },
+    "pollution_is_a_serious": "L'inquinamento è un problema serio nelle grandi città.",
+    "i_bring_my_own": "Porto la mia borsa nei negozi.",
+    "everyone_must_do_something": "Tutti devono fare qualcosa per il nostro pianeta.",
+    "we_should_recycle_paper": "Dovremmo riciclare carta, vetro e plastica.",
+    "we_must_protect_endangered": {
+      "t": "Dobbiamo proteggere ora gli animali in via di estinzione.",
+      "g": [
+        8
+      ]
+    },
+    "the_air_quality_has": {
+      "t": "La qualità dell'aria è migliorata quest'anno.",
+      "g": [
+        1
+      ]
+    },
+    "pollution": "inquinamento",
+    "recycle": "riciclare",
+    "climate": "clima",
+    "energy": "energia",
+    "climate_change_is_affecting": "Il cambiamento climatico sta colpendo tutto il pianeta.",
+    "i_try_to_save": {
+      "t": "Cerco di risparmiare energia a casa.",
+      "g": [
+        3
+      ]
+    },
+    "plastic_waste_is_harming": "I rifiuti di plastica stanno danneggiando gli oceani.",
+    "many_forests_are_disappearing": {
+      "t": "Molte foreste stanno scomparendo molto in fretta.",
+      "g": [
+        3
+      ]
+    },
+    "solar_energy_is_clean": "L'energia solare è pulita e rinnovabile.",
+    "i_walk_to_work": "Vado al lavoro a piedi invece di guidare.",
+    "planting_trees_can_reduce": "Piantare alberi può ridurre il riscaldamento globale.",
+    "using_less_water_helps": "Usare meno acqua aiuta l'ambiente.",
+    "waste": "rifiuti",
+    "forest": "foresta",
+    "protect": "proteggere",
+    "planet": "pianeta",
+    "plastic_bags_are_banned": {
+      "t": "I sacchetti di plastica sono vietati nella nostra città.",
+      "g": [
+        5
+      ]
+    },
+    "i_exercise_three_times": "Faccio esercizio tre volte a settimana.",
+    "yoga_helps_me_relax": "Lo yoga mi aiuta a rilassarmi dopo una lunga giornata.",
+    "staying_active_makes_me": "Restare attivo mi fa sentire molto più giovane.",
+    "getting_enough_sleep_is": "Dormire abbastanza è molto importante.",
+    "drinking_water_keeps_you": {
+      "t": "Bere acqua ti mantiene energico tutto il giorno.",
+      "g": [
+        4
+      ]
+    },
+    "keeping_a_balance_between": {
+      "t": "Mantenere un equilibrio tra lavoro e riposo è importante.",
+      "g": [
+        2
+      ]
+    },
+    "exercise": "fare esercizio",
+    "sleep": "sonno",
+    "stress": "stress",
+    "routine": "routine",
+    "i_try_to_avoid": "Cerco di evitare troppo stress.",
+    "a_short_walk_clears": {
+      "t": "Una breve passeggiata mi schiarisce la mente.",
+      "g": [
+        6
+      ]
+    },
+    "she_goes_jogging_before": "Va a fare jogging prima di colazione ogni giorno.",
+    "bad_habits_are_hard": {
+      "t": "Le cattive abitudini sono difficili da perdere.",
+      "g": [
+        2
+      ]
+    },
+    "i_never_skip_my": "Non salto mai la mia routine mattutina.",
+    "swimming_is_great_for": "Nuotare è ottimo per tutto il corpo.",
+    "we_take_the_stairs": "Facciamo le scale invece di prendere l'ascensore.",
+    "i_stopped_smoking_two": "Ho smesso di fumare due anni fa.",
+    "habit": "abitudine",
+    "lifestyle": "stile di vita",
+    "balance": "equilibrio",
+    "fit": "in forma",
+    "my_doctor_says_i": {
+      "t": "Il mio medico dice che ho bisogno di più esercizio.",
+      "g": [
+        2
+      ]
+    },
+    "a_balanced_diet_includes": "Una dieta equilibrata comprende molti cibi diversi.",
+    "i_eat_plenty_of": "Mangio molta frutta fresca ogni giorno.",
+    "read_the_label_before": "Leggi l'etichetta prima di comprare cibi confezionati.",
+    "fruit_and_vegetables_contain": "Frutta e verdura contengono vitamine importanti.",
+    "i'm_allergic_to_nuts": {
+      "t": "Sono allergico alla frutta secca, quindi la evito.",
+      "g": [
+        1
+      ]
+    },
+    "cooking_at_home_is": {
+      "t": "Cucinare a casa è più economico e più sano.",
+      "g": [
+        8
+      ]
+    },
+    "protein": "proteine",
+    "vitamins": "vitamine",
+    "calories": "calorie",
+    "fiber": "fibre",
+    "chicken_and_fish_are": "Pollo e pesce sono buone fonti di proteine.",
+    "too_much_sugar_is": {
+      "t": "Troppo zucchero fa male.",
+      "g": [
+        1
+      ]
+    },
+    "i_try_to_eat": "Cerco di mangiare meno fast food.",
+    "breakfast_is_the_most": {
+      "t": "La colazione è il pasto più importante della giornata.",
+      "g": [
+        6
+      ]
+    },
+    "whole_grains_give_you": "I cereali integrali ti danno energia per ore.",
+    "she_counts_calories_to": "Conta le calorie per perdere peso.",
+    "drink_at_least_two": "Bevi almeno due litri d'acqua.",
+    "fiber_helps_your_body": "Le fibre aiutano il tuo corpo a digerire il cibo.",
+    "sugar": "zucchero",
+    "vegetable": "verdura",
+    "balanced": "equilibrato",
+    "meal": "pasto",
+    "don't_skip_meals_if": {
+      "t": "Non saltare i pasti se vuoi energia.",
+      "g": [
+        1
+      ]
+    },
+    "living_in_a_city_is": "Vivere in città è emozionante ma costoso.",
+    "my_neighbors_are_friendly": "I miei vicini sono cordiali, anche se parliamo raramente.",
+    "the_city_never_sleeps": "La città non dorme mai, e la adoro.",
+    "traffic_is_terrible_during": "Il traffico è terribile nelle ore di punta.",
+    "public_transport_here_is": {
+      "t": "I trasporti pubblici qui sono economici e affidabili.",
+      "g": [
+        5
+      ]
+    },
+    "parking_is_almost_impossible": {
+      "t": "Parcheggiare è quasi impossibile in questa zona.",
+      "g": [
+        3
+      ]
+    },
+    "traffic": "traffico",
+    "crowded": "affollato",
+    "noise": "rumore",
+    "suburb": "periferia",
+    "i_commute_to_work": "Vado al lavoro in metropolitana.",
+    "the_streets_are_crowded": {
+      "t": "Le strade sono affollate nei fine settimana.",
+      "g": [
+        3
+      ]
+    },
+    "it's_hard_to_sleep": "È difficile dormire con tutto questo rumore.",
+    "rent": "affitto",
+    "rent_is_rising_faster": {
+      "t": "L'affitto sale più in fretta degli stipendi.",
+      "g": [
+        6
+      ]
+    },
+    "i_prefer_living_in": "Preferisco vivere in una periferia tranquilla.",
+    "there_are_always_many": "Ci sono sempre molte cose da fare.",
+    "city_parks_give_people": "I parchi cittadini offrono alla gente un posto per rilassarsi.",
+    "downtown_is_full_of": "Il centro è pieno di negozi e caffè.",
+    "downtown": "centro città",
+    "commute": "fare il pendolare",
+    "lively": "vivace",
+    "i_miss_the_fresh": {
+      "t": "Mi manca l'aria fresca della campagna.",
+      "g": [
+        5
+      ]
+    },
+    "we_are_planning_a": "Stiamo organizzando un viaggio in Italia.",
+    "which_season_is_the": "Qual è la stagione migliore per visitare?",
+    "i'm_saving_money_for": "Sto risparmiando per una vacanza estiva.",
+    "first_we_need_to": "Prima di tutto dobbiamo scegliere una destinazione.",
+    "is_breakfast_included_in": {
+      "t": "La colazione è inclusa nel prezzo della camera?",
+      "g": [
+        3
+      ]
+    },
+    "travel_insurance_is_worth": {
+      "t": "L'assicurazione di viaggio vale i soldi in più.",
+      "g": [
+        0
+      ]
+    },
+    "itinerary": "itinerario",
+    "destination": "destinazione",
+    "accommodation": "alloggio",
+    "luggage": "bagagli",
+    "i_booked_a_hotel": "Ho prenotato un albergo vicino alla spiaggia.",
+    "how_long_will_the": {
+      "t": "Quanto durerà il viaggio?",
+      "g": [
+        1
+      ]
+    },
+    "we_should_compare_flight": "Dovremmo confrontare i prezzi dei voli online.",
+    "i_need_to_exchange": {
+      "t": "Devo prima cambiare un po' di valuta.",
+      "g": [
+        6
+      ]
+    },
+    "don't_forget_to_pack": "Non dimenticare di mettere in valigia il passaporto.",
+    "our_itinerary_includes_three": "Il nostro itinerario include tre città diverse.",
+    "we'll_leave_early_to": "Partiremo presto per evitare la folla.",
+    "we_will_rent_a": "Noleggeremo un'auto all'aeroporto.",
+    "booking": "prenotazione",
+    "tourist": "turista",
+    "sightseeing": "visita turistica",
+    "currency": "valuta",
+    "i'd_like_to_visit": {
+      "t": "Mi piacerebbe visitare il centro storico.",
+      "g": [
+        2
+      ]
+    },
+    "our_flight_has_been": "Il nostro volo è stato di nuovo ritardato.",
+    "we_deserve_some_compensation": "Meritiamo un risarcimento per questo problema.",
+    "sorry_but_we_missed": "Mi dispiace, ma abbiamo perso la coincidenza.",
+    "the_airline_lost_my": "La compagnia aerea ha perso ieri la mia valigia.",
+    "my_bag_arrived_damaged": {
+      "t": "La mia borsa è arrivata danneggiata e bagnata.",
+      "g": [
+        5
+      ]
+    },
+    "i'm_afraid_there's_been": {
+      "t": "Temo che ci sia stato un terribile errore.",
+      "g": [
+        7
+      ]
+    },
+    "complaint": "reclamo",
+    "refund": "rimborso",
+    "delayed": "in ritardo",
+    "cancelled": "cancellato",
+    "i_would_like_to_make": "Vorrei presentare un reclamo.",
+    "the_room_was_dirty": {
+      "t": "La camera era sporca e molto rumorosa.",
+      "g": [
+        3
+      ]
+    },
+    "excuse_me_the_air": "Mi scusi, l'aria condizionata non funziona.",
+    "i'd_like_a_refund": {
+      "t": "Vorrei un rimborso per questo biglietto.",
+      "g": [
+        2
+      ]
+    },
+    "our_train_was_cancelled": "Il nostro treno è stato cancellato senza alcun preavviso.",
+    "the_hotel_gave_us": "L'albergo ci ha dato la camera sbagliata.",
+    "the_service_at_that": "Il servizio in quel ristorante era pessimo.",
+    "we_waited_two_hours": "Abbiamo aspettato l'autobus per due ore.",
+    "missing": "mancante",
+    "damaged": "danneggiato",
+    "compensation": "risarcimento",
+    "service": "servizio",
+    "could_you_please_speak": {
+      "t": "Potrebbe parlare con il direttore, per favore?",
+      "g": [
+        4
+      ]
+    },
+    "every_country_has_its": "Ogni paese ha le sue tradizioni.",
+    "sharing_food_is_a": "Condividere il cibo è un segno di amicizia.",
+    "i_love_learning_about": "Mi piace conoscere altri stili di vita.",
+    "in_japan_people_bow": "In Giappone le persone si inchinano per salutarsi.",
+    "our_ancestors_passed_down": {
+      "t": "I nostri antenati hanno tramandato queste storie.",
+      "g": [
+        2
+      ]
+    },
+    "visitors_should_learn_the": {
+      "t": "I visitatori dovrebbero imparare le usanze locali.",
+      "g": [
+        5
+      ]
+    },
+    "tradition": "tradizione",
+    "custom": "usanza",
+    "heritage": "patrimonio",
+    "ancestors": "antenati",
+    "it's_polite_to_remove": "È educato togliersi le scarpe là.",
+    "my_grandmother_wears_a": {
+      "t": "Mia nonna indossa un vestito tradizionale.",
+      "g": [
+        5
+      ]
+    },
+    "arabic_hospitality_is_famous": "L'ospitalità araba è famosa in tutto il mondo.",
+    "we_celebrate_this_holiday": {
+      "t": "Festeggiamo questa festa ogni inverno.",
+      "g": [
+        0
+      ]
+    },
+    "different_cultures_have_different": "Culture diverse hanno buone maniere a tavola diverse.",
+    "tipping_is_expected_in": "In alcuni paesi ci si aspetta la mancia.",
+    "people_dress_up_for": "Qui la gente si veste elegante per il festival.",
+    "music_is_a_big": "La musica è una grande parte del nostro patrimonio.",
+    "costume": "abito tradizionale",
+    "ritual": "rituale",
+    "greet": "salutare",
+    "generous": "generoso",
+    "in_some_cultures_it's": {
+      "t": "In alcune culture è maleducato indicare con il dito.",
+      "g": [
+        4
+      ]
+    },
+    "i_watched_an_amazing": "Ieri sera ho visto un film fantastico.",
+    "music_can_express_feelings": "La musica può esprimere sentimenti senza parole.",
+    "overall_i_give_it": "Nel complesso gli do quattro stelle.",
+    "the_plot_was_clever": "La trama era intelligente e sorprendente.",
+    "the_main_actor_deserves": {
+      "t": "Il protagonista merita un premio.",
+      "g": [
+        2
+      ]
+    },
+    "it_was_a_bit": {
+      "t": "Era un po' troppo lungo, però.",
+      "g": [
+        4
+      ]
+    },
+    "plot": "trama",
+    "actor": "attore",
+    "scene": "scena",
+    "director": "regista",
+    "in_my_opinion_the": "Secondo me, la recitazione era eccellente.",
+    "the_soundtrack_made_the": {
+      "t": "La colonna sonora ha reso la scena indimenticabile.",
+      "g": [
+        2
+      ]
+    },
+    "i_didn't_enjoy_the": "Non mi è piaciuto molto il finale.",
+    "the_director_has_made": {
+      "t": "Il regista ha girato dieci film.",
+      "g": [
+        1
+      ]
+    },
+    "we_visited_a_modern": "Abbiamo visitato una galleria d'arte moderna.",
+    "this_painting_was_created": "Questo dipinto è stato creato nel 1890.",
+    "she_plays_the_violin": "Suona il violino in un'orchestra.",
+    "i_would_recommend_this": "Consiglierei questo film a tutti.",
+    "soundtrack": "colonna sonora",
+    "painting": "dipinto",
+    "gallery": "galleria",
+    "review": "recensione",
+    "the_special_effects_looked": {
+      "t": "Gli effetti speciali sembravano molto realistici.",
+      "g": [
+        5
+      ]
+    },
+    "i_try_to_read": "Cerco di leggere prima di andare a letto.",
+    "the_ending_of_the": "Il finale della storia mi ha sorpreso.",
+    "let's_meet_at_the": "Incontriamoci in libreria sabato.",
+    "this_author_writes_wonderful": "Questo autore scrive meravigliose storie d'avventura.",
+    "reading_improves_your_vocabulary": {
+      "t": "Leggere migliora il tuo vocabolario e la tua immaginazione.",
+      "g": [
+        4
+      ]
+    },
+    "this_bestseller_has_been": {
+      "t": "Questo bestseller è stato tradotto in venti lingue.",
+      "g": [
+        4
+      ]
+    },
+    "author": "autore",
+    "chapter": "capitolo",
+    "character": "personaggio",
+    "library": "biblioteca",
+    "the_first_chapter_was": "Il primo capitolo era un po' lento.",
+    "my_favorite_character_is": {
+      "t": "Il mio personaggio preferito è un coraggioso detective.",
+      "g": [
+        7
+      ]
+    },
+    "i_borrow_books_from": "Prendo in prestito libri dalla biblioteca pubblica.",
+    "fiction": "narrativa",
+    "she_prefers_fiction_to": {
+      "t": "Preferisce la narrativa alla saggistica.",
+      "g": [
+        0
+      ]
+    },
+    "biographies_teach_us_about": "Le biografie ci insegnano vite reali.",
+    "i_couldn't_put_the": "Non riuscivo a smettere di leggere il libro.",
+    "i_highlight_important_sentences": "Evidenzio le frasi importanti con una penna.",
+    "he_reads_an_ebook": "Legge un e-book sul treno.",
+    "biography": "biografia",
+    "genre": "genere",
+    "bookstore": "libreria",
+    "which_genre_do_you": {
+      "t": "Quale genere ti piace di più?",
+      "g": [
+        1
+      ]
+    },
+    "we_celebrate_eid_with": "Festeggiamo l'Eid con tutta la famiglia.",
+    "we_visit_our_relatives": "Andiamo a trovare i parenti durante le feste.",
+    "it_was_the_happiest": "È stata la festa più felice della mia vita.",
+    "congratulations_on_your_new": "Congratulazioni per il tuo nuovo lavoro!",
+    "happy_birthday_i_hope": {
+      "t": "Buon compleanno! Spero che tutti i tuoi desideri si avverino.",
+      "g": [
+        7
+      ]
+    },
+    "the_streets_were_full": {
+      "t": "Le strade erano piene di musica e di risate.",
+      "g": [
+        8
+      ]
+    },
+    "gift": "regalo",
+    "guests": "ospiti",
+    "decorations": "decorazioni",
+    "fireworks": "fuochi d'artificio",
+    "i_received_an_invitation": "Ho ricevuto un invito al suo matrimonio.",
+    "the_children_love_opening": {
+      "t": "I bambini amano aprire i loro regali.",
+      "g": [
+        6
+      ]
+    },
+    "we_decorated_the_house": "Abbiamo decorato la casa con luci colorate.",
+    "everyone_gathers_for_a": {
+      "t": "Tutti si riuniscono per una grande cena di famiglia.",
+      "g": [
+        2
+      ]
+    },
+    "the_fireworks_started_at": "I fuochi d'artificio sono iniziati esattamente a mezzanotte.",
+    "my_mother_cooks_a": "Mia madre prepara un banchetto speciale ogni anno.",
+    "she_baked_a_huge": "Ha preparato una torta enorme per la festa.",
+    "we_raised_our_glasses": "Abbiamo alzato i bicchieri per un brindisi.",
+    "feast": "banchetto",
+    "congratulations": "congratulazioni",
+    "invitation": "invito",
+    "toast": "brindisi",
+    "people_wear_new_clothes": {
+      "t": "La gente indossa vestiti nuovi in questa festa.",
+      "g": [
+        3
+      ]
+    },
+    "the_room_is_cleaned": "La camera viene pulita ogni mattina.",
+    "smoking_is_not_allowed": "Non è permesso fumare in questo edificio.",
+    "the_keys_were_found": "Le chiavi sono state trovate sotto il divano.",
+    "this_bridge_was_built": "Questo ponte è stato costruito nel 1932.",
+    "dinner_has_already_been": {
+      "t": "La cena è già stata preparata per noi.",
+      "g": [
+        5
+      ]
+    },
+    "were_you_invited_to": {
+      "t": "Sei stato invitato alla festa?",
+      "g": [
+        2
+      ]
+    },
+    "invented": "inventò",
+    "discovered": "scoprì",
+    "produced": "produsse",
+    "painted": "dipinse",
+    "english_is_spoken_all": "L'inglese si parla in tutto il mondo.",
+    "the_telephone_was_invented": {
+      "t": "Il telefono è stato inventato da Bell.",
+      "g": [
+        4
+      ]
+    },
+    "my_car_is_being": "La mia macchina sta venendo riparata proprio ora.",
+    "the_letters_will_be": {
+      "t": "Le lettere saranno consegnate domani.",
+      "g": [
+        3
+      ]
+    },
+    "this_cheese_is_produced": "Questo formaggio viene prodotto in Svizzera.",
+    "the_window_was_broken": "La finestra è stata rotta dalla tempesta.",
+    "the_company_was_founded": "L'azienda è stata fondata nel 1998.",
+    "the_mona_lisa_was": "La Gioconda è stata dipinta da Leonardo.",
+    "founded": "fondò",
+    "delivered": "consegnò",
+    "cleaned": "pulì",
+    "repaired": "riparò",
+    "many_new_houses_are": {
+      "t": "Qui vengono costruite molte case nuove.",
+      "g": [
+        4
+      ]
+    },
+    "she_said_she_was": "Ha detto che era molto stanca.",
+    "she_said_she_had": "Ha detto di non essere mai stata all'estero.",
+    "they_asked_us_whether": "Ci hanno chiesto se avevamo bisogno di aiuto.",
+    "he_told_me_he": "Mi ha detto che stava partendo.",
+    "they_told_me_they": {
+      "t": "Mi hanno detto di aver perso il treno.",
+      "g": [
+        5
+      ]
+    },
+    "he_promised_that_he": {
+      "t": "Ha promesso che mi avrebbe chiamato.",
+      "g": [
+        1
+      ]
+    },
+    "said": "disse",
+    "told": "ha detto a",
+    "asked": "chiese",
+    "explained": "spiegò",
+    "they_said_they_had": "Hanno detto di aver già mangiato.",
+    "i_asked_her_where": {
+      "t": "Le ho chiesto dove abitava.",
+      "g": [
+        4
+      ]
+    },
+    "the_teacher_said_we": "L'insegnante ha detto che avremmo avuto un test.",
+    "she_asked_me_if": {
+      "t": "Mi ha chiesto se mi piaceva il caffè.",
+      "g": [
+        5
+      ]
+    },
+    "he_said_he_couldn't": "Ha detto che non poteva venire alla festa.",
+    "my_boss_told_us": "Il mio capo ci ha detto di finire presto.",
+    "the_doctor_said_i": "Il medico ha detto che dovrei riposare di più.",
+    "i_asked_him_what": "Gli ho chiesto che ora fosse.",
+    "announced": "annunciò",
+    "admitted": "ammise",
+    "promised": "promise",
+    "warned": "avvertì",
+    "she_explained_that_the": {
+      "t": "Ha spiegato che il negozio era chiuso.",
+      "g": [
+        1
+      ]
+    },
+    "i_stayed_home_because": "Sono rimasto a casa perché ero malato.",
+    "despite_being_young_she": "Nonostante la giovane età, è molto saggia.",
+    "i_was_hungry_so": "Avevo fame, quindi ho fatto dei panini.",
+    "it_was_raining_however": "Pioveva; tuttavia, siamo usciti.",
+    "i_can't_come_because": {
+      "t": "Non posso venire perché ho del lavoro.",
+      "g": [
+        6
+      ]
+    },
+    "although_it_was_late": {
+      "t": "Anche se era tardi, abbiamo continuato a parlare.",
+      "g": [
+        7
+      ]
+    },
+    "because": "perché",
+    "therefore": "quindi",
+    "despite": "nonostante",
+    "besides": "oltre a",
+    "although_he_was_tired": "Anche se era stanco, ha continuato a lavorare.",
+    "she_studied_hard_so": {
+      "t": "Ha studiato sodo, quindi ha superato l'esame.",
+      "g": [
+        5
+      ]
+    },
+    "despite_the_rain_we": "Nonostante la pioggia, ci siamo goduti il viaggio.",
+    "moreover": "inoltre",
+    "i_like_tea_whereas": {
+      "t": "Mi piace il tè, mentre mio fratello preferisce il caffè.",
+      "g": [
+        4
+      ]
+    },
+    "the_hotel_was_cheap": "L'albergo era economico; inoltre, era pulito.",
+    "he_missed_the_bus": "Ha perso l'autobus; quindi è arrivato tardi.",
+    "we_took_a_taxi": "Abbiamo preso un taxi perché pioveva.",
+    "besides_being_cheap_the": "Oltre a essere economico, il telefono è affidabile.",
+    "whereas": "mentre invece",
+    "so": "dunque",
+    "but": "ma",
+    "she_was_nervous_but": {
+      "t": "Era nervosa ma ha parlato chiaramente.",
+      "g": [
+        5
+      ]
+    }
+  }
+}
